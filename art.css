@@ -260,55 +260,31 @@ body{background:radial-gradient(ellipse at 12% 0%,#285d753f,transparent 45%),lin
 .match-center{background:var(--ice-stop-right),var(--ice-matte),radial-gradient(ellipse at 50% 0%,#1d4b62,#081b2d 68%)}
 @media(forced-colors:active){.section::before,.section::after,.masthead.hero::after,.match-row::before,.game-card::before,.leader-row::before,.standing-row::before,.news-card::before{display:none}}
 
-/* ART 14 — FULL GAME ICE. Finite, overlapping skate paths, with
-   parallel blade grooves and retained ART 13 snow banks. */
-:root{
-  --ice-game-a:
-    radial-gradient(ellipse 118% 146% at 11% 138%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff75 100%,transparent calc(100% + .65px)) 0% 9%/92% 58% no-repeat,
-    radial-gradient(ellipse 117% 148% at 8% 142%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff42 100%,transparent calc(100% + .65px)) 3% 14%/89% 55% no-repeat,
-    radial-gradient(ellipse 108% 148% at 91% -56%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff80 100%,transparent calc(100% + .65px)) 100% 91%/78% 62% no-repeat,
-    radial-gradient(ellipse 105% 143% at 87% -48%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff39 100%,transparent calc(100% + .65px)) 95% 85%/72% 58% no-repeat,
-    radial-gradient(ellipse 126% 110% at -45% 20%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff55 100%,transparent calc(100% + .65px)) 4% 50%/53% 78% no-repeat,
-    radial-gradient(ellipse 134% 115% at 132% 75%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff4d 100%,transparent calc(100% + .65px)) 96% 41%/57% 79% no-repeat,
-    linear-gradient(118deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff6b 50%,transparent calc(50% + 0.5px)) 7% 9%/75% 70% no-repeat,
-    linear-gradient(122deg,transparent calc(50% - 0.85px),#06192b50 calc(50% - 0.35px),#d9f6ff37 50%,transparent calc(50% + 0.35px)) 9% 13%/72% 67% no-repeat,
-    linear-gradient(37deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff65 50%,transparent calc(50% + 0.5px)) 86% 83%/81% 75% no-repeat,
-    linear-gradient(39deg,transparent calc(50% - 0.85px),#06192b50 calc(50% - 0.35px),#d9f6ff32 50%,transparent calc(50% + 0.35px)) 81% 88%/77% 71% no-repeat,
-    linear-gradient(76deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff48 50%,transparent calc(50% + 0.5px)) 62% 20%/38% 53% no-repeat,
-    linear-gradient(159deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff4a 50%,transparent calc(50% + 0.5px)) 29% 71%/61% 40% no-repeat,
-    linear-gradient(13deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff55 50%,transparent calc(50% + 0.5px)) 1% 100%/40% 25% no-repeat,
-    linear-gradient(144deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff65 50%,transparent calc(50% + 0.5px)) 100% 0%/29% 29% no-repeat,
-    linear-gradient(147deg,transparent calc(50% - 0.85px),#06192b50 calc(50% - 0.35px),#d9f6ff39 50%,transparent calc(50% + 0.35px)) 93% 4%/31% 34% no-repeat,
-    linear-gradient(91deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff3d 50%,transparent calc(50% + 0.5px)) 5% 45%/33% 43% no-repeat,
-    linear-gradient(52deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff56 50%,transparent calc(50% + 0.5px)) 70% 100%/23% 29% no-repeat;
-  --ice-game-b:
-    radial-gradient(ellipse 116% 156% at 89% 145%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff70 100%,transparent calc(100% + .65px)) 100% 6%/91% 60% no-repeat,
-    radial-gradient(ellipse 117% 162% at 92% 151%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff3b 100%,transparent calc(100% + .65px)) 94% 9%/88% 58% no-repeat,
-    radial-gradient(ellipse 110% 143% at 0% -49%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff78 100%,transparent calc(100% + .65px)) 0% 98%/85% 66% no-repeat,
-    radial-gradient(ellipse 108% 142% at 5% -44%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff42 100%,transparent calc(100% + .65px)) 4% 91%/80% 61% no-repeat,
-    radial-gradient(ellipse 132% 110% at 145% 34%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff55 100%,transparent calc(100% + .65px)) 95% 45%/62% 82% no-repeat,
-    radial-gradient(ellipse 120% 125% at -35% 87%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff50 100%,transparent calc(100% + .65px)) 0% 37%/48% 72% no-repeat,
-    linear-gradient(63deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff64 50%,transparent calc(50% + 0.5px)) 1% 12%/76% 78% no-repeat,
-    linear-gradient(66deg,transparent calc(50% - 0.85px),#06192b50 calc(50% - 0.35px),#d9f6ff33 50%,transparent calc(50% + 0.35px)) 4% 15%/73% 71% no-repeat,
-    linear-gradient(148deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff66 50%,transparent calc(50% + 0.5px)) 90% 81%/86% 68% no-repeat,
-    linear-gradient(151deg,transparent calc(50% - 0.85px),#06192b50 calc(50% - 0.35px),#d9f6ff35 50%,transparent calc(50% + 0.35px)) 94% 88%/80% 64% no-repeat,
-    linear-gradient(95deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff48 50%,transparent calc(50% + 0.5px)) 63% 0%/47% 45% no-repeat,
-    linear-gradient(19deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff52 50%,transparent calc(50% + 0.5px)) 5% 78%/61% 37% no-repeat,
-    linear-gradient(126deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff57 50%,transparent calc(50% + 0.5px)) 100% 100%/38% 48% no-repeat,
-    linear-gradient(34deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff68 50%,transparent calc(50% + 0.5px)) 0% 0%/25% 32% no-repeat,
-    linear-gradient(37deg,transparent calc(50% - 0.85px),#06192b50 calc(50% - 0.35px),#d9f6ff40 50%,transparent calc(50% + 0.35px)) 4% 5%/23% 30% no-repeat,
-    linear-gradient(80deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff45 50%,transparent calc(50% + 0.5px)) 87% 30%/30% 31% no-repeat,
-    linear-gradient(167deg,transparent calc(50% - 1px),#06192b50 calc(50% - 0.5px),#d9f6ff50 50%,transparent calc(50% + 0.5px)) 30% 95%/34% 26% no-repeat;
-  --ice-game-row:
-    radial-gradient(ellipse 108% 155% at 15% 150%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff65 100%,transparent calc(100% + .65px)) 0% 0%/75% 100% no-repeat,
-    radial-gradient(ellipse 110% 138% at 94% -45%,transparent calc(100% - 1.3px),#08243860 calc(100% - .8px),#d6f4ff59 100%,transparent calc(100% + .65px)) 100% 100%/70% 100% no-repeat,
-    linear-gradient(115deg,transparent calc(50% - 0.85px),#06192b50 calc(50% - 0.35px),#d9f6ff43 50%,transparent calc(50% + 0.35px)) 10% 0%/61% 94% no-repeat,
-    linear-gradient(39deg,transparent calc(50% - 0.85px),#06192b50 calc(50% - 0.35px),#d9f6ff3d 50%,transparent calc(50% + 0.35px)) 90% 100%/43% 91% no-repeat;
+/* ART 15 — UNIQUE ICE. Retain the ART 13 snow appearance as a fallback;
+   art-ice.js supplies unique CSS gradient positions, never image assets. */
+.section::before{
+  background:var(--ice-unique-powder,var(--ice-stop)),
+    var(--ice-unique-tracks,var(--ice-brake-groove)),var(--ice-matte);
 }
-.section{--ice-game:var(--ice-game-a)}
-.section:nth-of-type(even){--ice-game:var(--ice-game-b)}
-.section::before{background:var(--ice-stop),var(--ice-game),var(--ice-brake-groove),var(--ice-matte)}
-.masthead.hero::after{background:var(--ice-stop-left),var(--ice-edge),var(--ice-game-row);opacity:.85}
-.match-row::before,.leader-row::before,.standing-row::before{background:var(--ice-stop-row),var(--ice-game-row);opacity:.72}
-.game-card::before,.news-card::before{background:var(--ice-stop-right),var(--ice-game-a),var(--ice-matte);opacity:.75}
-.match-center{background:var(--ice-stop-right),var(--ice-game-b),var(--ice-matte),radial-gradient(ellipse at 50% 0%,#1d4b62,#081b2d 68%)}
+.masthead.hero::after{
+  background:var(--ice-unique-powder,var(--ice-stop-left)),
+    var(--ice-unique-tracks,linear-gradient(transparent,transparent)),var(--ice-edge);
+  opacity:.85;
+}
+.match-row::before,.leader-row::before,.standing-row::before{
+  background:var(--ice-unique-powder,var(--ice-stop-row)),
+    var(--ice-unique-tracks,linear-gradient(transparent,transparent));
+  opacity:.72;
+}
+.match-row:nth-child(even)::before,.leader-row:nth-child(even)::before,
+.standing-row:nth-child(even)::before,.news-card:nth-child(even)::before{transform:none}
+.game-card::before,.news-card::before{
+  background:var(--ice-unique-powder,var(--ice-stop-right)),
+    var(--ice-unique-tracks,linear-gradient(transparent,transparent)),var(--ice-matte);
+  opacity:.75;
+}
+.match-center{
+  background:var(--ice-unique-powder,var(--ice-stop-right)),
+    var(--ice-unique-tracks,linear-gradient(transparent,transparent)),var(--ice-matte),
+    radial-gradient(ellipse at 50% 0%,#1d4b62,#081b2d 68%);
+}

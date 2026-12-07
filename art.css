@@ -459,3 +459,30 @@ body{
 @media(min-width:700px){#nav button span svg{width:26px;height:26px}}
 @media(max-width:350px){.masthead{gap:5px;padding-inline:9px}.masthead .wordmark strong{font-size:22px}.masthead .wordmark span{font-size:10px}#nav button span svg{width:22px;height:22px}#nav button{font-size:9px;gap:3px}}
 @media(forced-colors:active){.masthead .wordmark strong{background:none;-webkit-text-fill-color:CanvasText;color:CanvasText;filter:none}.masthead .wordmark i{color:CanvasText}#nav button.active{border:2px solid Highlight;color:Highlight;box-shadow:none}#nav button.active::after,.masthead.hero::before{display:none}}
+
+/* ART 32R1 — DARK MATCH CARDS.
+   Both team colors are limited to narrow edge strips; the center stays neutral.
+   Existing card dimensions, official marks, score and match state stay unchanged. */
+.match-row,.game-card{
+  --club-edge-width:3px;
+  --away-edge:color-mix(in srgb,var(--away,#21455c) 80%,#c9e8ff);
+  --home-edge:color-mix(in srgb,var(--home,#21455c) 80%,#c9e8ff);
+  border:1px solid #47758d;
+  background:
+    linear-gradient(90deg,var(--away-edge) 0 var(--club-edge-width),transparent var(--club-edge-width) calc(100% - var(--club-edge-width)),var(--home-edge) calc(100% - var(--club-edge-width)) 100%),
+    linear-gradient(165deg,#112b3d,#091b2b 62%,#091827);
+  background-clip:padding-box;
+  box-shadow:inset 0 1px 1px #bdeaff32,0 2px 5px #0006;
+}
+.game-card{--club-edge-width:4px}
+.match-row::before,.game-card::before{opacity:.07}
+.match-row[data-live="true"]::after,.game-card[data-live="true"]::after{
+  box-shadow:inset 0 0 0 1px #7af7e0;
+}
+@media(hover:hover){
+  .match-row:hover,.game-card:hover{border-color:#83bdd2;box-shadow:inset 0 1px 1px #c9efff55,0 2px 6px #0007}
+}
+@media(forced-colors:active){
+  .match-row,.game-card{background:Canvas;border:1px solid CanvasText;box-shadow:none}
+  .match-row[data-live="true"]::after,.game-card[data-live="true"]::after{display:none}
+}

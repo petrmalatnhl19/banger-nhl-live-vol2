@@ -335,3 +335,46 @@ body{
 @media(forced-colors:active){
   .leader-row:is([data-rank="1"],[data-rank="2"],[data-rank="3"]),.home-grid .standing-row[data-rank]:is([data-rank="1"],[data-rank="2"],[data-rank="3"]){border-color:CanvasText;box-shadow:none}
 }
+
+/* ART 31 — NEWS MAGAZINE.
+   Compact editorial cards. Link-only source archive: official team marks,
+   not fabricated photos. The newest dated article has a distinct lead card. */
+.news-card{
+  min-height:0;margin:7px 0;padding:9px 10px 8px;border:1px solid #47778f;border-radius:11px;
+  background:linear-gradient(125deg,color-mix(in srgb,var(--club,#21455c) 27%,#102637),#081a2b 75%);
+  box-shadow:inset 0 1px 0 #bddcf326,0 2px 4px #0005;
+}
+.news-card::before{opacity:.07}
+.news-card .news-meta{
+  align-items:center;gap:6px;flex-wrap:wrap;font-size:10px;line-height:1.35;color:#a6c4d5;
+}
+.news-card .news-meta b{font-weight:750;color:#8fd7e9}
+.news-card .news-meta span{margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+.news-card .news-main{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;gap:10px;margin:6px 0 3px}
+.news-card .news-thumb{
+  width:58px;height:53px;align-self:start;border:0;border-radius:7px;
+  background:radial-gradient(ellipse at 38% 30%,color-mix(in srgb,var(--club,#21455c) 76%,#8ca5b5 24%),transparent 82%);
+  box-shadow:none;
+}
+.news-card .news-thumb .mini-logo{width:46px;height:46px;object-fit:contain;filter:drop-shadow(0 2px 2px #000b)}
+.news-card .news-league-mark{font-size:17px;font-weight:950;letter-spacing:-.05em;color:#d4e5ef}
+.news-card .news-copy{min-width:0}
+.news-card .news-main h3{font-size:15px;line-height:1.25;font-weight:850;overflow-wrap:anywhere}
+.news-card .news-main h3 a{color:#eef8ff;font-size:inherit;font-weight:inherit}
+.news-card .news-copy summary{font-size:11px;color:#a6c4d5;margin-top:4px;cursor:pointer}
+.news-card .news-copy summary::before{content:"＋ ";color:#8ed4e6}
+.news-card .news-copy details[open] summary::before{content:"− "}
+.news-card .news-copy p{font-size:12px;line-height:1.45;margin:5px 0}
+.news-card .news-read{display:block;width:fit-content;margin-left:auto;font-size:11px;font-weight:750;color:#8ed8eb;padding:3px 0}
+.news-card.news-featured{
+  border-color:#79adc4;padding:11px 11px 8px;
+  background:radial-gradient(ellipse at 12% 65%,color-mix(in srgb,var(--club,#21455c) 52%,#102637),transparent 65%),linear-gradient(135deg,#102a40,#081b2c);
+  box-shadow:inset 0 1px 1px #e3faff55,0 3px 7px #0006;
+}
+.news-card.news-featured .news-main{grid-template-columns:78px minmax(0,1fr);gap:10px;margin:9px 0 5px}
+.news-card.news-featured .news-thumb{width:78px;height:70px}
+.news-card.news-featured .news-thumb .mini-logo{width:64px;height:64px}
+.news-card.news-featured .news-main h3{font-size:17px;line-height:1.24}
+@media(min-width:700px){.news-card .news-main{grid-template-columns:68px minmax(0,1fr)}.news-card .news-thumb{width:68px;height:58px}.news-card .news-thumb .mini-logo{width:52px;height:52px}.news-card.news-featured .news-main{grid-template-columns:90px minmax(0,1fr)}.news-card.news-featured .news-thumb{width:90px;height:76px}.news-card.news-featured .news-thumb .mini-logo{width:70px;height:70px}}
+@media(max-width:350px){.news-card .news-main{grid-template-columns:48px minmax(0,1fr);gap:7px}.news-card .news-thumb{width:48px;height:46px}.news-card .news-thumb .mini-logo{width:40px;height:40px}.news-card .news-main h3{font-size:14px}.news-card.news-featured .news-main{grid-template-columns:62px minmax(0,1fr);gap:8px}.news-card.news-featured .news-thumb{width:62px;height:59px}.news-card.news-featured .news-thumb .mini-logo{width:50px;height:50px}.news-card.news-featured .news-main h3{font-size:16px}}
+@media(forced-colors:active){.news-card,.news-card.news-featured{border-color:CanvasText;box-shadow:none;background:Canvas}.news-card .news-main h3 a,.news-card .news-read{color:LinkText}.news-card .news-thumb{background:Canvas}.news-card .news-thumb .mini-logo{filter:none}}

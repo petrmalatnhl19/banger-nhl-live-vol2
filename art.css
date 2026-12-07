@@ -81,3 +81,12 @@ border-color:#6eafcd;box-shadow:inset 0 1px 2px #e6faff55,inset 0 -1px 3px #8ce5
 .leader-row .mini-logo{filter:drop-shadow(0 1px 2px #000a) drop-shadow(0 0 3px #c9f7ff35)}
 .standing-row{box-shadow:inset 0 1px 2px #c9f5ff40,inset 0 -1px #58c0dd35}
 .standing-row .points{font-variant-numeric:tabular-nums;text-shadow:0 0 7px #65d9ff44}
+
+/* ART 06 — restrained dynamic energy, no layout shifts. */
+.match-row[data-live="true"]::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #7af7e0,inset 0 0 9px #57d8c733;opacity:.65}
+.match-row[data-live="true"] .status-pill{color:#a1ffe3;border-color:#76efc8}
+#nav button.active{position:relative}
+#nav button.active::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(ellipse 52% 3px at 50% 0%,#e0ffff,transparent),radial-gradient(ellipse 55% 3px at 50% 100%,#7df8ff,transparent)}
+@keyframes art-energy-breathe{0%,100%{opacity:.42}50%{opacity:.95}}
+@media(prefers-reduced-motion:no-preference){.match-row[data-live="true"]::after{animation:art-energy-breathe 4s ease-in-out infinite}#nav button.active::after{animation:art-energy-breathe 5s ease-in-out 2}}
+@media(prefers-reduced-motion:reduce){.match-row[data-live="true"]::after,#nav button.active::after{animation:none}}

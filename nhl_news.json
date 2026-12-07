@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:45:29.752817+00:00",
+  "updatedAt": "2026-12-07T23:52:36.750617+00:00",
   "articles": [
     {
       "title": "Faksa bez operace, ale přijde asi o dva měsíce Český útočník nemá přeříznutou šlachu, ale zásah od brusle se bude dlouho hojit 07. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Faksa bez operace, ale přijde asi o dva měsíce",
+      "description": "Český útočník nemá přeříznutou šlachu, ale zásah od brusle se bude dlouho hojit",
       "publishedAt": "2026-12-07T20:22:10.412000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e7nneovnwv0xgqjbwmoh",
-      "description": "Český útočník nemá přeříznutou šlachu, ale zásah od brusle se bude dlouho hojit",
       "imageCheckedAt": "2026-12-07T22:45:25.832815+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Avalanche defeat Islanders in shootout for eighth straight victory",
+      "description": "Nabokov makes 27 saves to win NHL debut; New York drops fourth in row at home",
       "publishedAt": "2026-12-07T22:22:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796678167/prd/genfd0jzw3ouvdhkek0g",
-      "description": "Nabokov makes 27 saves to win NHL debut; New York drops fourth in row at home",
       "imageCheckedAt": "2026-12-07T22:45:28.216287+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Holloway talks life on road with Blues, playing alongside McDavid on Oilers",
+      "description": "Forward also discusses bigger role since joining St. Louis, admiration for Ovechkin, Crosby",
       "publishedAt": "2026-12-07T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796429815/prd/bbrrlxkpppgqndkajild",
-      "description": "Forward also discusses bigger role since joining St. Louis, admiration for Ovechkin, Crosby",
       "imageCheckedAt": "2026-12-07T22:45:28.050649+00:00"
     },
     {
@@ -409,28 +409,6 @@
       "imageCheckedAt": "2026-12-07T22:45:28.433042+00:00"
     },
     {
-      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 07, 2026",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
-      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
-      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 07, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
-      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
-    },
-    {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 07, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
       "language": "en",
@@ -451,6 +429,28 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
       "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 07, 2026",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
+      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
+      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 07, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
+      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
     },
     {
       "title": "Fantasy hockey top 10 waiver wire pickups Dec 07, 2026",
@@ -524,9 +524,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats behind McDavid’s historic start for Oilers",
+      "description": "Edmonton captain leads League in goals off rush, skating speed categories, on pace to exceed 200 points",
       "publishedAt": "2026-11-28T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1793639236/prd/qcvofwph2sguargrvyhk",
-      "description": "Edmonton captain leads League in goals off rush, skating speed categories, on pace to exceed 200 points",
       "imageCheckedAt": "2026-12-07T22:45:29.415244+00:00"
     }
   ]

@@ -185,37 +185,32 @@ body{
 
 
 
-/* ART 26 — SOFT ARENA SCOREBOARD.
-   Subtle rounded score plate; original logos and compact geometry retained. */
+/* ART 27 — CLEAN SCORE, BIG CLUBS.
+   Plain score text, larger original marks, dark ART 20 palette retained. */
 .match-row .club img,.game-card .game-top img{
   filter:drop-shadow(0 1px 0 #020914) drop-shadow(0 2px 2px #0009);
   flex:none;object-fit:contain;transform:none;
 }
-.game-card .game-top img{width:64px;height:64px}
+.match-row{
+  grid-template-columns:auto minmax(0,1fr) 48px minmax(0,1fr) 9px;
+  gap:4px;padding:5px 5px;
+}
+.match-row .club{gap:3px}
+.match-row .club:nth-child(2){padding-left:0}
+.match-row .club:nth-child(4){padding-right:0}
+.match-row .club img{width:40px;height:40px}
+.game-card .game-top img{width:82px;height:82px}
 .match-row .score-box,.game-card .big-score{
-  box-sizing:border-box;color:#f1faff;letter-spacing:-.025em;
-  font-variant-numeric:tabular-nums;text-shadow:0 1px 2px #02060e;
-  transform:none;border:1px solid transparent;border-radius:8px;
-  background:
-    linear-gradient(180deg,#1d394d,#0b1928 58%,#102334) padding-box,
-    linear-gradient(115deg,color-mix(in srgb,var(--away,#21455c) 55%,#86aabc),#a6c1d0 45%,color-mix(in srgb,var(--home,#21455c) 55%,#86aabc)) border-box;
-  box-shadow:inset 0 1px 0 #d9f6ff29,0 2px 3px #0005;
+  box-sizing:border-box;color:#f1faff;letter-spacing:-.03em;
+  font-variant-numeric:tabular-nums;text-shadow:0 2px 2px #02060e;
+  transform:none;border:0;border-radius:0;background:none;box-shadow:none;
+  font-style:italic;font-weight:950;
 }
-.match-row .score-box{
-  min-width:0;width:100%;padding:5px 1px;line-height:1.15;
-  font-size:clamp(15px,4.7vw,20px);font-style:italic;font-weight:950;
-}
-.game-card .big-score{
-  display:table;margin:12px auto 6px;padding:8px 26px;min-width:120px;
-  max-width:100%;font-size:38px;line-height:1.1;border-radius:13px;
-}
-.match-row[data-live="true"] .score-box{
-  background:linear-gradient(180deg,#1d394d,#0b1928 58%,#102334) padding-box,
-    linear-gradient(110deg,#5b9195,#85b9a7,#5b9195) border-box;
-}
-@media(min-width:700px){.game-card .game-top img{width:76px;height:76px}}
-@media(max-width:350px){.game-card .game-top img{width:52px;height:52px}.match-row .score-box{font-size:16px}.game-card .big-score{font-size:32px}}
-@media(forced-colors:active){
-  .match-row .score-box,.game-card .big-score{border:1px solid CanvasText;color:CanvasText;text-shadow:none;background:Canvas;box-shadow:none}
-  .match-row .club img,.game-card .game-top img{filter:none}
-}
+.match-row .score-box::before,.match-row .score-box::after,
+.game-card .big-score::before,.game-card .big-score::after{content:none;display:none}
+.match-row .score-box{min-width:0;width:100%;padding:0;line-height:1.15;font-size:21px;white-space:nowrap}
+.game-card .big-score{display:table;margin:10px auto 6px;padding:0;min-width:0;max-width:100%;font-size:44px;line-height:1.1}
+@media(min-width:700px){.match-row .club img{width:48px;height:48px}.game-card .game-top img{width:94px;height:94px}}
+@media(max-width:390px){.match-row .club img{width:34px;height:34px}.match-row .club{font-size:12px;gap:2px}.match-row{gap:3px;grid-template-columns:auto minmax(0,1fr) 43px minmax(0,1fr) 8px;padding:5px 4px}.match-row .score-box{font-size:18px}}
+@media(max-width:350px){.match-row .club img{width:28px;height:28px}.match-row .club{font-size:11px}.game-card .game-top img{width:68px;height:68px}.game-card .big-score{font-size:38px}}
+@media(forced-colors:active){.match-row .score-box,.game-card .big-score{color:CanvasText;text-shadow:none}.match-row .club img,.game-card .game-top img{filter:none}}

@@ -644,3 +644,30 @@ body{
     }
   }
 }
+
+/* ART 36 — lightweight season-statistics presentation; no blur or animation. */
+.stats-page{min-width:0}
+.stats-page .stats-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.stats-page .stats-modes button{min-width:0}
+.stats-page .stats-controls{flex-wrap:wrap}
+.stats-page .stats-controls select{flex:1 1 100%;width:100%}
+.stats-page .stats-controls input{flex:1 1 120px}
+.stat-podium-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0 15px}
+.stat-podium{min-width:0;position:relative;text-align:center;padding:7px 4px 10px;border:1px solid var(--medal,#568399);border-radius:11px;background:linear-gradient(145deg,color-mix(in srgb,var(--club,#18424f) 40%,#0b1c2b),#0b1d2e 75%);box-shadow:inset 0 1px 1px #d5f3ff48}
+.stat-podium[data-place="1"]{--medal:#d6b253}.stat-podium[data-place="2"]{--medal:#aebfca}.stat-podium[data-place="3"]{--medal:#bc8259}
+.stat-podium-top{display:flex;align-items:center;justify-content:space-between;padding:0 3px}
+.stat-podium-top b{display:grid;place-items:center;width:22px;height:24px;border:1px solid var(--medal);border-radius:6px;color:#fff;background:#142b3c}
+.stat-podium-top .mini-logo{width:26px;height:26px}
+.stat-podium-face{height:74px;display:grid;place-items:end center;overflow:hidden}
+.stat-podium-face img{width:100%;height:74px;object-fit:contain;object-position:center bottom}
+.stat-podium strong{display:block;min-height:2.5em;font-size:12px;line-height:1.2;overflow-wrap:anywhere}
+.stat-podium-value{display:block;font-weight:950;font-size:23px;font-variant-numeric:tabular-nums;color:#f1faff}
+.stat-podium small{font-size:10px;display:block;overflow-wrap:anywhere}
+.stats-page .stat-results{max-width:100%}
+.stats-page .stats-table th,.stats-page .stats-table td{padding:7px 6px}
+.stats-page .stats-table th.stat-active,.stats-page .stats-table td.stat-active{color:#8ce5f6;font-weight:900;background:#17394b}
+.stat-person{display:flex;align-items:center;gap:6px;text-align:left;white-space:normal;min-width:115px;max-width:155px}
+.stat-person img{width:38px;height:38px;flex:none;object-fit:contain;object-position:center bottom}
+.stats-more{width:100%;margin-top:8px;font-size:13px}
+@media(min-width:700px){.stat-podium-face,.stat-podium-face img{height:130px}.stat-podium strong{font-size:16px}.stat-podium-value{font-size:30px}}
+@media(forced-colors:active){.stat-podium{background:Canvas;border:1px solid CanvasText}.stat-podium-value{color:CanvasText}}

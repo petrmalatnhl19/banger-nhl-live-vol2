@@ -5,11 +5,9 @@ body{background:radial-gradient(ellipse at 12% 6%,#27648340,transparent 28%),rad
 .masthead.hero,.source-strip,.section,#nav{border-color:#69c5df;box-shadow:inset 0 1px 2px #c6f7ff9c,inset 0 0 12px #58c9ec25,0 0 13px #28b2e31c,0 6px 18px #0005}
 .masthead.hero,.section{position:relative;isolation:isolate}
 .masthead.hero::after,.section::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(ellipse 32% 5px at 28% 0%,#d1faffb0,transparent),radial-gradient(ellipse 28% 4px at 78% 100%,#60dbff80,transparent);box-shadow:inset 0 1px 5px #8ee6ff20}
-.masthead.hero{background:linear-gradient(90deg,#06132180,#06132124,#06132170),url('rink-banner.svg') center center/cover}
 .wordmark strong{color:#eafaff;background:linear-gradient(180deg,#fff 10%,#d1eafa 42%,#8db7ce 52%,#e9faff 90%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 2px 2px #00111f)}
 .club-badge,.flag{border-color:#83d8ea;box-shadow:inset 0 0 12px #60e7ff32,0 0 12px #38c8e54a}
 .source-strip{background:linear-gradient(115deg,#11374a,#0a2133 67%,#123b4e)}
-.section{background:linear-gradient(145deg,#173e54,#091b2b 68%,#0a2436)}
 .section-head{border-color:#6dc2dc50}
 .match-row,.game-card{background:linear-gradient(160deg,#d9faff17,transparent 34%),linear-gradient(110deg,var(--away,#21455c),#081d32 48%,var(--home,#21455c));border-color:#81c9e6;box-shadow:inset 0 1px 3px #d6f8ff70,inset 0 -2px 6px #65cef230,0 2px 6px #0005}
 .match-row{border-left-color:color-mix(in srgb,var(--away,#21455c) 55%,#ffd1ed);border-right-color:color-mix(in srgb,var(--home,#21455c) 45%,#91eeff)}
@@ -125,3 +123,11 @@ border-color:#6eafcd;box-shadow:inset 0 1px 2px #e6faff55,inset 0 -1px 3px #8ce5
 .club-news .mini-logo{filter:drop-shadow(0 2px 3px #000b) drop-shadow(0 0 5px #c9f5ff38)}
 .control-line input,.control-line select,.date-rail button,.filters button,.table-controls button{border-color:#649cb6;background:linear-gradient(150deg,#1b455d,#0c2539);box-shadow:inset 0 1px #b9efff35}
 .date-rail button.active,.filters button.active,.table-controls button.active{border-color:#a1efff;background:radial-gradient(ellipse 60% 4px at 50% 0%,#a6f7ff88,transparent),linear-gradient(145deg,#235b68,#0e3044);box-shadow:inset 0 0 8px #78eaff38}
+
+/* ART 09 — final optical finish. Existing layout and functionality untouched. */
+.section,.masthead.hero{border-color:#83c9df;box-shadow:inset 0 1px 1px #e1fbff99,inset 0 -1px 2px #79e7ff66,0 0 10px #36c7ed25,0 6px 18px #0006}
+.section::before{clip-path:none;opacity:.62;background:conic-gradient(from 224deg at 100% 0%,#a9eaff20 0deg 12deg,#397d9a12 12deg 24deg,#9deaff40 24deg 24.6deg,#b3edff12 24.6deg 39deg,transparent 39deg) top right/43% 90px no-repeat,conic-gradient(from 35deg at 0% 100%,#a9eaff22 0deg 15deg,#81dfff35 15deg 15.6deg,#2c749b18 15.6deg 30deg,transparent 30deg) bottom left/35% 65px no-repeat,repeating-linear-gradient(123deg,transparent 0 17px,#c3efff09 17px 18px,transparent 18px 29px) top right/36% 65px no-repeat}
+.section::after,.masthead.hero::after{background:radial-gradient(ellipse 20% 1.5px at 28% 0%,#eaffff,transparent),radial-gradient(ellipse 9% 4px at 28% 0%,#79eaff90,transparent),radial-gradient(ellipse 19% 1.5px at 75% 100%,#b4faff,transparent),radial-gradient(ellipse 8% 4px at 75% 100%,#55cfff80,transparent);box-shadow:none}
+.match-row,.game-card{background:radial-gradient(ellipse 30% 3px at 15% 0%,var(--away-light),transparent) padding-box,radial-gradient(ellipse 30% 3px at 86% 100%,var(--home-light),transparent) padding-box,linear-gradient(112deg,color-mix(in srgb,var(--away,#21455c) 88%,#0a1322),#071b2c 46%,#071b2c 54%,color-mix(in srgb,var(--home,#21455c) 88%,#0a1322)) padding-box,linear-gradient(110deg,var(--away-light),#557f99 48%,var(--home-light)) border-box;border-color:transparent;box-shadow:inset 0 1px 1px #e6faff40,0 2px 6px #0006}
+.leader-row,.standing-row{box-shadow:inset 0 1px 1px #c9f5ff55,inset 0 -1px #58c0dd35,0 2px 4px #0004}
+#nav{box-shadow:inset 0 1px 1px #c6f7ff80,0 -4px 14px #0008}

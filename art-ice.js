@@ -10,8 +10,8 @@ function iceTexture(seed,compact){
  const groups=compact?3:7;
  for(let i=0;i<groups;i++){
   const x=n(0,100),y=n(0,100),w=n(compact?25:22,92),h=n(22,95),a=n(33,105);
-  if(i%3===0){const cx=n(-20,120),cy=next()<.5?n(-65,8):n(102,165),rx=n(65,145),ry=n(80,165);tracks.push(arc(cx,cy,rx,ry,x,y,w,h,a));if(!compact&&next()<.7)tracks.push(arc(cx+n(-4,4),cy+n(3,8),rx+n(-3,4),ry+n(3,8),x,y,w,h,a*.48));}
-  else {const angle=n(8,174),width=n(.22,.62);tracks.push(line(angle,x,y,w,h,a,width));if(next()<.62)tracks.push(line(angle+n(-2,2),clamp(x+n(-5,5)),clamp(y+n(-5,5)),w*n(.77,.98),h*n(.77,.98),a*.45,width*.8));}
+  if(compact||i!==5||next()<.35){const horizontal=next()<.55;const cx=horizontal?n(10,90):(next()<.5?n(-45,-8):n(108,145)),cy=horizontal?(next()<.5?n(-48,-8):n(108,148)):n(10,90),rx=n(55,112),ry=n(65,132);tracks.push(arc(cx,cy,rx,ry,x,y,w,h,a));if(!compact&&next()<.48)tracks.push(arc(cx+n(-3,3),cy+n(2,5),rx+n(-2,3),ry+n(2,5),x,y,w,h,a*.42));}
+  else {const angle=n(8,174),width=n(.2,.42);tracks.push(line(angle,x,y,w*.55,h*.6,a*.58,width));}
  }
  const side=next()<.5?1:-1, cx=side===1?n(3,16):n(84,97),cy=n(7,93),dx=side*n(14,34),dy=n(-22,22);
  for(let i=0;i<(compact?12:30);i++){const t=next(),x=clamp(cx+dx*t+n(-4,4)),y=clamp(cy+dy*t+n(-4,4));powder.push(`radial-gradient(ellipse ${f(n(.4,1.65))}px ${f(n(.35,1.05))}px at ${f(x)}% ${f(y)}%,#e9faff${hex(n(42,142)*(1-.3*t))} 22%,transparent 100%)`);}

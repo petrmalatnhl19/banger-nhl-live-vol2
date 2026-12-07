@@ -79,3 +79,38 @@
   #nav button span{font-size:22px;line-height:1.1}
 }
 @media(max-width:350px){.match-row{grid-template-columns:53px minmax(0,1fr) 40px minmax(0,1fr) 9px;gap:3px;padding:6px 4px}.score-box{width:40px;font-size:18px}.match-row .club{font-size:11px;gap:2px}.match-row .club img{width:20px;height:20px}.status-pill{font-size:10px;max-width:53px}.player-name{font-size:12px}.standing-row .name{font-size:12px}.news-thumb{width:63px}}
+
+
+/* Final phone spacing - reference screenshot calibration. */
+@media(max-width:699px){
+ .source-strip{height:33px;min-height:33px;padding:3px 10px;margin:6px 0 7px}
+ .source-strip button{line-height:1;font-size:18px}
+ .section{padding:10px 12px 9px;margin-bottom:10px}
+ .section-head{min-height:26px;padding-bottom:6px;margin-bottom:4px}
+ .section-head h2{line-height:1.13}
+ .home-grid>.section:first-child .section-head{border-bottom:0;padding-bottom:0;margin-bottom:0;min-height:24px}
+ .home-grid>.section:first-child .section-sub{border-bottom:1px solid #52728666;padding-bottom:3px;margin:2px 0 7px;line-height:1.2}
+ .match-row{min-height:44px;margin:5px 0;padding:6px 7px;grid-template-columns:auto minmax(0,1fr) 48px minmax(0,1fr) 12px;gap:6px}
+ .match-row .club:nth-child(2){justify-content:flex-start;padding-left:7px}
+ .match-row .club:nth-child(4){justify-content:flex-end;padding-right:2px}
+ .match-row .club img{width:29px;height:29px}
+ .match-row .status-pill{font-weight:750}
+ .leader-row{height:44px;min-height:44px;margin:4px 0;gap:6px;background:linear-gradient(110deg,color-mix(in srgb,var(--club) 58%,#253244),#0b2031 76%)}
+ .leader-row .rank{height:19px;min-width:24px;font-size:15px}
+ .leader-row .mini-logo{width:23px;height:23px}
+ .leader-row .player-face{width:36px;height:39px}
+ .leader-row .player-name{font-weight:850;font-size:14px}
+ .standing-row{height:44px;min-height:44px;margin:4px 0;gap:8px}
+ .standing-row .mini-logo{width:31px;height:31px}
+ .standing-row .name{font-size:13.5px;font-weight:850}
+ .standing-labels{display:grid;grid-template-columns:17px minmax(0,1fr) 27px 28px;gap:10px;padding:4px 9px 5px;color:var(--muted);font-size:11px}
+ .standing-labels span:nth-child(n+3){text-align:center}
+ .news-card{padding:8px 11px 9px}
+ .news-meta b{color:#82d8ea}
+ .news-card .news-main h3{line-height:1.28}
+ .news-card summary{list-style:none}
+ .news-card summary::-webkit-details-marker{display:none}
+}
+@media(max-width:350px){.match-row{grid-template-columns:auto minmax(0,1fr) 40px minmax(0,1fr) 9px;gap:3px;padding:5px 4px}.match-row .club img{width:23px;height:23px}.match-row .club:nth-child(2){padding-left:0}.match-row .club:nth-child(4){padding-right:0}.leader-row .player-name{font-size:12px}.standing-row .name{font-size:12px}}
+
+.standing-labels{display:grid;grid-template-columns:18px minmax(0,1fr) 27px 28px;gap:10px;padding:4px 9px 5px;color:var(--muted);font-size:11px}.standing-labels span:nth-child(n+3){text-align:center}

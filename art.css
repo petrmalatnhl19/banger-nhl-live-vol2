@@ -574,3 +574,47 @@ body{
   .stats-table th,.stats-table td,.formation-players span{color:CanvasText;background:Canvas}
   .stats-table .stats-club .mini-logo,.arena-hero img,.match-center .mc-score img{filter:none}
 }
+
+/* ART 33R1 — UNIFIED HOME RANKINGS.
+   Apply the muted match-card palette to the two home leaderboards.
+   Preserve full podium borders, portraits and original logos. */
+.home-grid .leader-row,.home-grid .standing-row{
+  --ranking-tint:color-mix(in srgb,var(--club,#18424f) 40%,#0b1c2b);
+  --ranking-rank-width:26px;
+  background:linear-gradient(180deg,#c1eaff0b,transparent 55%,#020b151e),
+    linear-gradient(108deg,var(--ranking-tint),#0b1d2e 65%,#0b1d2e);
+  border-radius:10px;
+}
+.home-grid .leader-row::before,.home-grid .standing-row::before{opacity:.12}
+.home-grid .standing-row,.home-grid .standing-labels{
+  grid-template-columns:var(--ranking-rank-width,26px) 37px minmax(0,1fr) 28px 30px;
+}
+.home-grid .standing-row .rank{
+  --rank-top:#4a839f;--rank-bottom:#102d42;--rank-edge:#83c1dc;
+  width:var(--ranking-rank-width);min-width:0;height:27px;
+  border:1px solid var(--rank-edge);border-radius:7px;
+  background:linear-gradient(155deg,var(--rank-top),var(--rank-bottom) 70%);
+  color:#f8fcff;font-size:16px;line-height:1;font-weight:900;
+  box-shadow:inset 0 1px 1px #f4fcff83,inset 0 -1px 2px #0007,0 2px 3px #0007;
+  text-shadow:0 1px 1px #0009;
+}
+.home-grid .standing-row[data-rank="1"] .rank{--rank-top:#b99a39;--rank-bottom:#49340b;--rank-edge:#e9d084}
+.home-grid .standing-row[data-rank="2"] .rank{--rank-top:#a0b1bc;--rank-bottom:#344755;--rank-edge:#dfedf5}
+.home-grid .standing-row[data-rank="3"] .rank{--rank-top:#bb8051;--rank-bottom:#4c2817;--rank-edge:#e6ad7d}
+.home-grid .standing-row .points{color:#f1faff;font-weight:950;font-size:21px;text-shadow:0 1px 2px #0009}
+.home-grid .standing-row .played{color:#a8cadc}
+@media(max-width:390px){
+  .home-grid .standing-row,.home-grid .standing-labels{--ranking-rank-width:24px}
+  .home-grid .standing-row .rank{height:25px}
+  .home-grid .standing-row .points{font-size:19px}
+}
+@media(max-width:350px){
+  .home-grid .standing-row,.home-grid .standing-labels{--ranking-rank-width:22px;grid-template-columns:var(--ranking-rank-width) 30px minmax(0,1fr) 25px 27px;gap:5px}
+  .home-grid .standing-row .rank{font-size:14px}
+  .home-grid .standing-row .points{font-size:17px}
+}
+@media(forced-colors:active){
+  .home-grid .leader-row,.home-grid .standing-row{background:Canvas}
+  .home-grid .standing-row .rank{background:Canvas;border:1px solid CanvasText;color:CanvasText;box-shadow:none;text-shadow:none}
+  .home-grid .standing-row .played,.home-grid .standing-row .points{color:CanvasText;text-shadow:none}
+}

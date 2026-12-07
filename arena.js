@@ -10,7 +10,29 @@ const request=async url=>{const r=await fetch(url,{cache:'no-store',signal:Abort
 let snapshot=null, last=0, rosters=null,lineups=null,articles=null, tab='home', date=today(), filter='all', stat='players', rankBy='points', term='', lang='cs', seq=0, selected='DAL';
 try{const f=localStorage.getItem('banger-vol2-team');if(colors[f])selected=f}catch{}
 const setLogo=()=>{const img=$('#favorite-logo');img.src=`https://assets.nhle.com/logos/nhl/svg/${selected}_dark.svg`;img.alt=selected};setLogo();
-async function data(force=false){if(snapshot&&!force&&Date.now()-last<60000)return snapshot;try{let d;try{d=await request(raw)}catch{d=await request('data/nhl.json')}if(!d.scores||!Array.isArray(d.standings))throw Error('Neplatný formát dat');snapshot=d;last=Date.now();$('#source-label').textContent='NHL DATA · '+new Date(d.updatedAt).toLocaleTimeString('cs-CZ',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Prague'})+(Date.now()-Date.parse(d.updatedAt)>3600000?' · STARŠÍ DATA':'');return d}catch(e){if(snapshot)return snapshot;throw e}}
+
+// RELIABILITY 01: monotonic validated snapshots; share overlapping requests.
+let dataPending=null,dataFailed=false;
+const snapshotStamp=d=>{const t=Date.parse(d?.updatedAt);return Number.isFinite(t)?t:-Infinity};
+const validSnapshot=d=>Boolean(d&&Number.isFinite(snapshotStamp(d))&&snapshotStamp(d)<=Date.now()+300000&&d.scores&&typeof d.scores==='object'&&!Array.isArray(d.scores)&&Object.values(d.scores).every(games=>Array.isArray(games)&&games.every(g=>g&&g.id!=null&&g.awayTeam?.abbrev&&g.homeTeam?.abbrev))&&Array.isArray(d.standings));
+function updateSourceLabel(){
+  if(!snapshot)return;
+  $('#source-label').textContent='NHL DATA · '+new Date(snapshot.updatedAt).toLocaleTimeString('cs-CZ',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Prague'})+(Date.now()-snapshotStamp(snapshot)>3600000?' · STARŠÍ DATA':'')+(dataFailed?' · BEZ AKTUALIZACE':'');
+}
+async function data(force=false){
+  if(dataPending)return dataPending;
+  if(snapshot&&!force&&Date.now()-last<60000){updateSourceLabel();return snapshot}
+  dataPending=(async()=>{
+    try{
+      let d;
+      try{d=await request(raw);if(!validSnapshot(d)||snapshotStamp(d)<snapshotStamp(snapshot))throw Error('Starší nebo neplatný snímek')}
+      catch{d=await request('data/nhl.json');if(!validSnapshot(d)||snapshotStamp(d)<snapshotStamp(snapshot))throw Error('Starší nebo neplatný snímek')}
+      snapshot=d;last=Date.now();dataFailed=false;updateSourceLabel();return snapshot;
+    }catch(e){dataFailed=true;updateSourceLabel();if(snapshot)return snapshot;throw e}
+  })();
+  try{return await dataPending}finally{dataPending=null}
+}
+
 async function rosterData(){return rosters??=await request('nhl_rosters.json')}
 async function newsData(){if(articles)return articles;try{return articles=await request('https://raw.githubusercontent.com/petrmalatnhl19/banger-nhl-live-vol2/main/nhl_news.json')}catch{return articles=await request('nhl_news.json')}}
 const empty=(msg='Žádná data pro tuto sekci.')=>`<div class="empty">${esc(msg)}</div>`;
@@ -43,7 +65,48 @@ async function arena(d){const r=await rosterData(),t=d.standings.find(t=>t.teamA
 function rosterGroups(t,formations=false){return [['Útočníci',t.forwards,3,'Útok'],['Obránci',t.defense,2,'Obrana'],['Brankáři',t.goalies,0,'']].map(([l,list,size,label])=>{const items=Array.isArray(list)?list:[];const grouped=formations&&size>0&&items.length>0&&items.every(p=>Array.isArray(p)&&p.length===size&&p.every(n=>typeof n==='string'&&n.trim()));return `<h3 class="group-title">${l}</h3>${grouped?`<div class="formation-list">${items.map((p,i)=>`<div class="formation-line"><span class="formation-label">${label} ${i+1}</span><div class="formation-players" style="--formation-cols:${size}">${p.map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`).join('')}</div>`:`<div class="roster-grid">${items.length?items.map(p=>`<div class="roster-item">${esc(Array.isArray(p)?p.join(' · '):p)}</div>`).join(''):'<p class="roster-empty">Údaje nejsou dostupné.</p>'}</div>`}`}).join('')}
 async function rosterPage(d){const r=await rosterData();lineups??=await request('lineups.json').catch(()=>({teams:{}}));const club=Object.entries(r.teams||{}).find(([,t])=>t.abbrev===selected),l=club&&lineups.teams?.[club[0]];return section('Sestavy NHL',`<div class="control-line"><select id="club" aria-label="Klub">${d.standings.slice().sort((a,b)=>a.teamName.localeCompare(b.teamName)).map(t=>`<option value="${esc(t.teamAbbrev)}" ${t.teamAbbrev===selected?'selected':''}>${esc(t.teamName)}</option>`).join('')}</select></div><p class="section-sub">Archivní sestavy · ${esc(lineups.fetchedAt||'datum neuvedeno')}</p>`+(l?rosterGroups(l,true):empty('Sestava není v archivu.')))+section('Soupiska klubu',club?rosterGroups(club[1]):empty())}
 async function news(){const d=await newsData();return section('▤ NHL Novinky',`<p class="section-sub">Archivní články z oficiálního webu NHL · ${esc(d.updatedAt||'')}</p><div class="filters">${chip('🇨🇿 Česky','data-lang="cs"',lang==='cs')}${chip('🌐 English','data-lang="en"',lang==='en')}</div>`+ (newsOrder(safeNews(d).filter(a=>a.language===lang)).map(newsCard).join('')||empty()))}
-async function show(force=false){if(force)articles=null;const id=++seq;panel.innerHTML='<div class="loading">Načítám NHL data…</div>';$('#masthead').classList.toggle('hero',tab==='home');try{let html;if(tab==='news')html=await news();else{const d=await data(force);html=await ({home,games,stats,arena,lineups:rosterPage}[tab]||home)(d)}if(id===seq)panel.innerHTML=html}catch(e){if(id===seq)panel.innerHTML=section('Data nejsou dostupná',empty(e.message)+'<button data-refresh>Obnovit</button>')}}
+
+let renderedStamp='',renderedDay='',viewBusy=0,refreshBusy=false,lastInteraction=0;
+panel.addEventListener('pointerdown',()=>{lastInteraction=Date.now()},{passive:true});
+panel.addEventListener('pointerup',()=>{lastInteraction=Date.now()},{passive:true});
+panel.addEventListener('touchmove',()=>{lastInteraction=Date.now()},{passive:true});
+function refreshBlocked(){
+  return document.hidden||Date.now()-lastInteraction<2500||Boolean(document.querySelector('dialog[open]'))||
+    Boolean(panel.querySelector('details[open]'))||
+    Boolean(document.activeElement?.closest?.('input,select,textarea,[contenteditable]'))||
+    Boolean(window.getSelection?.()?.toString());
+}
+async function show(force=false,quiet=false){
+  if(force)articles=null;
+  const id=++seq,view=tab;viewBusy=id;
+  if(!quiet)panel.innerHTML='<div class="loading">Načítám NHL data…</div>';
+  $('#masthead').classList.toggle('hero',view==='home');
+  try{
+    let html,d;
+    if(view==='news')html=await news();
+    else{d=await data(force);html=await ({home,games,stats,arena,lineups:rosterPage}[view]||home)(d)}
+    if(id===seq){
+      if(quiet&&refreshBlocked())return;
+      const scroll=window.scrollY;
+      panel.innerHTML=html;renderedStamp=d?.updatedAt||'';renderedDay=today();
+      if(quiet)window.scrollTo(0,scroll);
+    }
+  }catch(e){if(id===seq&&!quiet)panel.innerHTML=section('Data nejsou dostupná',empty(e.message)+'<button data-refresh>Obnovit</button>')}
+  finally{if(viewBusy===id)viewBusy=0}
+}
+async function refreshVisible(){
+  updateSourceLabel();
+  if(refreshBusy||viewBusy||refreshBlocked()||!['home','games','arena'].includes(tab))return;
+  refreshBusy=true;const id=seq,view=tab;
+  try{
+    const d=await data(true);
+    if(id!==seq||view!==tab||viewBusy||refreshBlocked())return;
+    if(d.updatedAt!==renderedStamp||today()!==renderedDay)await show(false,true);
+  }catch{}finally{refreshBusy=false}
+}
+setInterval(refreshVisible,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshVisible()});
+
 function nav(t){if(t==='standings'){stat='standings';t='stats'}else if(t==='stats')stat='players';tab=t;document.querySelectorAll('#nav button').forEach(b=>{const active=b.dataset.tab===tab;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});window.scrollTo(0,0);show()}
 
 // ART 35 — SWIPE NAVIGATION. Follow the actual order of the bottom navigation.

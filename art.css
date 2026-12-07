@@ -245,3 +245,23 @@ body{
   .match-emblem .emblem-depth,.match-emblem .emblem-bevel,.match-emblem .emblem-light{visibility:hidden}
   .match-row .club .match-emblem .emblem-face,.game-card .game-top .match-emblem .emblem-face{filter:none}
 }
+
+/* ART 24 — LEGENDARY EMBLEMS: six-team SVG material pilot.
+   Original face remains crisp; lighting is clipped to its alpha silhouette. */
+.legendary-emblem{overflow:visible}
+.match-row .club .legendary-emblem .emblem-face,.game-card .game-top .legendary-emblem .emblem-face{filter:var(--legend-filter,none)}
+.match-row .legendary-emblem[data-legend-club="DAL"]{--legend-filter:url(#legend-DAL-small)}
+.game-card .legendary-emblem[data-legend-club="DAL"]{--legend-filter:url(#legend-DAL-large)}
+.match-row .legendary-emblem[data-legend-club="COL"]{--legend-filter:url(#legend-COL-small)}
+.game-card .legendary-emblem[data-legend-club="COL"]{--legend-filter:url(#legend-COL-large)}
+.match-row .legendary-emblem[data-legend-club="VGK"]{--legend-filter:url(#legend-VGK-small)}
+.game-card .legendary-emblem[data-legend-club="VGK"]{--legend-filter:url(#legend-VGK-large)}
+.match-row .legendary-emblem[data-legend-club="TBL"]{--legend-filter:url(#legend-TBL-small)}
+.game-card .legendary-emblem[data-legend-club="TBL"]{--legend-filter:url(#legend-TBL-large)}
+.match-row .legendary-emblem[data-legend-club="NJD"]{--legend-filter:url(#legend-NJD-small)}
+.game-card .legendary-emblem[data-legend-club="NJD"]{--legend-filter:url(#legend-NJD-large)}
+.match-row .legendary-emblem[data-legend-club="SEA"]{--legend-filter:url(#legend-SEA-small)}
+.game-card .legendary-emblem[data-legend-club="SEA"]{--legend-filter:url(#legend-SEA-large)}
+.game-card .game-top .legendary-emblem--away{transform:perspective(420px) rotateY(15deg) rotateZ(-3deg)}
+.game-card .game-top .legendary-emblem--home{transform:perspective(420px) rotateY(-15deg) rotateZ(3deg)}
+@media(forced-colors:active){.match-row .club .legendary-emblem .emblem-face,.game-card .game-top .legendary-emblem .emblem-face{filter:none}}

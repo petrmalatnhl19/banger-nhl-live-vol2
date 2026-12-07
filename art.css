@@ -1,10 +1,10 @@
 /* BANGER FROZEN ART 2027 — phase 01: light, glass and club energy.
    Decorative layer only. Existing layout, assets and data remain unchanged. */
 :root{--art-ice:#8beaff;--art-glow:#24bce0;--art-dark:#061725}
-body{background:linear-gradient(132deg,transparent 0 17%,#4fa4cd0b 17.1% 23%,transparent 23.1% 73%,#4fa4cd0c 73.1% 81%,transparent 81.1%),radial-gradient(ellipse at 50% 0%,#174b67 0,transparent 43%),linear-gradient(180deg,#071827,#050e19)}
+body{background:radial-gradient(ellipse at 12% 6%,#27648340,transparent 28%),radial-gradient(ellipse at 94% 36%,#124c6940,transparent 25%),linear-gradient(180deg,#071827,#050e19)}
 .masthead.hero,.source-strip,.section,#nav{border-color:#69c5df;box-shadow:inset 0 1px 2px #c6f7ff9c,inset 0 0 12px #58c9ec25,0 0 13px #28b2e31c,0 6px 18px #0005}
 .masthead.hero,.section{position:relative;isolation:isolate}
-.masthead.hero::after,.section::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:linear-gradient(132deg,transparent 0 64%,#8fe6ff14 64.2% 72%,#a2edff32 72.1% 72.3%,transparent 72.5%),linear-gradient(150deg,#d4f7ff12,transparent 33%);box-shadow:inset 0 1px 7px #8ee6ff25}
+.masthead.hero::after,.section::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(ellipse 32% 5px at 28% 0%,#d1faffb0,transparent),radial-gradient(ellipse 28% 4px at 78% 100%,#60dbff80,transparent);box-shadow:inset 0 1px 5px #8ee6ff20}
 .masthead.hero{background:linear-gradient(90deg,#06132180,#06132124,#06132170),url('rink-banner.svg') center center/cover}
 .wordmark strong{color:#eafaff;background:linear-gradient(180deg,#fff 10%,#d1eafa 42%,#8db7ce 52%,#e9faff 90%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 2px 2px #00111f)}
 .club-badge,.flag{border-color:#83d8ea;box-shadow:inset 0 0 12px #60e7ff32,0 0 12px #38c8e54a}
@@ -21,3 +21,10 @@ body{background:linear-gradient(132deg,transparent 0 17%,#4fa4cd0b 17.1% 23%,tra
 #nav{background:linear-gradient(160deg,#163d51,#081a2b 65%);border-top-color:#8ce5f7}
 #nav button.active{border-color:#a6f5f8;background:linear-gradient(145deg,#22646b,#0a2837);box-shadow:inset 0 0 10px #66faff50,0 0 12px #48dbe63a}
 @media (hover:hover){.match-row:hover,.game-card:hover{border-color:#ccf7ff;box-shadow:inset 0 0 12px #8ce9ff44,0 0 12px #48c8e44a}}
+
+/* ART 02 — crystalline corner facets and localized edge reflections. */
+.section::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:conic-gradient(from 224deg at 100% 0%,#b4efff25 0deg 17deg,#246b8c17 17deg 32deg,#78dfff33 32deg 33deg,#8fe7ff0c 33deg 49deg,transparent 49deg),conic-gradient(from 35deg at 0% 100%,#8fe7ff20 0deg 18deg,#276c8b13 18deg 42deg,#a4eaff38 42deg 43deg,transparent 43deg);clip-path:polygon(55% 0,100% 0,100% 38%,0 100%,0 70%,27% 100%,100% 100%,100% 60%);opacity:.65}
+.section{background:radial-gradient(ellipse 45% 75px at 50% 0%,#28759648,transparent),linear-gradient(145deg,#173e54,#091b2b 68%,#0a2436);box-shadow:inset 0 1px 2px #c6f7ff8c,inset 0 -1px 4px #52d8ff45,0 0 12px #28b2e31c,0 6px 18px #0005}
+.match-row,.game-card{background:radial-gradient(ellipse 60% 5px at 17% 0%,#fff5,transparent),radial-gradient(ellipse 55% 5px at 88% 100%,#b0efff55,transparent),linear-gradient(110deg,var(--away,#21455c),#081d32 48%,var(--home,#21455c));box-shadow:inset 0 1px 2px #e4faff50,inset 0 -1px 4px #65cef228,0 2px 6px #0005}
+.leader-row,.standing-row{background:radial-gradient(ellipse 48% 3px at 20% 0%,#e0f6ff40,transparent),linear-gradient(110deg,color-mix(in srgb,var(--club,#18424f) 72%,#263549),#0b2031 76%)}
+#nav button.active{background:radial-gradient(ellipse 70% 8px at 50% 0%,#b6ffff80,transparent),linear-gradient(145deg,#22646b,#0a2837);box-shadow:inset 0 0 8px #66faff50,0 0 10px #48dbe63a}

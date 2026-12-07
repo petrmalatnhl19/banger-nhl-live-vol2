@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish a link-only NHL news index from official public news pages."""
+"""Publish official NHL article links and optional source thumbnail URLs."""
 import json
 import re
 from datetime import datetime, timezone
@@ -53,7 +53,7 @@ class ArticleMeta(HTMLParser):
         if tag != "meta":
             return
         key = (attrs.get("property") or attrs.get("name") or "").lower()
-        if key in ("article:published_time", "og:title", "og:description", "description"):
+        if key in ("article:published_time", "og:title", "og:description", "description", "og:image", "og:image:secure_url"):
             self.values[key] = attrs.get("content", "")
     def handle_data(self, data):
         if self.in_jsonld:
@@ -62,6 +62,25 @@ class ArticleMeta(HTMLParser):
         if tag == "script" and self.in_jsonld:
             self.blocks.append("".join(self.jsonld))
             self.in_jsonld = False
+
+def allowed_image(value, article_url):
+    """Allow only public HTTPS URLs on known official NHL image hosts."""
+    if isinstance(value, dict):
+        value = value.get("url") or value.get("contentUrl")
+    if isinstance(value, list):
+        return next((candidate for item in value if (candidate := allowed_image(item, article_url))), "")
+    if not isinstance(value, str) or not value.strip():
+        return ""
+    try:
+        candidate = urljoin(article_url, unescape(value.strip()))
+        parsed = urlparse(candidate)
+        if (parsed.scheme == "https" and parsed.netloc in
+                ("media.d3.nhle.com", "assets.nhle.com", "www.nhl.com", "nhl.com")
+                and parsed.path and not re.search(r'[\s\\<>"\']', candidate)):
+            return candidate
+    except ValueError:
+        pass
+    return ""
 
 def fetch_metadata(url):
     req = Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "text/html"})
@@ -88,6 +107,9 @@ def fetch_metadata(url):
                     for source_key, target_key in (("headline", "headline"), ("description", "description"), ("datePublished", "publishedAt")):
                         if isinstance(node.get(source_key), str) and node[source_key].strip():
                             result[target_key] = unescape(node[source_key]).strip()
+                    image = allowed_image(node.get("image"), url)
+                    if image and not result.get("imageUrl"):
+                        result["imageUrl"] = image
                 stack.extend(v for v in node.values() if isinstance(v, (list, dict)))
     published = result.get("publishedAt") or values.get("article:published_time", "")
     if published:
@@ -102,6 +124,10 @@ def fetch_metadata(url):
     description = values.get("description") or values.get("og:description")
     if description and not result.get("description"):
         result["description"] = unescape(description).strip()
+    if not result.get("imageUrl"):
+        image = allowed_image(values.get("og:image:secure_url"), url) or allowed_image(values.get("og:image"), url)
+        if image:
+            result["imageUrl"] = image
     return result
 
 def load(language, source):
@@ -148,9 +174,20 @@ def main():
                 def enrich(article):
                     previous = old_by_url.get(article['url'], {})
                     article.update({key: previous[key] for key in ('headline', 'description', 'publishedAt') if previous.get(key)})
-                    if not article.get('publishedAt') or not article.get('headline'):
+                    image = allowed_image(previous.get('imageUrl'), article['url'])
+                    if image:
+                        article['imageUrl'] = image
+                    checked = previous.get('imageCheckedAt')
+                    if checked:
+                        article['imageCheckedAt'] = checked
+                    try:
+                        recent = bool(checked) and 0 <= (datetime.now(timezone.utc) - datetime.fromisoformat(checked)).total_seconds() < 86400
+                    except (ValueError, TypeError):
+                        recent = False
+                    if not article.get('publishedAt') or not article.get('headline') or (not article.get('imageUrl') and not recent):
                         try:
                             article.update(fetch_metadata(article['url']))
+                            article['imageCheckedAt'] = datetime.now(timezone.utc).isoformat()
                         except Exception as exc:
                             print(f"Metadata unavailable: {article['url']} ({exc})")
                     return article

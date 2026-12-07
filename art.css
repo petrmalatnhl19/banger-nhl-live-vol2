@@ -71,3 +71,13 @@ border-color:#6eafcd;box-shadow:inset 0 1px 2px #e6faff55,inset 0 -1px 3px #8ce5
 .match-row .club{ text-shadow:0 1px 3px #0009 }
 .match-row .status-pill{box-shadow:inset 0 1px #b1e6f52b;background:linear-gradient(155deg,#123b50,#081f32)}
 .masthead .club-badge img{width:100%;height:100%;max-width:42px;max-height:42px}
+
+/* ART 05 — premium player cards, no layout changes. */
+.leader-row{position:relative;isolation:isolate;background:radial-gradient(ellipse 32% 115% at 17% 80%,color-mix(in srgb,var(--club,#18424f) 85%,transparent),transparent),linear-gradient(115deg,color-mix(in srgb,var(--club,#18424f) 78%,#24394c),#0b2031 72%);box-shadow:inset 0 1px 2px #c9f5ff45,inset 0 -1px #58c0dd35,0 2px 4px #0004}
+.leader-row::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(ellipse 45% 3px at 25% 0%,#d1f6ff72,transparent),linear-gradient(125deg,transparent 30%,#d6f5ff12 30.5% 31%,transparent 31.5%)}
+.leader-row .player-face{transform:scale(1.13);transform-origin:center bottom;filter:drop-shadow(0 0 4px #a5eaff45) drop-shadow(0 2px 2px #0008)}
+.leader-row .rank{background:linear-gradient(160deg,#5ca5bd,#164b68 60%,#12384e);box-shadow:inset 0 1px 2px #d5faff80,0 2px 4px #0006}
+.leader-row .value{background:radial-gradient(ellipse 80% 6px at 50% 0%,#91edff55,transparent),linear-gradient(155deg,#17485c,#071e30 75%);box-shadow:inset 0 0 5px #8cecff30,0 0 6px #49cee42b;border-color:#94e9ff;font-variant-numeric:tabular-nums}
+.leader-row .mini-logo{filter:drop-shadow(0 1px 2px #000a) drop-shadow(0 0 3px #c9f7ff35)}
+.standing-row{box-shadow:inset 0 1px 2px #c9f5ff40,inset 0 -1px #58c0dd35}
+.standing-row .points{font-variant-numeric:tabular-nums;text-shadow:0 0 7px #65d9ff44}

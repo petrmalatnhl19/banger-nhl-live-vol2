@@ -183,53 +183,52 @@ body{
   .leader-row::before,.standing-row::before,.news-card::before{display:none}
 }
 
-/* ART 21 — CLUB MEDALLIONS. Official NHL SVGs on sculpted club-color pucks.
-   Scope: compact match rows and full game cards; no new logo assets. */
-.match-row,.game-card{--medal-size:32px}
-.match-medallion{
-  --medal-club:var(--away,#21455c);
-  --medal-rim:color-mix(in srgb,var(--medal-club) 45%,#d1e8f4);
-  --medal-shine:color-mix(in srgb,var(--medal-club) 32%,#e7faff);
-  box-sizing:border-box;position:relative;display:grid;place-items:center;
-  isolation:isolate;flex:0 0 var(--medal-size);width:var(--medal-size);height:var(--medal-size);
-  border-radius:50%;border:1px solid var(--medal-rim);
-  background:
-    radial-gradient(ellipse at 29% 15%,#f0fcff80,transparent 28%),
-    conic-gradient(from 25deg,#b2ccda 0deg,#314a5e 65deg,#0b1722 125deg,#809bab 186deg,#294357 230deg,#b6d2e0 300deg,#e1f3fc 360deg);
-  box-shadow:inset 0 1px 1px #effaff9c,inset 0 -2px 2px #02070c,
-    0 2px 0 #02070e,0 3px 4px #000b,0 0 6px color-mix(in srgb,var(--medal-club) 65%,transparent);
-  vertical-align:middle;
+
+/* ART 22 — SCULPTED CLUB EMBLEMS.
+   Extrusion follows the official SVG alpha silhouette. No disks or backplates.
+   Only the four schedule logo slots use this decorative wrapper. */
+.match-row,.game-card{--emblem-size:33px;--emblem-depth:2px;--emblem-side:1px;--emblem-bevel-depth:1px}
+.match-emblem{
+  --emblem-club:var(--away,#21455c);
+  --emblem-offset:var(--emblem-side);
+  position:relative;display:grid;place-items:center;isolation:isolate;
+  box-sizing:border-box;flex:0 0 var(--emblem-size);width:var(--emblem-size);height:var(--emblem-size);
+  vertical-align:middle;overflow:visible;
 }
-.match-medallion--home{--medal-club:var(--home,#21455c)}
-.match-medallion::before{
-  content:"";position:absolute;inset:2px;border-radius:inherit;z-index:-1;
-  background:radial-gradient(ellipse at 26% 13%,#d8f6ff38,transparent 42%),
-    radial-gradient(ellipse at 75% 86%,var(--medal-club),transparent 58%),
-    linear-gradient(145deg,color-mix(in srgb,var(--medal-club) 52%,#192e42),#071523 73%);
-  border:1px solid color-mix(in srgb,var(--medal-club) 50%,#b5d4e5);
-  box-shadow:inset 0 1px 2px #e6faff40,inset 0 -2px 3px #0009;
+.match-emblem--home{--emblem-club:var(--home,#21455c);--emblem-offset:calc(-1 * var(--emblem-side))}
+.match-row .club .match-emblem img,.game-card .game-top .match-emblem img{
+  grid-area:1/1;display:block;width:100%;height:100%;max-width:none;object-fit:contain;flex:none;
+  margin:0;padding:0;border:0;background:none;pointer-events:none;
 }
-.match-medallion::after{
-  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
-  background:radial-gradient(ellipse 32% 5% at 29% 3%,#ffffffb0,transparent),
-    radial-gradient(ellipse 35% 4% at 75% 97%,var(--medal-shine),transparent);
+.match-row .club .match-emblem .emblem-depth,.game-card .game-top .match-emblem .emblem-depth{
+  z-index:0;transform:translate(var(--emblem-offset),var(--emblem-depth));
+  filter:grayscale(1) brightness(.32) drop-shadow(0 1px 0 #02060c) drop-shadow(0 2px 2px #000b);
 }
-.match-row .club .match-medallion img,.game-card .game-top .match-medallion img{
-  display:block;width:78%;height:78%;max-width:none;object-fit:contain;flex:none;
-  filter:drop-shadow(0 1px 0 #000d) drop-shadow(0 2px 2px #000a);
+.match-row .club .match-emblem .emblem-bevel,.game-card .game-top .match-emblem .emblem-bevel{
+  z-index:1;transform:translate(calc(var(--emblem-offset) * .5),var(--emblem-bevel-depth));
+  filter:grayscale(.85) brightness(.75) drop-shadow(0 1px 0 #9cb1c0b0);
+}
+.match-row .club .match-emblem .emblem-face,.game-card .game-top .match-emblem .emblem-face{
+  z-index:2;
+  filter:drop-shadow(-.45px -.65px 0 #e7f7ffbf) drop-shadow(.4px .7px 0 #091523aa)
+    drop-shadow(0 0 3px color-mix(in srgb,var(--emblem-club) 65%,transparent));
+}
+.match-row .club .match-emblem .emblem-light,.game-card .game-top .match-emblem .emblem-light{
+  z-index:3;opacity:.34;filter:brightness(1.55) saturate(.72);
+  clip-path:polygon(0 0,100% 0,100% 14%,0 55%);
 }
 .match-row .club{gap:4px}
-.game-card .game-top{--medal-size:70px;gap:8px;isolation:isolate}
-.game-card .game-top .match-medallion{
-  border-width:2px;
-  box-shadow:inset 0 2px 2px #e1f5ffb0,inset 0 -4px 4px #02070d,
-    0 3px 0 #08121c,0 5px 0 #030a12,0 8px 9px #000b,
-    0 0 15px color-mix(in srgb,var(--medal-club) 75%,transparent);
+.game-card .game-top{--emblem-size:76px;--emblem-depth:5px;--emblem-side:3px;--emblem-bevel-depth:2px;gap:8px;isolation:isolate}
+.game-card .game-top .match-emblem--away{transform:perspective(350px) rotateY(17deg) rotateZ(-4deg)}
+.game-card .game-top .match-emblem--home{transform:perspective(350px) rotateY(-17deg) rotateZ(4deg)}
+.game-card .game-top .match-emblem .emblem-face{
+  filter:drop-shadow(-.8px -1px 0 #e5f7ffc9) drop-shadow(.6px 1px 0 #071321)
+    drop-shadow(0 0 6px color-mix(in srgb,var(--emblem-club) 65%,transparent));
 }
-.game-card .game-top .match-medallion::before{inset:4px}
-.game-card .game-top .match-medallion--away{transform:perspective(280px) rotateY(12deg) rotateZ(-5deg)}
-.game-card .game-top .match-medallion--home{transform:perspective(280px) rotateY(-12deg) rotateZ(5deg)}
-.game-card .game-top>span:not(.match-medallion){min-width:0;flex:1}
-@media(min-width:700px){.match-row{--medal-size:38px}.game-card .game-top{--medal-size:82px}}
-@media(max-width:350px){.match-row{--medal-size:24px}.match-row .club{gap:2px}.game-card .game-top{--medal-size:58px}.game-card .game-top>span:not(.match-medallion){font-size:17px}}
-@media(forced-colors:active){.match-medallion{border:1px solid CanvasText;background:Canvas;box-shadow:none}.match-medallion::before,.match-medallion::after{display:none}}
+.game-card .game-top>span:not(.match-emblem){min-width:0;flex:1}
+@media(min-width:700px){.match-row{--emblem-size:38px}.game-card .game-top{--emblem-size:90px}}
+@media(max-width:350px){.match-row{--emblem-size:24px}.match-row .club{gap:2px}.game-card .game-top{--emblem-size:61px}.game-card .game-top>span:not(.match-emblem){font-size:17px}}
+@media(forced-colors:active){
+  .match-emblem .emblem-depth,.match-emblem .emblem-bevel,.match-emblem .emblem-light{visibility:hidden}
+  .match-row .club .match-emblem .emblem-face,.game-card .game-top .match-emblem .emblem-face{filter:none}
+}

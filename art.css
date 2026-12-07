@@ -38,3 +38,22 @@ body{background:radial-gradient(ellipse at 12% 6%,#27648340,transparent 28%),rad
 .masthead .club-badge img{width:78%;height:78%;object-fit:contain;filter:drop-shadow(0 2px 3px #000b)}
 .masthead .wordmark strong{background:linear-gradient(180deg,#fff 8%,#edfaff 37%,#a1c6dc 51%,#e7f8ff 68%,#9cc8df 98%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 2px #00111f) drop-shadow(0 0 5px #63bde638)}
 .masthead .wordmark i{text-shadow:0 0 7px #fc527d55}
+
+/* ART 04 — colored edge lighting and broadcast-style score plates. */
+.match-row,.game-card{
+  --away-light:color-mix(in srgb,var(--away,#21455c) 55%,#fff);
+  --home-light:color-mix(in srgb,var(--home,#21455c) 55%,#b5efff);
+  border:1px solid transparent;
+  background:radial-gradient(ellipse 42% 8px at 12% 0%,var(--away-light),transparent) padding-box,
+    radial-gradient(ellipse 42% 7px at 89% 100%,var(--home-light),transparent) padding-box,
+    linear-gradient(118deg,color-mix(in srgb,var(--away,#21455c) 85%,#090f1c),#081b2d 45%,#081b2d 55%,color-mix(in srgb,var(--home,#21455c) 85%,#090f1c)) padding-box,
+    linear-gradient(110deg,var(--away-light),#537d99 47%,#537d99 53%,var(--home-light)) border-box;
+  box-shadow:inset 0 1px 3px #f0fbff25,inset 0 -1px 4px #a5eaff25,0 2px 6px #0006;
+}
+.match-row .club img{flex:none;filter:drop-shadow(0 2px 2px #000b) drop-shadow(0 0 3px #a6d9ff30)}
+.match-row .score-box{background:linear-gradient(155deg,#b3e8fa40,transparent 36%),linear-gradient(180deg,#32617c 0%,#193a50 48%,#092536 52%,#0b2a3e 100%);box-shadow:inset 0 1px 1px #e1faffb0,inset 0 -1px 2px #7bb7cf55,0 2px 5px #0009;border:1px solid #82c9de85;transform:skew(-4deg);font-variant-numeric:tabular-nums}
+.match-row .status-pill{background:linear-gradient(150deg,#14374b,#071e31)}
+.match-row:active{filter:brightness(1.13)}
+@media(min-width:351px) and (max-width:699px){.match-row .club img{width:32px;height:32px}.match-row .club{gap:4px}.match-row .club:nth-child(2){padding-left:3px}.match-row .club:nth-child(4){padding-right:0}}
+@media(max-width:350px){.match-row .club img{width:23px;height:23px}}
+.match-row[data-live="true"] .status-pill{color:#8dffdb;border-color:#64e5bd;box-shadow:inset 0 0 7px #48f4b51c,0 0 6px #48f4b520}

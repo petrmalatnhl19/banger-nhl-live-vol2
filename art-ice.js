@@ -3,20 +3,49 @@
 function iceTexture(seed,compact){
  let state=seed>>>0;
  const next=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296};
- const n=(a,b)=>a+(b-a)*next(),f=v=>Number(v.toFixed(2)),hex=v=>Math.round(v).toString(16).padStart(2,"0"),clamp=v=>Math.max(1,Math.min(99,v));
- const tracks=[],powder=[];
- const line=(angle,x,y,w,h,alpha,width)=>`linear-gradient(${f(angle)}deg,transparent calc(50% - ${f(width+.55)}px),#08243845 calc(50% - ${f(width)}px),#d9f6ff${hex(alpha)} 50%,transparent calc(50% + ${f(width)}px)) ${f(x)}% ${f(y)}%/${f(w)}% ${f(h)}% no-repeat`;
- const arc=(cx,cy,rx,ry,x,y,w,h,alpha)=>`radial-gradient(ellipse ${f(rx)}% ${f(ry)}% at ${f(cx)}% ${f(cy)}%,transparent calc(100% - 1.2px),#08243850 calc(100% - .7px),#d6f4ff${hex(alpha)} 100%,transparent calc(100% + .55px)) ${f(x)}% ${f(y)}%/${f(w)}% ${f(h)}% no-repeat`;
- const groups=compact?3:7;
+ const n=(a,b)=>a+(b-a)*next(),f=v=>Number(v.toFixed(2)),hex=v=>Math.round(Math.max(0,Math.min(255,v))).toString(16).padStart(2,"0"),clamp=v=>Math.max(1,Math.min(99,v));
+ const tracks=[],powder=[],stops=[];
+ const arc=(p,offset,alpha)=>`radial-gradient(ellipse ${f(p.rx+offset)}% ${f(p.ry+offset)}% at ${f(p.cx)}% ${f(p.cy)}%,transparent calc(100% - 1.15px),#08243845 calc(100% - .7px),#d6f4ff${hex(alpha)} 100%,transparent calc(100% + .5px)) ${f(p.x)}% ${f(p.y)}%/${f(p.w)}% ${f(p.h)}% no-repeat`;
+ const point=(p,t)=>({x:p.x*(1-p.w/100)+p.w*(p.cx+p.rx*Math.cos(t))/100,y:p.y*(1-p.h/100)+p.h*(p.cy+p.ry*Math.sin(t))/100});
+ const visible=(p,t)=>{const x=p.cx+p.rx*Math.cos(t),y=p.cy+p.ry*Math.sin(t);return x>3&&x<97&&y>3&&y<97};
+ const groups=compact?3:7, stopGroup=compact?1:3;
  for(let i=0;i<groups;i++){
-  const x=n(0,100),y=n(0,100),w=n(compact?25:22,92),h=n(22,95),a=n(33,105);
-  if(compact||i!==5||next()<.35){const horizontal=next()<.55;const cx=horizontal?n(10,90):(next()<.5?n(-45,-8):n(108,145)),cy=horizontal?(next()<.5?n(-48,-8):n(108,148)):n(10,90),rx=n(55,112),ry=n(65,132);tracks.push(arc(cx,cy,rx,ry,x,y,w,h,a));if(!compact&&next()<.48)tracks.push(arc(cx+n(-3,3),cy+n(2,5),rx+n(-2,3),ry+n(2,5),x,y,w,h,a*.42));}
-  else {const angle=n(8,174),width=n(.2,.42);tracks.push(line(angle,x,y,w*.55,h*.6,a*.58,width));}
+  // Longer turns cross the surface; short, tighter turns collect near the edges.
+  const braking=i===stopGroup, horizontal=next()<.67, side=next()<.5;
+  let p,segment;
+  for(let attempt=0;attempt<24;attempt++){
+   const w=braking?n(35,65):n(44,94),h=compact?n(65,100):braking?n(24,49):n(38,95);
+   const cx=horizontal?n(17,83):(side?n(-48,-12):n(112,148)),cy=horizontal?(side?n(-50,-12):n(112,150)):n(17,83);
+   const rx=horizontal?n(48,105):Math.abs(cx-50)*n(.7,1.08),ry=horizontal?Math.abs(cy-50)*n(.7,1.08):n(48,105);
+   p={x:braking?(side?n(0,30):n(70,100)):n(0,100),y:n(0,100),w,h,cx,cy,rx,ry};
+   let run=[],best=[];
+   for(let j=0;j<=144;j++){const t=2*Math.PI*j/144;if(visible(p,t)){run.push(t);if(run.length>best.length)best=run.slice();}else run=[];}
+   if(best.length>=7){segment=best;break;}
+  }
+  if(!segment)continue;
+  const alpha=braking?n(85,123):n(28,85);
+  tracks.push(arc(p,0,alpha));
+  if(braking||next()<.46)tracks.push(arc(p,n(2,5),alpha*.48));
+  if(braking||(!compact&&i===5)){
+   const dir=next()<.5?1:-1,k=dir===1?Math.floor(segment.length*.78):Math.floor(segment.length*.22),t=segment[k],q=point(p,t);
+   // Normal and tangent come from the same ellipse as the visible groove.
+   const tx=-p.rx*Math.sin(t)*p.w/100*dir,ty=p.ry*Math.cos(t)*p.h/100*dir,L=Math.hypot(tx,ty)||1;
+   const ux=tx/L,uy=ty/L,normal=next()<.5?1:-1;
+   stops.push({x:q.x,y:q.y,ux,uy,nx:-uy*normal,ny:ux*normal});
+  }
  }
- const side=next()<.5?1:-1, cx=side===1?n(3,16):n(84,97),cy=n(7,93),dx=side*n(14,34),dy=n(-22,22);
- for(let i=0;i<(compact?12:30);i++){const t=next(),x=clamp(cx+dx*t+n(-4,4)),y=clamp(cy+dy*t+n(-4,4));powder.push(`radial-gradient(ellipse ${f(n(.4,1.65))}px ${f(n(.35,1.05))}px at ${f(x)}% ${f(y)}%,#e9faff${hex(n(42,142)*(1-.3*t))} 22%,transparent 100%)`);}
- for(let i=0;i<4;i++){const t=(i+.3)/4;powder.push(`radial-gradient(ellipse ${f(n(12,21)+20*t)}px ${f(n(5,9)+7*t)}px at ${f(clamp(cx+dx*t))}% ${f(clamp(cy+dy*t))}%,#d1efff${hex(42-20*t)},#b2d8e90c 50%,transparent 100%)`);}
- return {tracks:tracks.join(","),powder:powder.join(",")};
+ if(!tracks.length){tracks.push("radial-gradient(ellipse 75% 100% at 50% 115%,transparent 99%,#d6f4ff44 100%,transparent 101%)");}
+ // Snow is deposited just outside a real braking groove, spreading along its direction.
+ for(const s of stops){
+  const count=compact?12:18;
+  for(let i=0;i<count;i++){
+   const t=next(),along=n(-3,10)*t,across=n(1,7)*(1+t*.5);
+   const x=clamp(s.x+s.ux*along+s.nx*across+n(-1.5,1.5)),y=clamp(s.y+s.uy*along+s.ny*across+n(-1.5,1.5));
+   powder.push(`radial-gradient(ellipse ${f(n(.45,1.65))}px ${f(n(.35,1.05))}px at ${f(x)}% ${f(y)}%,#e9faff${hex(n(58,160)*(1-.35*t))} 22%,transparent 100%)`);
+  }
+  for(let i=0;i<4;i++){const t=(i+.3)/4,x=clamp(s.x+s.ux*(t*9-2)+s.nx*(2+t*5)),y=clamp(s.y+s.uy*(t*9-2)+s.ny*(2+t*5));powder.push(`radial-gradient(ellipse ${f(n(12,21)+16*t)}px ${f(n(4,8)+5*t)}px at ${f(x)}% ${f(y)}%,#d1efff${hex(50-27*t)},#b2d8e90c 50%,transparent 100%)`);}
+ }
+ return {tracks:tracks.join(","),powder:powder.join(",")||"linear-gradient(transparent,transparent)"};
 }
 function installIce(){
  const selector=".section,.masthead.hero,.match-row,.game-card,.leader-row,.standing-row,.news-card,.match-center";

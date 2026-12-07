@@ -1,4 +1,4 @@
-/* ART 18: select independent crops of one local ice photograph.
+/* ART 19: select independent crops of the generated stadium ice texture.
    Only CSS custom properties; no data fetching or continuous animation. */
 (()=>{"use strict";
  const selector=".section,.masthead.hero,.source-strip,#nav,.match-row,.game-card,.leader-row,.standing-row,.news-card,.match-center";
@@ -6,8 +6,8 @@
  const observer=typeof ResizeObserver==="function"?new ResizeObserver(entries=>{
    for(const {target,contentRect:{width,height}} of entries){
      if(width<=0||height<=0)continue;
-     const aspect=384/216;
-     const overscan=Math.max(width,height*aspect,384)*1.25;
+     const aspect=640/360;
+     const overscan=Math.max(width,height*aspect,520)*1.12;
      target.style.setProperty("--ice-photo-size",Math.ceil(overscan)+"px "+Math.ceil(overscan/aspect)+"px");
    }
  }):null;

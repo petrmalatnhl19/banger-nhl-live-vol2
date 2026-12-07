@@ -132,35 +132,52 @@ border-color:#6eafcd;box-shadow:inset 0 1px 2px #e6faff55,inset 0 -1px 3px #8ce5
 .leader-row,.standing-row{box-shadow:inset 0 1px 1px #c9f5ff55,inset 0 -1px #58c0dd35,0 2px 4px #0004}
 #nav{box-shadow:inset 0 1px 1px #c6f7ff80,0 -4px 14px #0008}
 
-/* ART 18 — REAL ICE TEXTURE.
-   Local generated raster texture; CSS light and existing team colors.
-   No artificial skate paths, external dependencies or repeating tiles. */
-:root{--ice-photo:url("ice-texture.webp?v=18");--ice-photo-position:50% 50%;--ice-photo-size:cover}
-body{background:linear-gradient(180deg,#071827e0,#050e19f5),var(--ice-photo) center top/100% auto no-repeat,#050e19}
+/* ART 19 — STADIUM ICE: neutral ice surface, authentic image grain,
+   cool-white reflected arena lights and restrained club-color overlays. */
+:root{--ice-photo:url("stadium-ice.webp?v=19");--ice-photo-position:50% 50%;--ice-photo-size:cover}
+body{
+  background:linear-gradient(165deg,#081a2cc9,#040f1ded 75%),
+    var(--ice-photo) center top/cover no-repeat fixed,#050f1c;
+}
 .section{
-  background:radial-gradient(ellipse 80% 90px at 20% 0%,#2867836b,transparent),linear-gradient(150deg,#143e57,#0a2133 68%,#10374c);
-  border-color:#9cdaeb;
-  box-shadow:inset 0 0 0 1px #e1fbff29,inset 0 0 5px #8ce8ff36,0 0 9px #39c5eb24,0 6px 18px #0006;
+  background:linear-gradient(145deg,#19374b,#0a2133 70%,#153446);
+  border-color:#a6c5d5;
+  box-shadow:inset 0 0 0 1px #effaff28,inset 0 1px 5px #d5f3ff38,0 3px 14px #0007;
 }
 .section::before,.match-row::before,.game-card::before,.leader-row::before,.standing-row::before,.news-card::before{
   content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
   background:var(--ice-photo) var(--ice-photo-position)/var(--ice-photo-size) no-repeat;
-  clip-path:none;opacity:.38;mix-blend-mode:screen;transform:none;
+  clip-path:none;transform:none;
+}
+.section::before{
+  background:linear-gradient(110deg,#10283a45,#091b2c82 55%,#102d4050),
+    var(--ice-photo) var(--ice-photo-position)/var(--ice-photo-size) no-repeat;
+  opacity:.86;mix-blend-mode:normal;
+}
+.section::after{
+  background:radial-gradient(ellipse 32% 5px at 14% 0%,#f0fcffad,transparent),
+    radial-gradient(ellipse 25% 3px at 83% 100%,#e0f6ff72,transparent),
+    radial-gradient(ellipse 52% 30px at 28% 0%,#d1e6f118,transparent);
+  box-shadow:inset 0 1px 1px #e6f4ff45;
 }
 .match-row,.game-card,.leader-row,.standing-row,.news-card{position:relative;isolation:isolate}
-.match-row::before,.leader-row::before,.standing-row::before{opacity:.23}
-.game-card::before,.news-card::before{opacity:.27}
+.match-row::before,.leader-row::before,.standing-row::before{opacity:.30;mix-blend-mode:screen}
+.game-card::before,.news-card::before{opacity:.38;mix-blend-mode:screen}
 .masthead.hero::after{
-  background:linear-gradient(180deg,#061321b0,transparent 55%),var(--ice-photo) var(--ice-photo-position)/var(--ice-photo-size) no-repeat;
-  opacity:.22;mix-blend-mode:screen;
+  background:var(--ice-photo) var(--ice-photo-position)/var(--ice-photo-size) no-repeat;
+  mask-image:linear-gradient(180deg,transparent 35%,#000 85%);
+  opacity:.38;mix-blend-mode:screen;
 }
 .source-strip,#nav{
-  background:linear-gradient(155deg,#153f54a8,#081e30e6 74%),var(--ice-photo) var(--ice-photo-position)/var(--ice-photo-size) no-repeat,#0b263c;
-  border-color:#8ad9ee;
+  background:linear-gradient(150deg,#10283bb8,#061727e3 74%),
+    var(--ice-photo) var(--ice-photo-position)/var(--ice-photo-size) no-repeat,#0b263c;
+  border-color:#a1c8da;
 }
 .match-center{
-  background:linear-gradient(160deg,#102c41a8,#081b2de8),var(--ice-photo) var(--ice-photo-position)/var(--ice-photo-size) no-repeat,#081b2d;
+  background:linear-gradient(150deg,#0d263b99,#081b2de8),
+    var(--ice-photo) var(--ice-photo-position)/var(--ice-photo-size) no-repeat,#081b2d;
 }
+.section-head,.section-sub{ text-shadow:0 1px 3px #031221cc }
 @media(forced-colors:active){
   .section::before,.section::after,.masthead.hero::after,.match-row::before,.game-card::before,
   .leader-row::before,.standing-row::before,.news-card::before{display:none}

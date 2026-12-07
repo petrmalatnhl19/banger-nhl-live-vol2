@@ -214,3 +214,40 @@ body{
 @media(max-width:390px){.match-row .club img{width:34px;height:34px}.match-row .club{font-size:12px;gap:2px}.match-row{gap:3px;grid-template-columns:auto minmax(0,1fr) 43px minmax(0,1fr) 8px;padding:5px 4px}.match-row .score-box{font-size:18px}}
 @media(max-width:350px){.match-row .club img{width:28px;height:28px}.match-row .club{font-size:11px}.game-card .game-top img{width:68px;height:68px}.game-card .big-score{font-size:38px}}
 @media(forced-colors:active){.match-row .score-box,.game-card .big-score{color:CanvasText;text-shadow:none}.match-row .club img,.game-card .game-top img{filter:none}}
+
+/* ART 28 — MATCH ROW PERFECTION.
+   Fixed status and score tracks keep every result aligned.
+   Winner decoration uses completed results only, not projections. */
+.match-row{
+  --match-status:58px;--match-score:50px;--match-logo:46px;
+  grid-template-columns:var(--match-status) minmax(0,1fr) var(--match-score) minmax(0,1fr) 9px;
+  align-items:center;gap:4px;padding:5px 5px;min-height:54px;
+}
+.match-row .status-pill{
+  width:100%;max-width:none;justify-self:stretch;
+  font-size:10px;padding:5px 1px;text-align:center;white-space:nowrap;
+}
+.match-row .club{gap:3px;white-space:nowrap;min-width:0}
+.match-row .club img{width:var(--match-logo);height:var(--match-logo)}
+.match-row .club:nth-child(2){justify-content:flex-start;padding:0}
+.match-row .club:nth-child(4){justify-content:flex-end;padding:0}
+.match-row .score-box{text-align:center;justify-self:center;white-space:nowrap;font-size:20px}
+.match-row[data-winner="away"] .club:nth-child(2),
+.match-row[data-winner="home"] .club:nth-child(4){color:#fff;text-shadow:0 1px 2px #000,0 0 5px #d5faff45}
+.match-row[data-winner="away"] .club:nth-child(2) img,
+.match-row[data-winner="home"] .club:nth-child(4) img,
+.game-card[data-winner="away"] .game-top img:first-child,
+.game-card[data-winner="home"] .game-top img:last-child{
+  filter:drop-shadow(0 1px 0 #020914) drop-shadow(0 2px 2px #0009) drop-shadow(0 0 2px #ddfaff85);
+}
+.match-row[data-winner="away"] .club:nth-child(4),
+.match-row[data-winner="home"] .club:nth-child(2){color:#b8cbd8}
+.game-card[data-live="true"]::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  box-shadow:inset 0 0 0 1px #7af7e0,inset 0 0 9px #57d8c733;opacity:.65;
+}
+@media(prefers-reduced-motion:no-preference){.game-card[data-live="true"]::after{animation:art-energy-breathe 4s ease-in-out infinite}}
+@media(min-width:700px){.match-row{--match-status:68px;--match-score:62px;--match-logo:54px;min-height:64px}.match-row .score-box{font-size:23px}.match-row .status-pill{font-size:11px}}
+@media(max-width:390px){.match-row{--match-status:57px;--match-score:46px;--match-logo:40px;gap:3px;padding:4px;min-height:50px}.match-row .club{font-size:12px;gap:2px}.match-row .score-box{font-size:19px}}
+@media(max-width:350px){.match-row{--match-status:51px;--match-score:41px;--match-logo:32px;grid-template-columns:var(--match-status) minmax(0,1fr) var(--match-score) minmax(0,1fr) 8px;gap:2px;padding:4px 3px;min-height:44px}.match-row .club{font-size:11px}.match-row .score-box{font-size:17px}.match-row .status-pill{font-size:9px}}
+@media(forced-colors:active){.match-row[data-winner] .club{color:CanvasText;text-shadow:none}.match-row[data-winner] .club img,.game-card[data-winner] .game-top img{filter:none}.game-card[data-live="true"]::after{display:none}}

@@ -1,11 +1,11 @@
-name: Refresh basic NHL data
+name: Refresh basic NHL data and news
 on:
   schedule:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/refresh-nhl.mjs', '.github/workflows/nhl-data.yml']
+    paths: ['scripts/refresh-nhl.mjs', 'scripts/update_nhl_news.py', '.github/workflows/nhl-data.yml']
 permissions:
   contents: write
 concurrency:
@@ -14,19 +14,21 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: node scripts/refresh-nhl.mjs
+      - name: Refresh official NHL news
+        run: python3 scripts/update_nhl_news.py
       - name: Save verified snapshot
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/nhl.json
+          git add data/nhl.json nhl_news.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Refresh official NHL data'
+          git commit -m 'Refresh official NHL data and news'
           git pull --rebase origin main
           git push origin HEAD:main

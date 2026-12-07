@@ -45,6 +45,48 @@ async function rosterPage(d){const r=await rosterData();lineups??=await request(
 async function news(){const d=await newsData();return section('▤ NHL Novinky',`<p class="section-sub">Archivní články z oficiálního webu NHL · ${esc(d.updatedAt||'')}</p><div class="filters">${chip('🇨🇿 Česky','data-lang="cs"',lang==='cs')}${chip('🌐 English','data-lang="en"',lang==='en')}</div>`+ (newsOrder(safeNews(d).filter(a=>a.language===lang)).map(newsCard).join('')||empty()))}
 async function show(force=false){if(force)articles=null;const id=++seq;panel.innerHTML='<div class="loading">Načítám NHL data…</div>';$('#masthead').classList.toggle('hero',tab==='home');try{let html;if(tab==='news')html=await news();else{const d=await data(force);html=await ({home,games,stats,arena,lineups:rosterPage}[tab]||home)(d)}if(id===seq)panel.innerHTML=html}catch(e){if(id===seq)panel.innerHTML=section('Data nejsou dostupná',empty(e.message)+'<button data-refresh>Obnovit</button>')}}
 function nav(t){if(t==='standings'){stat='standings';t='stats'}else if(t==='stats')stat='players';tab=t;document.querySelectorAll('#nav button').forEach(b=>{const active=b.dataset.tab===tab;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});window.scrollTo(0,0);show()}
+
+// ART 35 — SWIPE NAVIGATION. Follow the actual order of the bottom navigation.
+// Do not intercept vertical scrolling, nested horizontal scrollers or native controls.
+function swipeTab(order,current,dx,dy,elapsed){
+  if(elapsed<0||elapsed>1400||Math.abs(dx)<70||Math.abs(dy)>65||Math.abs(dx)<1.6*Math.abs(dy))return null;
+  const i=order.indexOf(current);
+  return i<0?null:order[i+(dx<0?1:-1)]||null;
+}
+function installSwipeNavigation(){
+  let start=null;
+  const blocked='input,select,textarea,label,summary,details,a,[contenteditable],.table-wrap,.date-rail,.table-controls,.control-line,.filters,[data-no-swipe],dialog,button:not(.match-row)';
+  const modalOpen=()=>Boolean(document.querySelector('dialog[open]'));
+  panel.addEventListener('touchstart',e=>{
+    start=null;
+    if(e.touches.length!==1||modalOpen()||e.target.closest?.(blocked))return;
+    const t=e.touches[0];
+    // Reserve the physical screen edges for Android/iOS navigation gestures.
+    if(t.clientX<24||t.clientX>window.innerWidth-24)return;
+    start={id:t.identifier,x:t.clientX,y:t.clientY,at:e.timeStamp,tab};
+  },{passive:true});
+  panel.addEventListener('touchmove',e=>{
+    if(!start)return;
+    if(e.touches.length!==1){start=null;return}
+    const t=e.touches[0];
+    if(t.identifier!==start.id){start=null;return}
+    const dx=Math.abs(t.clientX-start.x),dy=Math.abs(t.clientY-start.y);
+    if(dy>20&&dy>dx){start=null}
+  },{passive:true});
+  panel.addEventListener('touchcancel',()=>{start=null},{passive:true});
+  panel.addEventListener('touchend',e=>{
+    const s=start;start=null;
+    if(!s||e.touches.length||s.tab!==tab||modalOpen())return;
+    const t=Array.from(e.changedTouches).find(t=>t.identifier===s.id);
+    if(!t)return;
+    const order=Array.from(document.querySelectorAll('#nav button[data-tab]'),b=>b.dataset.tab);
+    const next=swipeTab(order,tab,t.clientX-s.x,t.clientY-s.y,e.timeStamp-s.at);
+    if(!next)return;
+    if(e.cancelable)e.preventDefault();
+    nav(next);
+  },{passive:false});
+}
+installSwipeNavigation();
 document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-tab]');if(!b)return;const d=b.dataset;if(d.tab){e.preventDefault();nav(d.tab)}else if(d.refresh!==undefined)show(true);else if(d.gameDay){date=d.gameDay;filter='all';nav('games')}else if(d.date){date=d.date;filter='all';show()}else if(d.step){date=shift(date,Number(d.step));filter='all';show()}else if(d.filter){filter=d.filter;show()}else if(d.stat){stat=d.stat;term='';show()}else if(d.search!==undefined){term=$('#search')?.value||'';show()}else if(d.lang){lang=d.lang;show()}});
 document.addEventListener('change',e=>{const t=e.target;if(t.id==='date'){date=t.value;filter='all';show()}else if(t.id==='rank-by'){rankBy=t.value;show()}else if(t.id==='club'){selected=t.value;try{localStorage.setItem('banger-vol2-team',selected)}catch{}setLogo();show()}});
 document.addEventListener('load',e=>{if(e.target instanceof HTMLImageElement&&e.target.classList.contains('news-photo')&&e.target.naturalWidth>0)e.target.classList.add('news-photo-ready')},true);

@@ -322,3 +322,16 @@ body{
 @media(max-width:390px){.leader-row{--portrait-width:65px;--portrait-height:58px;--leader-rank:24px;gap:5px;padding:2px 5px 0;min-height:51px}.leader-portrait{height:48px}.leader-row .rank{height:25px}.leader-player{gap:3px}.leader-row .player-name{font-size:13px}.leader-row .mini-logo{width:27px;height:27px}.leader-row .value{font-size:19px}}
 @media(max-width:350px){.leader-row{--portrait-width:51px;--portrait-height:53px;--leader-rank:22px;gap:4px}.leader-row .rank{font-size:14px}.leader-row .player-name{font-size:12px}.leader-row .mini-logo{width:23px;height:23px}.leader-row .player-face:not(.player-face--fallback){transform:translateX(-50%) scale(1.09)}.leader-watermark{width:49px;height:47px;right:-2px}.leader-row .value{font-size:17px}.standing-row,.standing-labels{grid-template-columns:17px 30px minmax(0,1fr) 25px 27px;gap:5px}.standing-row .mini-logo{width:30px;height:30px}.standing-row .points{font-size:15px}}
 @media(forced-colors:active){.leader-row .rank{border:1px solid CanvasText;color:CanvasText;background:Canvas;box-shadow:none;text-shadow:none}.leader-row .value,.leader-row .point-unit{color:CanvasText;text-shadow:none}.leader-watermark{display:none}.leader-row .player-face,.leader-row .mini-logo{filter:none}}
+
+/* ART 29R4 — PODIUM TRIM. Metallic edges only, with unchanged card geometry. */
+.leader-row[data-rank="1"],.home-grid .standing-row[data-rank="1"]{--podium-edge:#d6b253;--podium-light:#ffe7a0;--podium-shadow:#8f691c}
+.leader-row[data-rank="2"],.home-grid .standing-row[data-rank="2"]{--podium-edge:#aebfca;--podium-light:#edf7ff;--podium-shadow:#6a8294}
+.leader-row[data-rank="3"],.home-grid .standing-row[data-rank="3"]{--podium-edge:#bc8259;--podium-light:#f3c59d;--podium-shadow:#824c2e}
+.leader-row:is([data-rank="1"],[data-rank="2"],[data-rank="3"]),
+.home-grid .standing-row[data-rank]:is([data-rank="1"],[data-rank="2"],[data-rank="3"]){
+  border-color:var(--podium-edge);
+  box-shadow:inset 0 1px 1px var(--podium-light),inset 0 -1px 1px var(--podium-shadow),0 0 4px color-mix(in srgb,var(--podium-edge) 22%,transparent),0 2px 4px #0006;
+}
+@media(forced-colors:active){
+  .leader-row:is([data-rank="1"],[data-rank="2"],[data-rank="3"]),.home-grid .standing-row[data-rank]:is([data-rank="1"],[data-rank="2"],[data-rank="3"]){border-color:CanvasText;box-shadow:none}
+}

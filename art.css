@@ -184,50 +184,63 @@ body{
 }
 
 
-/* ART 22 — SCULPTED CLUB EMBLEMS.
-   Extrusion follows the official SVG alpha silhouette. No disks or backplates.
-   Only the four schedule logo slots use this decorative wrapper. */
-.match-row,.game-card{--emblem-size:33px;--emblem-depth:2px;--emblem-side:1px;--emblem-bevel-depth:1px}
+/* ART 23 — RAZOR CUT EMBLEMS.
+   Hard-edged extrusion from the original SVG silhouette. Crisp zero-blur
+   shadows, directional bevel and a restrained, angular surface highlight. */
+.match-row,.game-card{
+  --emblem-size:34px;--edge-step:.65px;--edge-y:.85px;
+  --edge-low:1.6px;--edge-high:.55px;
+}
 .match-emblem{
   --emblem-club:var(--away,#21455c);
-  --emblem-offset:var(--emblem-side);
+  --emblem-metal:color-mix(in srgb,var(--emblem-club) 35%,#d1e5ef);
+  --emblem-cut:color-mix(in srgb,var(--emblem-club) 58%,#07111d);
+  --edge-x:var(--edge-step);
   position:relative;display:grid;place-items:center;isolation:isolate;
   box-sizing:border-box;flex:0 0 var(--emblem-size);width:var(--emblem-size);height:var(--emblem-size);
   vertical-align:middle;overflow:visible;
 }
-.match-emblem--home{--emblem-club:var(--home,#21455c);--emblem-offset:calc(-1 * var(--emblem-side))}
+.match-emblem--home{--emblem-club:var(--home,#21455c);--edge-x:calc(-1 * var(--edge-step))}
 .match-row .club .match-emblem img,.game-card .game-top .match-emblem img{
   grid-area:1/1;display:block;width:100%;height:100%;max-width:none;object-fit:contain;flex:none;
   margin:0;padding:0;border:0;background:none;pointer-events:none;
 }
+/* Connected, opaque sidewall: all drop-shadow blur radii deliberately zero. */
 .match-row .club .match-emblem .emblem-depth,.game-card .game-top .match-emblem .emblem-depth{
-  z-index:0;transform:translate(var(--emblem-offset),var(--emblem-depth));
-  filter:grayscale(1) brightness(.32) drop-shadow(0 1px 0 #02060c) drop-shadow(0 2px 2px #000b);
+  z-index:0;
+  filter:brightness(0)
+    drop-shadow(var(--edge-x) var(--edge-y) 0 #02060c)
+    drop-shadow(var(--edge-x) var(--edge-y) 0 var(--emblem-cut))
+    drop-shadow(var(--edge-x) var(--edge-y) 0 #030b15);
 }
+/* Offset metallic ridge follows the mark's exact silhouette. */
 .match-row .club .match-emblem .emblem-bevel,.game-card .game-top .match-emblem .emblem-bevel{
-  z-index:1;transform:translate(calc(var(--emblem-offset) * .5),var(--emblem-bevel-depth));
-  filter:grayscale(.85) brightness(.75) drop-shadow(0 1px 0 #9cb1c0b0);
+  z-index:1;transform:translate(var(--edge-x),var(--edge-low));
+  filter:brightness(0) invert(.63) drop-shadow(0 var(--edge-high) 0 var(--emblem-metal));
 }
+/* Original colors and vector detail remain the front face. */
 .match-row .club .match-emblem .emblem-face,.game-card .game-top .match-emblem .emblem-face{
   z-index:2;
-  filter:drop-shadow(-.45px -.65px 0 #e7f7ffbf) drop-shadow(.4px .7px 0 #091523aa)
-    drop-shadow(0 0 3px color-mix(in srgb,var(--emblem-club) 65%,transparent));
+  filter:drop-shadow(calc(-1 * var(--edge-high)) calc(-1 * var(--edge-high)) 0 #e0f6ff)
+    drop-shadow(var(--edge-high) var(--edge-high) 0 #071321);
 }
+/* Specular highlight only on the source silhouette, never a halo. */
 .match-row .club .match-emblem .emblem-light,.game-card .game-top .match-emblem .emblem-light{
-  z-index:3;opacity:.34;filter:brightness(1.55) saturate(.72);
-  clip-path:polygon(0 0,100% 0,100% 14%,0 55%);
+  z-index:3;opacity:.19;filter:brightness(1.7);
+  clip-path:polygon(0 0,100% 0,100% 12%,0 46%);
 }
 .match-row .club{gap:4px}
-.game-card .game-top{--emblem-size:76px;--emblem-depth:5px;--emblem-side:3px;--emblem-bevel-depth:2px;gap:8px;isolation:isolate}
-.game-card .game-top .match-emblem--away{transform:perspective(350px) rotateY(17deg) rotateZ(-4deg)}
-.game-card .game-top .match-emblem--home{transform:perspective(350px) rotateY(-17deg) rotateZ(4deg)}
-.game-card .game-top .match-emblem .emblem-face{
-  filter:drop-shadow(-.8px -1px 0 #e5f7ffc9) drop-shadow(.6px 1px 0 #071321)
-    drop-shadow(0 0 6px color-mix(in srgb,var(--emblem-club) 65%,transparent));
+.game-card .game-top{
+  --emblem-size:86px;--edge-step:1.5px;--edge-y:1.85px;
+  --edge-low:3px;--edge-high:.85px;
+  gap:9px;isolation:isolate;
 }
+.game-card .game-top .match-emblem--away{transform:perspective(420px) rotateY(21deg) rotateZ(-6deg)}
+.game-card .game-top .match-emblem--home{transform:perspective(420px) rotateY(-21deg) rotateZ(6deg)}
+.game-card .game-top .match-emblem .emblem-light{opacity:.27}
 .game-card .game-top>span:not(.match-emblem){min-width:0;flex:1}
-@media(min-width:700px){.match-row{--emblem-size:38px}.game-card .game-top{--emblem-size:90px}}
-@media(max-width:350px){.match-row{--emblem-size:24px}.match-row .club{gap:2px}.game-card .game-top{--emblem-size:61px}.game-card .game-top>span:not(.match-emblem){font-size:17px}}
+@media(min-width:700px){.match-row{--emblem-size:39px}.game-card .game-top{--emblem-size:100px}}
+@media(max-width:350px){.match-row{--emblem-size:24px;--edge-step:.5px;--edge-y:.6px;--edge-high:.4px}.match-row .club{gap:2px}.game-card .game-top{--emblem-size:65px}.game-card .game-top>span:not(.match-emblem){font-size:17px}}
 @media(forced-colors:active){
   .match-emblem .emblem-depth,.match-emblem .emblem-bevel,.match-emblem .emblem-light{visibility:hidden}
   .match-row .club .match-emblem .emblem-face,.game-card .game-top .match-emblem .emblem-face{filter:none}

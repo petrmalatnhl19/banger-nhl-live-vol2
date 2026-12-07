@@ -108,3 +108,20 @@ border-color:#6eafcd;box-shadow:inset 0 1px 2px #e6faff55,inset 0 -1px 3px #8ce5
 .match-center .mc-goal-score{background:linear-gradient(145deg,#735a3433,#122b3d);box-shadow:inset 0 1px #ffdc9544}
 .match-center .mc-player-list>div{background:linear-gradient(110deg,#15384a,#0d263a)}
 .match-center .mc-player-list>div:nth-child(even){background:linear-gradient(110deg,#194052,#123047)}
+
+/* ART 08 — unified secondary screens; decorative CSS only. */
+.arena-hero{position:relative;isolation:isolate;border-color:#84cfe1;border-bottom-color:var(--club,#369b83);box-shadow:inset 0 1px 5px #c4f4ff85,inset 0 -2px 9px #60d9ff35,0 6px 18px #0006}
+.arena-hero::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 70% 0%,#8ceaff38,transparent 58%),linear-gradient(135deg,transparent 72%,#9eeaff20 72.3% 82%,transparent 82.3%)}
+.arena-hero img{box-shadow:inset 0 0 10px #8ceaff35,0 0 12px #63d8ee38;border-color:#85d2e6}
+.arena-hero h1{text-shadow:0 2px 5px #000,0 0 12px #8bdcff40}
+.table-wrap{border-color:#65a9c2;box-shadow:inset 0 1px 3px #a9efff44,0 3px 9px #0004}
+.stats-table th{background:linear-gradient(155deg,#24536c,#103047);box-shadow:inset 0 1px #b4efff35}
+.stats-table td{font-variant-numeric:tabular-nums}
+.stats-table tr:nth-child(even){background:linear-gradient(90deg,#15364b,#102b41)}
+.roster-item{background:radial-gradient(ellipse 60% 3px at 30% 0%,#b4efff55,transparent),linear-gradient(145deg,#193c50,#0c263b);border-color:#558ba3;box-shadow:inset 0 1px 2px #c9f5ff25}
+.group-title{text-shadow:0 0 8px #65d9ff30}
+.news-card{background:radial-gradient(ellipse 42% 3px at 22% 0%,#c9f5ff80,transparent),linear-gradient(145deg,#193e52,#0a2133 75%);border-color:#619db6;border-left-color:#8ae8ff;box-shadow:inset 0 1px 3px #bdefff28,0 3px 7px #0004}
+.news-thumb,.club-news{border-color:#77b6cb;box-shadow:inset 0 1px 4px #d1f6ff65,inset 0 -2px 6px #65cef233,0 2px 5px #0005}
+.club-news .mini-logo{filter:drop-shadow(0 2px 3px #000b) drop-shadow(0 0 5px #c9f5ff38)}
+.control-line input,.control-line select,.date-rail button,.filters button,.table-controls button{border-color:#649cb6;background:linear-gradient(150deg,#1b455d,#0c2539);box-shadow:inset 0 1px #b9efff35}
+.date-rail button.active,.filters button.active,.table-controls button.active{border-color:#a1efff;background:radial-gradient(ellipse 60% 4px at 50% 0%,#a6f7ff88,transparent),linear-gradient(145deg,#235b68,#0e3044);box-shadow:inset 0 0 8px #78eaff38}

@@ -396,3 +396,66 @@ body{
 .news-card .news-photo.news-photo-ready{opacity:1}
 @media(min-width:700px){.news-card .news-main{grid-template-columns:76px minmax(0,1fr)}.news-card .news-thumb{width:76px;height:66px}.news-card .news-thumb .mini-logo{width:62px;height:62px}.news-card.news-featured .news-main{grid-template-columns:100px minmax(0,1fr)}.news-card.news-featured .news-thumb{width:100px;height:85px}.news-card.news-featured .news-thumb .mini-logo{width:82px;height:82px}}
 @media(max-width:350px){.news-card .news-main{grid-template-columns:50px minmax(0,1fr);gap:6px}.news-card .news-thumb{width:50px;height:49px}.news-card .news-thumb .mini-logo{width:44px;height:44px}.news-card .news-copy{padding-left:6px}.news-card.news-featured .news-main{grid-template-columns:65px minmax(0,1fr);gap:7px}.news-card.news-featured .news-thumb{width:65px;height:61px}.news-card.news-featured .news-thumb .mini-logo{width:57px;height:57px}}
+
+/* ART 32 — ARENA SIGNATURE.
+   Only the header and primary navigation; all content card rules stay intact. */
+.masthead{
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  gap:8px;isolation:isolate;position:relative;
+  border-color:#6198b1;
+  background:linear-gradient(110deg,#0b2031,#071523 65%,#102839);
+  box-shadow:inset 0 1px 1px #e2f8ff65,0 3px 12px #0007;
+}
+.masthead.hero{
+  background:
+    linear-gradient(90deg,#030d1ab0 0%,#06132132 42%,#04101e29 65%,#04101e8a 100%),
+    url('rink-banner.svg') center center/cover;
+  box-shadow:inset 0 1px 2px #e3faff98,inset 0 -2px 3px #72c9e655,0 4px 14px #0009;
+}
+.masthead.hero::before{
+  background:
+    conic-gradient(from 147deg at 24% 0%,transparent 0deg,#b3eaff32 18deg,#75caff0e 35deg,transparent 46deg),
+    conic-gradient(from 147deg at 76% 0%,transparent 0deg,#b3eaff32 18deg,#75caff0e 35deg,transparent 46deg),
+    radial-gradient(ellipse 4% 5% at 24% 1%,#f0fcff,transparent),
+    radial-gradient(ellipse 4% 5% at 76% 1%,#f0fcff,transparent),
+    radial-gradient(ellipse 45% 3px at 50% 99%,#b0e8ff83,transparent);
+}
+.masthead .wordmark{position:relative;z-index:1;min-width:0;transform:skew(-6deg)}
+.masthead .wordmark strong{
+  font-size:clamp(22px,6.7vw,46px);letter-spacing:-.055em;line-height:1;
+  background:linear-gradient(180deg,#fff 3%,#e8f4fc 39%,#8facbf 50%,#dcebf5 59%,#9fbdd0 100%);
+  background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 1px 0 #1c344b) drop-shadow(0 2px 0 #03101d) drop-shadow(0 3px 3px #000b);
+}
+.masthead .wordmark span{font-size:clamp(10px,2.7vw,16px);letter-spacing:.21em;margin-top:5px;text-shadow:0 2px 2px #000b}
+.masthead .wordmark i{color:#ff7189;text-shadow:0 1px 2px #270a16}
+.masthead .club-badge,.masthead .flag{
+  width:clamp(44px,13vw,64px);height:clamp(44px,13vw,64px);
+  border:1px solid #85b9d1;border-radius:50%;
+  background:radial-gradient(ellipse at 42% 14%,#35546b,#0d2539 55%,#050e1a);
+  box-shadow:inset 0 1px 2px #d8f6ff8c,inset 0 -2px 2px #020913,0 2px 5px #0009;
+}
+.masthead .club-badge{padding:5px}
+.masthead .club-badge img{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;filter:drop-shadow(0 2px 2px #000b)}
+.masthead .flag{font-size:clamp(23px,7vw,34px)}
+#nav{
+  gap:2px;
+  background:linear-gradient(180deg,#0e273be8,#050e1cf5 85%),var(--ice-photo) center/cover;
+  border-top:1px solid #80b4c8;box-shadow:inset 0 1px 0 #c0e8ff45,0 -4px 16px #0009;
+}
+#nav button{position:relative;border-radius:12px;gap:4px;color:#a6c1d2;font-weight:750}
+#nav button span{display:grid;place-items:center;line-height:1;color:inherit}
+#nav button span svg{width:24px;height:24px;stroke-width:1.9}
+#nav button.active{
+  color:#f2fcff;border-color:#82c3d6;
+  background:linear-gradient(150deg,#214b5f,#0b2335 72%);
+  box-shadow:inset 0 1px 1px #c5f8ff55,inset 0 -1px 1px #55a9c24a,0 2px 4px #0006;
+}
+#nav button.active span{color:#eafaff}
+#nav button.active::after{
+  inset:0;border-radius:inherit;animation:none;
+  background:radial-gradient(ellipse 42% 2px at 50% 0%,#d8fbffb0,transparent),radial-gradient(ellipse 35% 2px at 50% 100%,#6ac9dd70,transparent);
+}
+@media(min-width:700px){#nav button span svg{width:26px;height:26px}}
+@media(max-width:350px){.masthead{gap:5px;padding-inline:9px}.masthead .wordmark strong{font-size:22px}.masthead .wordmark span{font-size:10px}#nav button span svg{width:22px;height:22px}#nav button{font-size:9px;gap:3px}}
+@media(forced-colors:active){.masthead .wordmark strong{background:none;-webkit-text-fill-color:CanvasText;color:CanvasText;filter:none}.masthead .wordmark i{color:CanvasText}#nav button.active{border:2px solid Highlight;color:Highlight;box-shadow:none}#nav button.active::after,.masthead.hero::before{display:none}}

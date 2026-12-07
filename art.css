@@ -132,51 +132,130 @@ border-color:#6eafcd;box-shadow:inset 0 1px 2px #e6faff55,inset 0 -1px 3px #8ce5
 .leader-row,.standing-row{box-shadow:inset 0 1px 1px #c9f5ff55,inset 0 -1px #58c0dd35,0 2px 4px #0004}
 #nav{box-shadow:inset 0 1px 1px #c6f7ff80,0 -4px 14px #0008}
 
-/* ART 12 — RINK ICE. Structured skate grooves rather than random tiled noise.
-   Each cluster has a highlight and a darker cut; finite, untiled CSS layers. */
+/* ART 13 — ICE SHAVINGS: compact snow banks from hockey stops.
+   Pure CSS, no tiling or new image assets. Replace ART 12, keep layout. */
 :root{
-  --rink-cut-a:
-    radial-gradient(ellipse 96% 112% at 13% 108%,transparent calc(100% - 1.8px),#051a2e77 calc(100% - 1px),#e2faff99 calc(100% - .35px),transparent calc(100% + .35px)) 0% 3%/82% 105px no-repeat,
-    radial-gradient(ellipse 94% 116% at 13% 110%,transparent calc(100% - 1px),#bceaff60 calc(100% - .3px),transparent calc(100% + .3px)) 3% 7%/79% 100px no-repeat,
-    radial-gradient(ellipse 104% 124% at 87% -24%,transparent calc(100% - 1.4px),#07182c88 calc(100% - .8px),#d2f6ff90 calc(100% - .2px),transparent calc(100% + .4px)) 100% 100%/76% 115px no-repeat,
-    linear-gradient(127deg,transparent calc(50% - .8px),#c6efff90 50%,transparent calc(50% + .7px)) 91% 0%/32% 85px no-repeat,
-    linear-gradient(131deg,transparent calc(50% - .5px),#c6efff50 50%,transparent calc(50% + .5px)) 97% 5%/30% 72px no-repeat,
-    linear-gradient(72deg,transparent calc(50% - .6px),#c6efff66 50%,transparent calc(50% + .6px)) 5% 100%/34% 50px no-repeat;
-  --rink-cut-b:
-    radial-gradient(ellipse 102% 120% at 84% 120%,transparent calc(100% - 1.5px),#07192b80 calc(100% - .8px),#dcf8ff95 calc(100% - .2px),transparent calc(100% + .4px)) 100% 0%/85% 90px no-repeat,
-    radial-gradient(ellipse 99% 115% at 85% 115%,transparent calc(100% - .7px),#bceaff65 100%,transparent calc(100% + .5px)) 95% 3%/83% 95px no-repeat,
-    radial-gradient(ellipse 112% 130% at 4% -30%,transparent calc(100% - 1.2px),#c6efff88 100%,transparent calc(100% + .6px)) 0% 100%/72% 95px no-repeat,
-    linear-gradient(46deg,transparent calc(50% - .6px),#c6efff78 50%,transparent calc(50% + .6px)) 0% 4%/28% 65px no-repeat,
-    linear-gradient(49deg,transparent calc(50% - .45px),#c6efff48 50%,transparent calc(50% + .45px)) 4% 0%/27% 59px no-repeat,
-    linear-gradient(157deg,transparent calc(50% - .55px),#c6efff66 50%,transparent calc(50% + .55px)) 100% 100%/42% 52px no-repeat;
-  --rink-row-a:
-    radial-gradient(ellipse 103% 150% at 5% 150%,transparent calc(100% - 1.3px),#08243c88 calc(100% - .7px),#def8ff88 100%,transparent calc(100% + .55px)) 0% 0%/64% 100% no-repeat,
-    linear-gradient(146deg,transparent calc(50% - .5px),#c5efff65 50%,transparent calc(50% + .5px)) 100% 0%/32% 88% no-repeat;
-  --rink-row-b:
-    radial-gradient(ellipse 108% 140% at 90% -40%,transparent calc(100% - 1.2px),#08243c80 calc(100% - .6px),#d5f4ff99 100%,transparent calc(100% + .5px)) 100% 100%/66% 100% no-repeat,
-    linear-gradient(37deg,transparent calc(50% - .6px),#c5efff66 50%,transparent calc(50% + .6px)) 0% 0%/29% 92% no-repeat;
-  --rink-frost:
-    radial-gradient(ellipse 72px 28px at 0% 0%,#d1f6ff80,transparent 95%),
-    radial-gradient(ellipse 30px 64px at 100% 0%,#a7edff60,transparent 95%),
-    radial-gradient(ellipse 68px 22px at 100% 100%,#e0faff77,transparent 95%),
-    radial-gradient(ellipse 23px 42px at 0% 100%,#8fe7ff40,transparent 95%),
-    radial-gradient(ellipse 18% 2px at 34% 0%,#e5ffff,transparent),
-    radial-gradient(ellipse 16% 2px at 76% 100%,#b4faff,transparent);
+  --ice-stop-right:
+    radial-gradient(ellipse 1.1px 0.7px at 71.6% 25.0%,#e9faff35 22%,transparent 100%),
+    radial-gradient(ellipse 0.5px 0.9px at 71.7% 17.8%,#e9faff2a 22%,transparent 100%),
+    radial-gradient(ellipse 0.6px 0.9px at 57.3% 32.2%,#e9faff2b 22%,transparent 100%),
+    radial-gradient(ellipse 1.4px 0.5px at 93.9% 12.3%,#e9faff64 22%,transparent 100%),
+    radial-gradient(ellipse 1.4px 1.0px at 61.4% 31.9%,#e9faff31 22%,transparent 100%),
+    radial-gradient(ellipse 1.5px 0.7px at 78.5% 22.1%,#e9faff51 22%,transparent 100%),
+    radial-gradient(ellipse 1.0px 1.1px at 70.6% 27.6%,#e9faff3f 22%,transparent 100%),
+    radial-gradient(ellipse 1.2px 1.0px at 80.9% 17.3%,#e9faff2c 22%,transparent 100%),
+    radial-gradient(ellipse 1.7px 1.0px at 86.7% 14.3%,#e9faff55 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 1.1px at 87.1% 15.3%,#e9faff40 22%,transparent 100%),
+    radial-gradient(ellipse 0.5px 1.0px at 94.1% 11.8%,#e9faff73 22%,transparent 100%),
+    radial-gradient(ellipse 0.5px 0.6px at 89.1% 10.9%,#e9faff48 22%,transparent 100%),
+    radial-gradient(ellipse 0.6px 0.6px at 75.3% 24.8%,#e9faff3c 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 0.7px at 64.1% 27.6%,#e9faff28 22%,transparent 100%),
+    radial-gradient(ellipse 0.9px 0.7px at 63.4% 34.1%,#e9faff2e 22%,transparent 100%),
+    radial-gradient(ellipse 0.7px 0.8px at 69.9% 22.8%,#e9faff46 22%,transparent 100%),
+    radial-gradient(ellipse 1.6px 0.4px at 70.9% 17.3%,#e9faff28 22%,transparent 100%),
+    radial-gradient(ellipse 0.8px 0.6px at 90.0% 16.1%,#e9faff40 22%,transparent 100%),
+    radial-gradient(ellipse 0.6px 0.5px at 91.8% 11.7%,#e9faff2e 22%,transparent 100%),
+    radial-gradient(ellipse 0.9px 0.9px at 92.6% 10.7%,#e9faff72 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 0.7px at 65.3% 26.0%,#e9faff33 22%,transparent 100%),
+    radial-gradient(ellipse 0.6px 0.6px at 95.8% 7.2%,#e9faff65 22%,transparent 100%),
+    radial-gradient(ellipse 0.6px 1.0px at 77.4% 21.2%,#e9faff40 22%,transparent 100%),
+    radial-gradient(ellipse 0.6px 0.8px at 87.3% 16.3%,#e9faff46 22%,transparent 100%),
+    radial-gradient(ellipse 1.7px 0.7px at 88.0% 17.7%,#e9faff50 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 1.1px at 96.1% 7.9%,#e9faff67 22%,transparent 100%),
+    radial-gradient(ellipse 1.6px 0.5px at 65.1% 30.4%,#e9faff2d 22%,transparent 100%),
+    radial-gradient(ellipse 0.8px 0.7px at 76.0% 17.8%,#e9faff2c 22%,transparent 100%),
+    radial-gradient(ellipse 0.9px 0.5px at 85.4% 19.4%,#e9faff5a 22%,transparent 100%),
+    radial-gradient(ellipse 1.2px 0.8px at 62.4% 26.2%,#e9faff2c 22%,transparent 100%),
+    radial-gradient(ellipse 1.7px 0.4px at 86.3% 11.3%,#e9faff64 22%,transparent 100%),
+    radial-gradient(ellipse 1.0px 0.5px at 67.5% 21.6%,#e9faff28 22%,transparent 100%),
+    radial-gradient(ellipse 15.9px 5.6px at 93.6% 10.3%,#d1efff2b,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 22.3px 7.6px at 87.3% 13.3%,#d1efff26,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 28.7px 9.6px at 79.5% 19.0%,#d1efff22,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 35.1px 11.6px at 72.2% 24.3%,#d1efff1d,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 41.5px 13.6px at 63.0% 24.5%,#d1efff19,#b2d8e90c 50%,transparent 100%);
+  --ice-stop-left:
+    radial-gradient(ellipse 1.1px 0.5px at 25.2% 80.8%,#e9faff2c 22%,transparent 100%),
+    radial-gradient(ellipse 1.4px 0.8px at 19.8% 84.4%,#e9faff54 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 0.6px at 16.1% 86.8%,#e9faff29 22%,transparent 100%),
+    radial-gradient(ellipse 1.2px 0.7px at 16.8% 83.1%,#e9faff2b 22%,transparent 100%),
+    radial-gradient(ellipse 0.5px 0.9px at 10.2% 86.3%,#e9faff55 22%,transparent 100%),
+    radial-gradient(ellipse 1.2px 0.5px at 30.7% 69.7%,#e9faff35 22%,transparent 100%),
+    radial-gradient(ellipse 1.0px 0.8px at 8.2% 89.2%,#e9faff2e 22%,transparent 100%),
+    radial-gradient(ellipse 0.9px 0.6px at 30.0% 72.5%,#e9faff46 22%,transparent 100%),
+    radial-gradient(ellipse 1.5px 0.5px at 37.1% 69.4%,#e9faff2b 22%,transparent 100%),
+    radial-gradient(ellipse 0.9px 0.7px at 9.6% 84.8%,#e9faff7a 22%,transparent 100%),
+    radial-gradient(ellipse 1.0px 1.0px at 19.1% 81.6%,#e9faff49 22%,transparent 100%),
+    radial-gradient(ellipse 1.0px 1.0px at 10.6% 88.2%,#e9faff3b 22%,transparent 100%),
+    radial-gradient(ellipse 1.0px 0.6px at 28.7% 74.5%,#e9faff2c 22%,transparent 100%),
+    radial-gradient(ellipse 0.7px 1.0px at 22.5% 73.2%,#e9faff35 22%,transparent 100%),
+    radial-gradient(ellipse 1.3px 0.8px at 15.2% 84.8%,#e9faff3c 22%,transparent 100%),
+    radial-gradient(ellipse 0.9px 1.1px at 23.6% 75.5%,#e9faff3f 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 1.1px at 33.2% 65.4%,#e9faff2f 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 0.8px at 3.0% 89.6%,#e9faff2d 22%,transparent 100%),
+    radial-gradient(ellipse 0.6px 0.5px at 17.0% 81.6%,#e9faff53 22%,transparent 100%),
+    radial-gradient(ellipse 0.6px 0.4px at 27.4% 73.5%,#e9faff28 22%,transparent 100%),
+    radial-gradient(ellipse 0.8px 0.5px at 30.0% 74.8%,#e9faff3c 22%,transparent 100%),
+    radial-gradient(ellipse 1.6px 1.1px at 8.5% 89.1%,#e9faff66 22%,transparent 100%),
+    radial-gradient(ellipse 1.0px 0.5px at 11.3% 83.5%,#e9faff2e 22%,transparent 100%),
+    radial-gradient(ellipse 0.7px 0.9px at 22.5% 77.0%,#e9faff49 22%,transparent 100%),
+    radial-gradient(ellipse 0.8px 0.4px at 2.2% 89.4%,#e9faff49 22%,transparent 100%),
+    radial-gradient(ellipse 1.5px 0.4px at 8.9% 85.1%,#e9faff58 22%,transparent 100%),
+    radial-gradient(ellipse 1.7px 1.0px at 39.3% 66.8%,#e9faff2c 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 1.1px at 7.7% 87.8%,#e9faff47 22%,transparent 100%),
+    radial-gradient(ellipse 1.4px 1.0px at 33.3% 77.1%,#e9faff32 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 0.7px at 3.4% 90.8%,#e9faff2c 22%,transparent 100%),
+    radial-gradient(ellipse 0.7px 0.4px at 18.0% 82.3%,#e9faff5c 22%,transparent 100%),
+    radial-gradient(ellipse 0.8px 0.6px at 28.1% 77.5%,#e9faff2b 22%,transparent 100%),
+    radial-gradient(ellipse 15.9px 5.6px at 4.8% 90.7%,#d1efff2b,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 22.3px 7.6px at 13.1% 85.4%,#d1efff26,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 28.7px 9.6px at 20.1% 79.4%,#d1efff22,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 35.1px 11.6px at 24.2% 74.9%,#d1efff1d,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 41.5px 13.6px at 34.4% 70.6%,#d1efff19,#b2d8e90c 50%,transparent 100%);
+  --ice-stop-row:
+    radial-gradient(ellipse 1.7px 1.0px at 89.2% 69.6%,#e9faff41 22%,transparent 100%),
+    radial-gradient(ellipse 1.2px 0.4px at 94.3% 80.5%,#e9faff34 22%,transparent 100%),
+    radial-gradient(ellipse 1.1px 0.9px at 76.6% 54.6%,#e9faff29 22%,transparent 100%),
+    radial-gradient(ellipse 0.9px 1.0px at 86.7% 64.6%,#e9faff40 22%,transparent 100%),
+    radial-gradient(ellipse 0.5px 0.7px at 89.6% 71.6%,#e9faff44 22%,transparent 100%),
+    radial-gradient(ellipse 0.7px 1.0px at 90.5% 76.9%,#e9faff47 22%,transparent 100%),
+    radial-gradient(ellipse 1.6px 0.5px at 95.0% 84.6%,#e9faff75 22%,transparent 100%),
+    radial-gradient(ellipse 0.7px 0.4px at 79.3% 58.2%,#e9faff39 22%,transparent 100%),
+    radial-gradient(ellipse 0.9px 0.8px at 94.9% 78.5%,#e9faff42 22%,transparent 100%),
+    radial-gradient(ellipse 1.3px 0.6px at 88.9% 70.0%,#e9faff51 22%,transparent 100%),
+    radial-gradient(ellipse 0.7px 0.4px at 88.1% 70.6%,#e9faff2b 22%,transparent 100%),
+    radial-gradient(ellipse 1.0px 0.8px at 93.3% 79.3%,#e9faff68 22%,transparent 100%),
+    radial-gradient(ellipse 15.9px 5.6px at 95.0% 83.8%,#d1efff2b,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 22.3px 7.6px at 91.2% 74.4%,#d1efff26,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 28.7px 9.6px at 86.9% 70.3%,#d1efff22,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 35.1px 11.6px at 81.0% 59.1%,#d1efff1d,#b2d8e90c 50%,transparent 100%),
+    radial-gradient(ellipse 41.5px 13.6px at 79.7% 52.4%,#d1efff19,#b2d8e90c 50%,transparent 100%);
+  --ice-matte:
+    radial-gradient(ellipse 110px 34px at 92% 9%,#b5d8e92b,transparent 95%),
+    radial-gradient(ellipse 85px 21px at 4% 94%,#d7f0ff28,transparent 95%);
+  --ice-edge:
+    radial-gradient(ellipse 56px 10px at 98% 0%,#e4faff9c,transparent),
+    radial-gradient(ellipse 40px 13px at 0% 100%,#e0f8ff80,transparent),
+    radial-gradient(ellipse 16% 2px at 36% 0%,#d9faffbb,transparent);
+  --ice-brake-groove:
+    radial-gradient(ellipse 102% 124% at 91% -30%,transparent calc(100% - 1.4px),#08243860 calc(100% - .8px),#e0faff77 100%,transparent calc(100% + .7px)) 100% 0%/64% 61px no-repeat,
+    radial-gradient(ellipse 93% 112% at 9% 115%,transparent calc(100% - .8px),#c6ebff48 100%,transparent calc(100% + .6px)) 0% 100%/46% 47px no-repeat;
 }
-body{background:radial-gradient(ellipse 340px 230px at 10% 0%,#2764835c,transparent),linear-gradient(180deg,#0b263c,#050e19)}
+body{background:radial-gradient(ellipse at 12% 0%,#285d753f,transparent 45%),linear-gradient(180deg,#0b263c,#050e19)}
 .section{
-  --rink-tracks:var(--rink-cut-a);
-  background:radial-gradient(ellipse 85% 90px at 20% 0%,#337b9a98,transparent),linear-gradient(150deg,#143e57,#0a2133 68%,#10374c);
-  border-color:#a1e5f4;
-  box-shadow:inset 0 0 0 1px #e1fbff38,inset 0 0 7px #8ce8ff44,0 0 10px #39c5eb30,0 6px 18px #0006;
+  --ice-stop:var(--ice-stop-right);
+  background:radial-gradient(ellipse 80% 90px at 20% 0%,#2867836b,transparent),linear-gradient(150deg,#143e57,#0a2133 68%,#10374c);
+  border-color:#9cdaeb;
+  box-shadow:inset 0 0 0 1px #e1fbff29,inset 0 0 5px #8ce8ff36,0 0 9px #39c5eb24,0 6px 18px #0006;
 }
-.section:nth-of-type(even){--rink-tracks:var(--rink-cut-b)}
-.section::before{clip-path:none;opacity:1;background:var(--rink-tracks),var(--rink-frost)}
-.masthead.hero::after{background:var(--rink-row-b),var(--rink-frost);opacity:.85}
-.masthead.hero{border-color:#a7eaff;box-shadow:inset 0 0 8px #a5edff60,0 0 12px #3ac9ef35}
-.source-strip,#nav{background:var(--rink-row-b),var(--rink-frost),linear-gradient(155deg,#153f54,#081e30 74%);border-color:#8ad9ee}
-.match-row,.game-card,.leader-row,.standing-row,.news-card{position:relative;isolation:isolate;--rink-row:var(--rink-row-a)}
-.match-row:nth-child(even),.game-card:nth-child(even),.leader-row:nth-child(even),.standing-row:nth-child(even),.news-card:nth-child(even){--rink-row:var(--rink-row-b)}
-.match-row::before,.game-card::before,.leader-row::before,.standing-row::before,.news-card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:var(--rink-row);opacity:.72}
-.match-center{background:var(--rink-cut-b),var(--rink-frost),radial-gradient(ellipse at 50% 0%,#1d4b62,#081b2d 68%)}
-@media(forced-colors:active){.section::before,.masthead.hero::after,.match-row::before,.game-card::before,.leader-row::before,.standing-row::before,.news-card::before{display:none}}
+.section:nth-of-type(even){--ice-stop:var(--ice-stop-left)}
+.section::before{clip-path:none;opacity:1;background:var(--ice-stop),var(--ice-brake-groove),var(--ice-matte)}
+.section::after{background:var(--ice-edge);box-shadow:none}
+.masthead.hero::after{background:var(--ice-stop-left),var(--ice-edge);opacity:.85}
+.masthead.hero{border-color:#a7eaff;box-shadow:inset 0 0 6px #a5edff60,0 0 10px #3ac9ef30}
+.source-strip,#nav{background:var(--ice-stop-row),var(--ice-edge),linear-gradient(155deg,#153f54,#081e30 74%);border-color:#8ad9ee}
+.match-row,.game-card,.leader-row,.standing-row,.news-card{position:relative;isolation:isolate}
+.match-row::before,.game-card::before,.leader-row::before,.standing-row::before,.news-card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:var(--ice-stop-row);opacity:.67}
+.match-row:nth-child(even)::before,.leader-row:nth-child(even)::before,.standing-row:nth-child(even)::before,.news-card:nth-child(even)::before{transform:scaleX(-1)}
+.game-card::before,.news-card::before{background:var(--ice-stop-right),var(--ice-matte);opacity:.75}
+.match-center{background:var(--ice-stop-right),var(--ice-matte),radial-gradient(ellipse at 50% 0%,#1d4b62,#081b2d 68%)}
+@media(forced-colors:active){.section::before,.section::after,.masthead.hero::after,.match-row::before,.game-card::before,.leader-row::before,.standing-row::before,.news-card::before{display:none}}

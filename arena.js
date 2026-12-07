@@ -106,6 +106,8 @@ let renderedStamp='',renderedDay='',viewBusy=0,refreshBusy=false,lastInteraction
 panel.addEventListener('pointerdown',()=>{lastInteraction=Date.now()},{passive:true});
 panel.addEventListener('pointerup',()=>{lastInteraction=Date.now()},{passive:true});
 panel.addEventListener('touchmove',()=>{lastInteraction=Date.now()},{passive:true});
+// Do not rebuild live cards during native scrolling, including momentum.
+window.addEventListener('scroll',()=>{lastInteraction=Date.now()},{passive:true});
 function refreshBlocked(){
   return document.hidden||Date.now()-lastInteraction<2500||Boolean(document.querySelector('dialog[open]'))||
     Boolean(panel.querySelector('details[open]'))||

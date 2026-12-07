@@ -618,3 +618,29 @@ body{
   .home-grid .standing-row .rank{background:Canvas;border:1px solid CanvasText;color:CanvasText;box-shadow:none;text-shadow:none}
   .home-grid .standing-row .played,.home-grid .standing-row .points{color:CanvasText;text-shadow:none}
 }
+
+/* PERFORMANCE 02 — lightweight mobile scrolling.
+   Retain the section ice, club colors and podium borders; avoid repaint-heavy
+   fixed texture, backdrop blur and a separate blended texture on each row. */
+@media (max-width:699px), (pointer:coarse){
+  @media (forced-colors:none){
+    body{background:linear-gradient(165deg,#031020,#020811 75%);background-attachment:scroll}
+    #nav{
+      -webkit-backdrop-filter:none;backdrop-filter:none;
+      background:linear-gradient(180deg,#0e273b,#050e1c 85%);
+    }
+    .match-center::backdrop{-webkit-backdrop-filter:none;backdrop-filter:none}
+    .match-row::before,.game-card::before,.leader-row::before,.standing-row::before,.news-card::before{
+      display:none;mix-blend-mode:normal;
+    }
+    .match-row[data-live="true"]::after,.game-card[data-live="true"]::after{animation:none;opacity:.85}
+    .match-row:active{filter:none}
+    .match-row .club img,.game-card .game-top img,
+    .match-row[data-winner="away"] .club:nth-child(2) img,
+    .match-row[data-winner="home"] .club:nth-child(4) img,
+    .game-card[data-winner="away"] .game-top img:first-child,
+    .game-card[data-winner="home"] .game-top img:last-child{
+      filter:drop-shadow(0 1px 1px #0009);
+    }
+  }
+}

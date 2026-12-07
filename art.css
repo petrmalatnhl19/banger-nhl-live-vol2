@@ -1,0 +1,23 @@
+/* BANGER FROZEN ART 2027 — phase 01: light, glass and club energy.
+   Decorative layer only. Existing layout, assets and data remain unchanged. */
+:root{--art-ice:#8beaff;--art-glow:#24bce0;--art-dark:#061725}
+body{background:linear-gradient(132deg,transparent 0 17%,#4fa4cd0b 17.1% 23%,transparent 23.1% 73%,#4fa4cd0c 73.1% 81%,transparent 81.1%),radial-gradient(ellipse at 50% 0%,#174b67 0,transparent 43%),linear-gradient(180deg,#071827,#050e19)}
+.masthead.hero,.source-strip,.section,#nav{border-color:#69c5df;box-shadow:inset 0 1px 2px #c6f7ff9c,inset 0 0 12px #58c9ec25,0 0 13px #28b2e31c,0 6px 18px #0005}
+.masthead.hero,.section{position:relative;isolation:isolate}
+.masthead.hero::after,.section::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:linear-gradient(132deg,transparent 0 64%,#8fe6ff14 64.2% 72%,#a2edff32 72.1% 72.3%,transparent 72.5%),linear-gradient(150deg,#d4f7ff12,transparent 33%);box-shadow:inset 0 1px 7px #8ee6ff25}
+.masthead.hero{background:linear-gradient(90deg,#06132180,#06132124,#06132170),url('rink-banner.svg') center center/cover}
+.wordmark strong{color:#eafaff;background:linear-gradient(180deg,#fff 10%,#d1eafa 42%,#8db7ce 52%,#e9faff 90%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 2px 2px #00111f)}
+.club-badge,.flag{border-color:#83d8ea;box-shadow:inset 0 0 12px #60e7ff32,0 0 12px #38c8e54a}
+.source-strip{background:linear-gradient(115deg,#11374a,#0a2133 67%,#123b4e)}
+.section{background:linear-gradient(145deg,#173e54,#091b2b 68%,#0a2436)}
+.section-head{border-color:#6dc2dc50}
+.match-row,.game-card{background:linear-gradient(160deg,#d9faff17,transparent 34%),linear-gradient(110deg,var(--away,#21455c),#081d32 48%,var(--home,#21455c));border-color:#81c9e6;box-shadow:inset 0 1px 3px #d6f8ff70,inset 0 -2px 6px #65cef230,0 2px 6px #0005}
+.match-row{border-left-color:color-mix(in srgb,var(--away,#21455c) 55%,#ffd1ed);border-right-color:color-mix(in srgb,var(--home,#21455c) 45%,#91eeff)}
+.score-box{background:linear-gradient(160deg,#b3e8fa35,transparent 45%),linear-gradient(180deg,#275c78,#092738);box-shadow:inset 0 1px 2px #d4f7ff80,0 2px 5px #0007;border:1px solid #78c5df55}
+.status-pill{border-color:#78cde5;background:#09273d;box-shadow:inset 0 0 7px #6ddfff12}
+.leader-row,.standing-row{background:linear-gradient(145deg,#b2edff0e,transparent 45%),linear-gradient(110deg,color-mix(in srgb,var(--club,#18424f) 62%,#263549),#0b2031 76%);box-shadow:inset 0 1px 2px #bdefff28,inset 0 -1px #5799b62b}
+.leader-row .rank{background:linear-gradient(145deg,#347e9b,#12405c);box-shadow:inset 0 1px #b8efff60}
+.value{border-color:#82e7f7;box-shadow:inset 0 0 6px #71ddff22}
+#nav{background:linear-gradient(160deg,#163d51,#081a2b 65%);border-top-color:#8ce5f7}
+#nav button.active{border-color:#a6f5f8;background:linear-gradient(145deg,#22646b,#0a2837);box-shadow:inset 0 0 10px #66faff50,0 0 12px #48dbe63a}
+@media (hover:hover){.match-row:hover,.game-card:hover{border-color:#ccf7ff;box-shadow:inset 0 0 12px #8ce9ff44,0 0 12px #48c8e44a}}

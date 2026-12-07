@@ -28,3 +28,13 @@ body{background:radial-gradient(ellipse at 12% 6%,#27648340,transparent 28%),rad
 .match-row,.game-card{background:radial-gradient(ellipse 60% 5px at 17% 0%,#fff5,transparent),radial-gradient(ellipse 55% 5px at 88% 100%,#b0efff55,transparent),linear-gradient(110deg,var(--away,#21455c),#081d32 48%,var(--home,#21455c));box-shadow:inset 0 1px 2px #e4faff50,inset 0 -1px 4px #65cef228,0 2px 6px #0005}
 .leader-row,.standing-row{background:radial-gradient(ellipse 48% 3px at 20% 0%,#e0f6ff40,transparent),linear-gradient(110deg,color-mix(in srgb,var(--club,#18424f) 72%,#263549),#0b2031 76%)}
 #nav button.active{background:radial-gradient(ellipse 70% 8px at 50% 0%,#b6ffff80,transparent),linear-gradient(145deg,#22646b,#0a2837);box-shadow:inset 0 0 8px #66faff50,0 0 10px #48dbe63a}
+
+/* ART 03 — arena spotlights and metallic club medallions. */
+.masthead.hero{background:radial-gradient(ellipse 32% 75% at 50% 100%,#4ccfff3b,transparent),linear-gradient(90deg,#06132180,#06132118,#06132166),url('rink-banner.svg') center center/cover;box-shadow:inset 0 1px 3px #d5faffb0,inset 0 -2px 6px #4bdcff70,0 0 13px #28b2e329}
+.masthead.hero::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:conic-gradient(from 147deg at 24% 0%,transparent 0deg,#8de8ff32 17deg,#45bfff10 33deg,transparent 45deg),conic-gradient(from 147deg at 76% 0%,transparent 0deg,#8de8ff30 17deg,#45bfff0d 33deg,transparent 45deg),radial-gradient(ellipse 5% 7% at 24% 2%,#e0fdffdc,transparent),radial-gradient(ellipse 5% 7% at 76% 2%,#e0fdffdc,transparent),radial-gradient(ellipse 55% 4px at 50% 98%,#84efff9c,transparent)}
+.masthead.hero::after{background:radial-gradient(ellipse 25% 4px at 30% 0%,#d1faffde,transparent),radial-gradient(ellipse 30% 4px at 72% 100%,#91edffb0,transparent),linear-gradient(135deg,#9eeaff20,transparent 17% 83%,#7edaff20);box-shadow:inset 0 0 5px #8ee6ff40}
+.masthead .club-badge,.masthead .flag{position:relative;background:radial-gradient(circle at 50% 18%,#346479,#0a2338 60%,#071b2b);border-color:#9beaff;box-shadow:inset 0 1px 3px #e1fbffbb,inset 0 0 9px #67dfff50,0 0 10px #43cbff60;isolation:isolate}
+.masthead .club-badge{padding:3px}
+.masthead .club-badge img{width:78%;height:78%;object-fit:contain;filter:drop-shadow(0 2px 3px #000b)}
+.masthead .wordmark strong{background:linear-gradient(180deg,#fff 8%,#edfaff 37%,#a1c6dc 51%,#e7f8ff 68%,#9cc8df 98%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 2px #00111f) drop-shadow(0 0 5px #63bde638)}
+.masthead .wordmark i{text-shadow:0 0 7px #fc527d55}

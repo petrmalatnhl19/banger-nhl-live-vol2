@@ -135,17 +135,126 @@ border-color:#6eafcd;box-shadow:inset 0 1px 2px #e6faff55,inset 0 -1px 3px #8ce5
 /* ART 10 — SKATED ICE. Procedural CSS only: skate arcs, fine scoring
    and frosted edges. No new image assets; no layout or data changes. */
 :root{
-  --ice-skate-tracks:
-    radial-gradient(ellipse 66% 52% at 18% 0%, transparent 96.6%, #c9efff20 97%, transparent 98.2%) 0 0/190px 105px repeat,
-    radial-gradient(ellipse 82% 57% at 90% 100%, transparent 97%, #d7f6ff26 97.5%, transparent 98.5%) 31px 17px/247px 136px repeat,
-    radial-gradient(ellipse 74% 66% at 0% 100%, transparent 97%, #a9eaff24 97.5%, transparent 98.5%) 78px 12px/213px 97px repeat,
-    linear-gradient(28deg,transparent 48.8%,#d1f6ff36 49.5%,transparent 50.2%) 13px 8px/118px 57px repeat,
-    linear-gradient(153deg,transparent 49.2%,#b5eaff30 49.8%,transparent 50.5%) 47px 26px/169px 93px repeat,
-    linear-gradient(66deg,transparent 49.3%,#e0f9ff27 49.8%,transparent 50.4%) 7px 40px/83px 133px repeat,
-    linear-gradient(115deg,transparent 49%,#b8e9ff1a 49.5%,transparent 50.1%) 32px 13px/107px 73px repeat,
-    linear-gradient(8deg,transparent 49%,#bceaff20 49.6%,transparent 50.2%) 63px 19px/193px 39px repeat,
-    linear-gradient(168deg,transparent 49%,#e8fbff1e 49.7%,transparent 50.2%) 12px 37px/131px 54px repeat,
-    linear-gradient(39deg,transparent 49.2%,#96cbe318 49.7%,transparent 50.2%) 17px 4px/47px 33px repeat;
+  --ice-pattern-0:
+    linear-gradient(103deg,transparent calc(50% - 0.4px),#d5f4ff30 50%,transparent calc(50% + 0.4px)) 64% 40%/41% 57% no-repeat,
+    linear-gradient(171deg,transparent calc(50% - 0.3px),#d5f4ff22 50%,transparent calc(50% + 0.3px)) 30% 37%/40% 51% no-repeat,
+    linear-gradient(58deg,transparent calc(50% - 0.2px),#d5f4ff14 50%,transparent calc(50% + 0.2px)) 90% 55%/56% 50% no-repeat,
+    linear-gradient(115deg,transparent calc(50% - 0.2px),#d5f4ff18 50%,transparent calc(50% + 0.2px)) 19% 47%/72% 27% no-repeat,
+    linear-gradient(39deg,transparent calc(50% - 0.4px),#d5f4ff1b 50%,transparent calc(50% + 0.4px)) 96% 44%/54% 24% no-repeat,
+    linear-gradient(63deg,transparent calc(50% - 0.4px),#d5f4ff1d 50%,transparent calc(50% + 0.4px)) 49% 23%/20% 29% no-repeat,
+    linear-gradient(83deg,transparent calc(50% - 0.5px),#d5f4ff1b 50%,transparent calc(50% + 0.5px)) 98% 53%/27% 14% no-repeat,
+    linear-gradient(101deg,transparent calc(50% - 0.3px),#d5f4ff22 50%,transparent calc(50% + 0.3px)) 49% 80%/39% 32% no-repeat,
+    linear-gradient(77deg,transparent calc(50% - 0.2px),#d5f4ff24 50%,transparent calc(50% + 0.2px)) 72% 71%/43% 36% no-repeat,
+    linear-gradient(74deg,transparent calc(50% - 0.3px),#d5f4ff2c 50%,transparent calc(50% + 0.3px)) 91% 96%/38% 29% no-repeat,
+    linear-gradient(157deg,transparent calc(50% - 0.4px),#d5f4ff19 50%,transparent calc(50% + 0.4px)) 77% 38%/41% 18% no-repeat,
+    radial-gradient(ellipse 110% 125% at -44% -3%,transparent calc(100% - .8px),#c8efff2f calc(100% - .25px),transparent calc(100% + .5px)) 41% 86%/55% 73% no-repeat,
+    radial-gradient(ellipse 89% 127% at 38% 127%,transparent calc(100% - .8px),#c8efff32 calc(100% - .25px),transparent calc(100% + .5px)) 7% 76%/55% 74% no-repeat,
+    radial-gradient(ellipse 136% 117% at 17% -1%,transparent calc(100% - .8px),#c8efff21 calc(100% - .25px),transparent calc(100% + .5px)) 13% 85%/46% 47% no-repeat,
+    radial-gradient(ellipse 139% 156% at -37% 144%,transparent calc(100% - .8px),#c8efff34 calc(100% - .25px),transparent calc(100% + .5px)) 18% 97%/80% 35% no-repeat,
+    radial-gradient(ellipse 100% 95% at 37% -24%,transparent calc(100% - .8px),#c8efff21 calc(100% - .25px),transparent calc(100% + .5px)) 54% 94%/60% 63% no-repeat;
+  --ice-pattern-1:
+    linear-gradient(48deg,transparent calc(50% - 0.3px),#d5f4ff15 50%,transparent calc(50% + 0.3px)) 48% 10%/39% 57% no-repeat,
+    linear-gradient(53deg,transparent calc(50% - 0.4px),#d5f4ff29 50%,transparent calc(50% + 0.4px)) 40% 6%/61% 28% no-repeat,
+    linear-gradient(37deg,transparent calc(50% - 0.5px),#d5f4ff2f 50%,transparent calc(50% + 0.5px)) 92% 55%/32% 44% no-repeat,
+    linear-gradient(131deg,transparent calc(50% - 0.2px),#d5f4ff1e 50%,transparent calc(50% + 0.2px)) 87% 12%/67% 35% no-repeat,
+    linear-gradient(63deg,transparent calc(50% - 0.3px),#d5f4ff2c 50%,transparent calc(50% + 0.3px)) 56% 36%/75% 46% no-repeat,
+    linear-gradient(148deg,transparent calc(50% - 0.3px),#d5f4ff27 50%,transparent calc(50% + 0.3px)) 30% 89%/71% 62% no-repeat,
+    linear-gradient(37deg,transparent calc(50% - 0.4px),#d5f4ff2f 50%,transparent calc(50% + 0.4px)) 57% 97%/25% 35% no-repeat,
+    linear-gradient(144deg,transparent calc(50% - 0.2px),#d5f4ff2f 50%,transparent calc(50% + 0.2px)) 44% 30%/69% 44% no-repeat,
+    linear-gradient(159deg,transparent calc(50% - 0.5px),#d5f4ff30 50%,transparent calc(50% + 0.5px)) 30% 89%/33% 31% no-repeat,
+    linear-gradient(142deg,transparent calc(50% - 0.4px),#d5f4ff2a 50%,transparent calc(50% + 0.4px)) 6% 76%/51% 54% no-repeat,
+    linear-gradient(163deg,transparent calc(50% - 0.3px),#d5f4ff26 50%,transparent calc(50% + 0.3px)) 78% 17%/24% 37% no-repeat,
+    radial-gradient(ellipse 105% 101% at -25% -24%,transparent calc(100% - .8px),#c8efff28 calc(100% - .25px),transparent calc(100% + .5px)) 15% 50%/64% 86% no-repeat,
+    radial-gradient(ellipse 83% 150% at -26% 108%,transparent calc(100% - .8px),#c8efff33 calc(100% - .25px),transparent calc(100% + .5px)) 51% 96%/92% 78% no-repeat,
+    radial-gradient(ellipse 134% 146% at 64% -40%,transparent calc(100% - .8px),#c8efff20 calc(100% - .25px),transparent calc(100% + .5px)) 86% 36%/89% 68% no-repeat,
+    radial-gradient(ellipse 89% 112% at -9% 154%,transparent calc(100% - .8px),#c8efff2c calc(100% - .25px),transparent calc(100% + .5px)) 64% 63%/95% 30% no-repeat,
+    radial-gradient(ellipse 102% 121% at 45% -50%,transparent calc(100% - .8px),#c8efff32 calc(100% - .25px),transparent calc(100% + .5px)) 42% 11%/69% 52% no-repeat;
+  --ice-pattern-2:
+    linear-gradient(56deg,transparent calc(50% - 0.5px),#d5f4ff24 50%,transparent calc(50% + 0.5px)) 7% 21%/57% 63% no-repeat,
+    linear-gradient(130deg,transparent calc(50% - 0.4px),#d5f4ff29 50%,transparent calc(50% + 0.4px)) 12% 87%/50% 44% no-repeat,
+    linear-gradient(136deg,transparent calc(50% - 0.3px),#d5f4ff26 50%,transparent calc(50% + 0.3px)) 8% 80%/66% 34% no-repeat,
+    linear-gradient(11deg,transparent calc(50% - 0.2px),#d5f4ff28 50%,transparent calc(50% + 0.2px)) 36% 88%/49% 64% no-repeat,
+    linear-gradient(108deg,transparent calc(50% - 0.3px),#d5f4ff16 50%,transparent calc(50% + 0.3px)) 54% 7%/53% 53% no-repeat,
+    linear-gradient(65deg,transparent calc(50% - 0.2px),#d5f4ff2e 50%,transparent calc(50% + 0.2px)) 33% 43%/39% 38% no-repeat,
+    linear-gradient(142deg,transparent calc(50% - 0.3px),#d5f4ff27 50%,transparent calc(50% + 0.3px)) 14% 50%/35% 32% no-repeat,
+    linear-gradient(26deg,transparent calc(50% - 0.3px),#d5f4ff2a 50%,transparent calc(50% + 0.3px)) 93% 59%/46% 17% no-repeat,
+    linear-gradient(110deg,transparent calc(50% - 0.2px),#d5f4ff19 50%,transparent calc(50% + 0.2px)) 27% 84%/77% 43% no-repeat,
+    linear-gradient(31deg,transparent calc(50% - 0.3px),#d5f4ff15 50%,transparent calc(50% + 0.3px)) 61% 72%/27% 53% no-repeat,
+    linear-gradient(48deg,transparent calc(50% - 0.4px),#d5f4ff30 50%,transparent calc(50% + 0.4px)) 45% 32%/80% 41% no-repeat,
+    radial-gradient(ellipse 136% 138% at 37% -33%,transparent calc(100% - .8px),#c8efff33 calc(100% - .25px),transparent calc(100% + .5px)) 57% 42%/90% 92% no-repeat,
+    radial-gradient(ellipse 115% 135% at -18% 146%,transparent calc(100% - .8px),#c8efff26 calc(100% - .25px),transparent calc(100% + .5px)) 22% 9%/61% 49% no-repeat,
+    radial-gradient(ellipse 111% 130% at -6% -17%,transparent calc(100% - .8px),#c8efff2b calc(100% - .25px),transparent calc(100% + .5px)) 98% 1%/37% 86% no-repeat,
+    radial-gradient(ellipse 86% 116% at 41% 113%,transparent calc(100% - .8px),#c8efff2e calc(100% - .25px),transparent calc(100% + .5px)) 58% 16%/84% 27% no-repeat,
+    radial-gradient(ellipse 82% 157% at -34% -51%,transparent calc(100% - .8px),#c8efff33 calc(100% - .25px),transparent calc(100% + .5px)) 46% 74%/86% 51% no-repeat;
+  --ice-pattern-3:
+    linear-gradient(87deg,transparent calc(50% - 0.3px),#d5f4ff23 50%,transparent calc(50% + 0.3px)) 90% 16%/34% 64% no-repeat,
+    linear-gradient(79deg,transparent calc(50% - 0.4px),#d5f4ff28 50%,transparent calc(50% + 0.4px)) 89% 7%/73% 64% no-repeat,
+    linear-gradient(142deg,transparent calc(50% - 0.3px),#d5f4ff22 50%,transparent calc(50% + 0.3px)) 22% 51%/80% 56% no-repeat,
+    linear-gradient(170deg,transparent calc(50% - 0.2px),#d5f4ff17 50%,transparent calc(50% + 0.2px)) 70% 60%/66% 53% no-repeat,
+    linear-gradient(72deg,transparent calc(50% - 0.3px),#d5f4ff16 50%,transparent calc(50% + 0.3px)) 17% 96%/63% 38% no-repeat,
+    linear-gradient(69deg,transparent calc(50% - 0.3px),#d5f4ff23 50%,transparent calc(50% + 0.3px)) 89% 88%/78% 51% no-repeat,
+    linear-gradient(112deg,transparent calc(50% - 0.4px),#d5f4ff30 50%,transparent calc(50% + 0.4px)) 52% 67%/58% 15% no-repeat,
+    linear-gradient(120deg,transparent calc(50% - 0.2px),#d5f4ff28 50%,transparent calc(50% + 0.2px)) 23% 41%/39% 46% no-repeat,
+    linear-gradient(66deg,transparent calc(50% - 0.2px),#d5f4ff1f 50%,transparent calc(50% + 0.2px)) 54% 10%/73% 17% no-repeat,
+    linear-gradient(8deg,transparent calc(50% - 0.4px),#d5f4ff28 50%,transparent calc(50% + 0.4px)) 87% 26%/21% 39% no-repeat,
+    linear-gradient(108deg,transparent calc(50% - 0.4px),#d5f4ff19 50%,transparent calc(50% + 0.4px)) 16% 35%/50% 13% no-repeat,
+    radial-gradient(ellipse 86% 114% at 60% -45%,transparent calc(100% - .8px),#c8efff1e calc(100% - .25px),transparent calc(100% + .5px)) 94% 93%/52% 85% no-repeat,
+    radial-gradient(ellipse 75% 132% at 29% 138%,transparent calc(100% - .8px),#c8efff22 calc(100% - .25px),transparent calc(100% + .5px)) 10% 50%/72% 86% no-repeat,
+    radial-gradient(ellipse 107% 147% at 9% -10%,transparent calc(100% - .8px),#c8efff1e calc(100% - .25px),transparent calc(100% + .5px)) 35% 1%/54% 53% no-repeat,
+    radial-gradient(ellipse 132% 151% at -16% 116%,transparent calc(100% - .8px),#c8efff36 calc(100% - .25px),transparent calc(100% + .5px)) 7% 37%/65% 71% no-repeat,
+    radial-gradient(ellipse 139% 115% at 56% -3%,transparent calc(100% - .8px),#c8efff25 calc(100% - .25px),transparent calc(100% + .5px)) 27% 2%/77% 29% no-repeat;
+  --ice-pattern-4:
+    linear-gradient(166deg,transparent calc(50% - 0.3px),#d5f4ff23 50%,transparent calc(50% + 0.3px)) 6% 23%/34% 48% no-repeat,
+    linear-gradient(65deg,transparent calc(50% - 0.2px),#d5f4ff30 50%,transparent calc(50% + 0.2px)) 43% 1%/66% 28% no-repeat,
+    linear-gradient(110deg,transparent calc(50% - 0.4px),#d5f4ff25 50%,transparent calc(50% + 0.4px)) 23% 59%/71% 32% no-repeat,
+    linear-gradient(31deg,transparent calc(50% - 0.5px),#d5f4ff26 50%,transparent calc(50% + 0.5px)) 29% 10%/71% 62% no-repeat,
+    linear-gradient(123deg,transparent calc(50% - 0.4px),#d5f4ff17 50%,transparent calc(50% + 0.4px)) 73% 7%/74% 26% no-repeat,
+    linear-gradient(63deg,transparent calc(50% - 0.2px),#d5f4ff1d 50%,transparent calc(50% + 0.2px)) 76% 91%/47% 56% no-repeat,
+    linear-gradient(36deg,transparent calc(50% - 0.5px),#d5f4ff13 50%,transparent calc(50% + 0.5px)) 73% 93%/28% 46% no-repeat,
+    linear-gradient(70deg,transparent calc(50% - 0.2px),#d5f4ff1b 50%,transparent calc(50% + 0.2px)) 74% 79%/51% 54% no-repeat,
+    linear-gradient(146deg,transparent calc(50% - 0.2px),#d5f4ff2d 50%,transparent calc(50% + 0.2px)) 46% 66%/21% 18% no-repeat,
+    linear-gradient(167deg,transparent calc(50% - 0.4px),#d5f4ff22 50%,transparent calc(50% + 0.4px)) 20% 69%/44% 47% no-repeat,
+    linear-gradient(160deg,transparent calc(50% - 0.4px),#d5f4ff2f 50%,transparent calc(50% + 0.4px)) 30% 34%/39% 22% no-repeat,
+    radial-gradient(ellipse 134% 101% at 34% -30%,transparent calc(100% - .8px),#c8efff24 calc(100% - .25px),transparent calc(100% + .5px)) 42% 4%/94% 61% no-repeat,
+    radial-gradient(ellipse 113% 112% at 7% 119%,transparent calc(100% - .8px),#c8efff1c calc(100% - .25px),transparent calc(100% + .5px)) 39% 82%/53% 70% no-repeat,
+    radial-gradient(ellipse 111% 105% at -6% -54%,transparent calc(100% - .8px),#c8efff1b calc(100% - .25px),transparent calc(100% + .5px)) 71% 79%/75% 68% no-repeat,
+    radial-gradient(ellipse 131% 110% at -33% 151%,transparent calc(100% - .8px),#c8efff37 calc(100% - .25px),transparent calc(100% + .5px)) 95% 29%/74% 27% no-repeat,
+    radial-gradient(ellipse 132% 139% at -37% -18%,transparent calc(100% - .8px),#c8efff27 calc(100% - .25px),transparent calc(100% + .5px)) 32% 47%/84% 64% no-repeat;
+  --ice-pattern-5:
+    linear-gradient(156deg,transparent calc(50% - 0.4px),#d5f4ff15 50%,transparent calc(50% + 0.4px)) 56% 67%/49% 47% no-repeat,
+    linear-gradient(139deg,transparent calc(50% - 0.3px),#d5f4ff1b 50%,transparent calc(50% + 0.3px)) 9% 48%/79% 56% no-repeat,
+    linear-gradient(159deg,transparent calc(50% - 0.4px),#d5f4ff2f 50%,transparent calc(50% + 0.4px)) 66% 96%/67% 46% no-repeat,
+    linear-gradient(44deg,transparent calc(50% - 0.4px),#d5f4ff23 50%,transparent calc(50% + 0.4px)) 58% 46%/26% 33% no-repeat,
+    linear-gradient(129deg,transparent calc(50% - 0.4px),#d5f4ff20 50%,transparent calc(50% + 0.4px)) 16% 88%/72% 51% no-repeat,
+    linear-gradient(42deg,transparent calc(50% - 0.2px),#d5f4ff1a 50%,transparent calc(50% + 0.2px)) 19% 19%/43% 18% no-repeat,
+    linear-gradient(141deg,transparent calc(50% - 0.2px),#d5f4ff27 50%,transparent calc(50% + 0.2px)) 94% 54%/73% 22% no-repeat,
+    linear-gradient(42deg,transparent calc(50% - 0.2px),#d5f4ff2b 50%,transparent calc(50% + 0.2px)) 100% 35%/24% 60% no-repeat,
+    linear-gradient(120deg,transparent calc(50% - 0.4px),#d5f4ff19 50%,transparent calc(50% + 0.4px)) 16% 96%/79% 21% no-repeat,
+    linear-gradient(164deg,transparent calc(50% - 0.3px),#d5f4ff1e 50%,transparent calc(50% + 0.3px)) 45% 15%/41% 52% no-repeat,
+    linear-gradient(131deg,transparent calc(50% - 0.3px),#d5f4ff1f 50%,transparent calc(50% + 0.3px)) 23% 61%/72% 40% no-repeat,
+    radial-gradient(ellipse 108% 145% at -41% -2%,transparent calc(100% - .8px),#c8efff22 calc(100% - .25px),transparent calc(100% + .5px)) 70% 28%/79% 80% no-repeat,
+    radial-gradient(ellipse 80% 95% at 55% 149%,transparent calc(100% - .8px),#c8efff1f calc(100% - .25px),transparent calc(100% + .5px)) 30% 4%/43% 69% no-repeat,
+    radial-gradient(ellipse 94% 101% at 7% -17%,transparent calc(100% - .8px),#c8efff28 calc(100% - .25px),transparent calc(100% + .5px)) 89% 58%/36% 37% no-repeat,
+    radial-gradient(ellipse 85% 111% at -38% 125%,transparent calc(100% - .8px),#c8efff21 calc(100% - .25px),transparent calc(100% + .5px)) 27% 9%/63% 64% no-repeat,
+    radial-gradient(ellipse 99% 159% at 21% -35%,transparent calc(100% - .8px),#c8efff2e calc(100% - .25px),transparent calc(100% + .5px)) 94% 56%/74% 78% no-repeat;
+  --ice-pattern-6:
+    linear-gradient(123deg,transparent calc(50% - 0.3px),#d5f4ff1f 50%,transparent calc(50% + 0.3px)) 41% 5%/80% 50% no-repeat,
+    linear-gradient(90deg,transparent calc(50% - 0.3px),#d5f4ff26 50%,transparent calc(50% + 0.3px)) 87% 14%/63% 51% no-repeat,
+    linear-gradient(127deg,transparent calc(50% - 0.4px),#d5f4ff16 50%,transparent calc(50% + 0.4px)) 67% 23%/77% 58% no-repeat,
+    linear-gradient(77deg,transparent calc(50% - 0.4px),#d5f4ff16 50%,transparent calc(50% + 0.4px)) 15% 15%/50% 61% no-repeat,
+    linear-gradient(86deg,transparent calc(50% - 0.2px),#d5f4ff2b 50%,transparent calc(50% + 0.2px)) 84% 0%/79% 46% no-repeat,
+    linear-gradient(135deg,transparent calc(50% - 0.3px),#d5f4ff23 50%,transparent calc(50% + 0.3px)) 27% 56%/51% 30% no-repeat,
+    linear-gradient(154deg,transparent calc(50% - 0.2px),#d5f4ff14 50%,transparent calc(50% + 0.2px)) 10% 12%/69% 34% no-repeat,
+    linear-gradient(54deg,transparent calc(50% - 0.3px),#d5f4ff24 50%,transparent calc(50% + 0.3px)) 20% 38%/40% 38% no-repeat,
+    linear-gradient(13deg,transparent calc(50% - 0.4px),#d5f4ff1a 50%,transparent calc(50% + 0.4px)) 81% 50%/60% 17% no-repeat,
+    linear-gradient(125deg,transparent calc(50% - 0.2px),#d5f4ff18 50%,transparent calc(50% + 0.2px)) 42% 94%/20% 42% no-repeat,
+    linear-gradient(42deg,transparent calc(50% - 0.2px),#d5f4ff1f 50%,transparent calc(50% + 0.2px)) 68% 16%/33% 31% no-repeat,
+    radial-gradient(ellipse 90% 155% at -45% -23%,transparent calc(100% - .8px),#c8efff35 calc(100% - .25px),transparent calc(100% + .5px)) 98% 36%/79% 49% no-repeat,
+    radial-gradient(ellipse 85% 139% at 39% 119%,transparent calc(100% - .8px),#c8efff1d calc(100% - .25px),transparent calc(100% + .5px)) 1% 43%/87% 36% no-repeat,
+    radial-gradient(ellipse 107% 119% at 21% -27%,transparent calc(100% - .8px),#c8efff36 calc(100% - .25px),transparent calc(100% + .5px)) 8% 38%/44% 60% no-repeat,
+    radial-gradient(ellipse 80% 109% at -19% 103%,transparent calc(100% - .8px),#c8efff23 calc(100% - .25px),transparent calc(100% + .5px)) 11% 15%/48% 79% no-repeat,
+    radial-gradient(ellipse 94% 123% at -13% -7%,transparent calc(100% - .8px),#c8efff24 calc(100% - .25px),transparent calc(100% + .5px)) 75% 97%/92% 65% no-repeat;
+  --ice-skate-tracks:var(--ice-pattern-0);
   --ice-frost:
     radial-gradient(ellipse 65px 24px at 0% 0%,#d5faff65,transparent 95%),
     radial-gradient(ellipse 42px 65px at 100% 0%,#a7edff48,transparent 95%),
@@ -209,3 +318,28 @@ body{
   .section::before,.masthead.hero::after,.match-row::before,.game-card::before,
   .leader-row::before,.standing-row::before,.news-card::before{display:none}
 }
+
+/* ART 11 — ORGANIC ICE: finite skate marks; no tiled texture.
+   Different precomputed CSS compositions alternate between surfaces. */
+body{--ice-skate-tracks:var(--ice-pattern-6)}
+.masthead.hero{--ice-skate-tracks:var(--ice-pattern-2)}
+.source-strip{--ice-skate-tracks:var(--ice-pattern-4)}
+#nav{--ice-skate-tracks:var(--ice-pattern-5)}
+.match-center{--ice-skate-tracks:var(--ice-pattern-3)}
+.section,.match-row,.game-card,.leader-row,.standing-row,.news-card{--ice-skate-tracks:var(--ice-pattern-0)}
+.section:nth-of-type(7n+1){--ice-skate-tracks:var(--ice-pattern-2)}
+.match-row:nth-child(7n+1),.game-card:nth-child(7n+1),.leader-row:nth-child(7n+1),.standing-row:nth-child(7n+1),.news-card:nth-child(7n+1){--ice-skate-tracks:var(--ice-pattern-0)}
+.section:nth-of-type(7n+2){--ice-skate-tracks:var(--ice-pattern-3)}
+.match-row:nth-child(7n+2),.game-card:nth-child(7n+2),.leader-row:nth-child(7n+2),.standing-row:nth-child(7n+2),.news-card:nth-child(7n+2){--ice-skate-tracks:var(--ice-pattern-1)}
+.section:nth-of-type(7n+3){--ice-skate-tracks:var(--ice-pattern-4)}
+.match-row:nth-child(7n+3),.game-card:nth-child(7n+3),.leader-row:nth-child(7n+3),.standing-row:nth-child(7n+3),.news-card:nth-child(7n+3){--ice-skate-tracks:var(--ice-pattern-2)}
+.section:nth-of-type(7n+4){--ice-skate-tracks:var(--ice-pattern-5)}
+.match-row:nth-child(7n+4),.game-card:nth-child(7n+4),.leader-row:nth-child(7n+4),.standing-row:nth-child(7n+4),.news-card:nth-child(7n+4){--ice-skate-tracks:var(--ice-pattern-3)}
+.section:nth-of-type(7n+5){--ice-skate-tracks:var(--ice-pattern-6)}
+.match-row:nth-child(7n+5),.game-card:nth-child(7n+5),.leader-row:nth-child(7n+5),.standing-row:nth-child(7n+5),.news-card:nth-child(7n+5){--ice-skate-tracks:var(--ice-pattern-4)}
+.section:nth-of-type(7n+6){--ice-skate-tracks:var(--ice-pattern-0)}
+.match-row:nth-child(7n+6),.game-card:nth-child(7n+6),.leader-row:nth-child(7n+6),.standing-row:nth-child(7n+6),.news-card:nth-child(7n+6){--ice-skate-tracks:var(--ice-pattern-5)}
+.section:nth-of-type(7n+7){--ice-skate-tracks:var(--ice-pattern-1)}
+.match-row:nth-child(7n+7),.game-card:nth-child(7n+7),.leader-row:nth-child(7n+7),.standing-row:nth-child(7n+7),.news-card:nth-child(7n+7){--ice-skate-tracks:var(--ice-pattern-6)}
+.section::before{opacity:.9}
+.match-row::before,.game-card::before,.leader-row::before,.standing-row::before,.news-card::before{opacity:.67}

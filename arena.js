@@ -209,10 +209,14 @@ let arenaView='season';
 const arenaViews=[['season','Sezóna'],['players','Hráči'],['history','Historie']];
 const arenaSwitch=()=>'<div class="arena-switch" role="group" aria-label="Část klubové arény">'+arenaViews.map(([key,label])=>'<button type="button" data-arena-view="'+key+'" aria-pressed="'+(arenaView===key)+'" class="'+(arenaView===key?'active':'')+'">'+label+'</button>').join('')+'</div>';
 
-let clubHistoryData=null,clubHistoryPending=null,clubRecordsData=null,clubRecordsPending=null;
-async function loadClubHistory(){
- if(clubHistoryData)return clubHistoryData;if(clubHistoryPending)return clubHistoryPending;
- clubHistoryPending=request('data/club-history.json','default').then(d=>{if(d?.schema!==1||Object.keys(d.cups||{}).length!==32||!Array.isArray(d.conn))throw Error('Neplatná historická databáze');return clubHistoryData=d}).catch(()=>null);
+// ART 38R17 — explicit refresh bypasses the browser/CDN cache; history switches revalidate periodically.
+const CLUB_HISTORY_RELEASE='art38r17';
+let clubHistoryData=null,clubHistoryPending=null,clubHistoryLoadedAt=0,clubRecordsData=null,clubRecordsPending=null;
+async function loadClubHistory(force=false){
+ if(clubHistoryPending)return clubHistoryPending;
+ if(clubHistoryData&&!force&&Date.now()-clubHistoryLoadedAt<60000)return clubHistoryData;
+ const url='data/club-history.json?v='+CLUB_HISTORY_RELEASE+'&t='+Date.now();
+ clubHistoryPending=request(url,'no-store').then(d=>{if(d?.schema!==1||Object.keys(d.cups||{}).length!==32||!Array.isArray(d.conn))throw Error('Neplatná historická databáze');clubHistoryLoadedAt=Date.now();return clubHistoryData=d}).catch(()=>clubHistoryData);
  try{return await clubHistoryPending}finally{clubHistoryPending=null}
 }
 async function loadClubRecords(force=false){
@@ -367,7 +371,7 @@ function arenaPlayerCards(rows,key,label){
 }
 async function arena(d,force=false){
  const code=selected,t=d.standings.find(t=>t.teamAbbrev===code),leagueRank=d.standings.findIndex(t=>t.teamAbbrev===code)+1;
- const view=arenaView;const [hist,records,full]=await Promise.all([loadClubHistory(),view==='history'?loadClubRecords(force):null,view==='players'?seasonData(force):null]);const valid=full?.season===currentSeason()?full:null;
+ const view=arenaView;const [hist,records,full]=await Promise.all([loadClubHistory(force||view==='history'),view==='history'?loadClubRecords(force):null,view==='players'?seasonData(force):null]);const valid=full?.season===currentSeason()?full:null;
  const matches=arenaMatchLists(d,code),pos=playoffPositions(d.standings).get(code);
  const pts=arenaSeasonPlayers(valid,code,'points'),goalies=arenaSeasonPlayers(valid,code,'wins',true);
  const dates=Object.keys(d.scores||{}).sort(),range=dates.length?dates[0]+' – '+dates[dates.length-1]:'období neuvedeno';
@@ -379,7 +383,7 @@ async function arena(d,force=false){
  const seasonNote='<p class="arena-note">'+(valid?'Sezóna '+String(valid.season).slice(0,4)+'/'+String(valid.season).slice(4)+' · '+esc(lineupDate(valid.updatedAt)):'Rozšířené sezónní statistiky zatím nejsou dostupné.')+' · pouze hráči s jediným klubem ve zdrojových sezónních součtech; přestupové součty nejsou vydávány za klubové.</p>';
  const seasonContent=()=>section('Bilance sezóny',stats)+(matches.live.length?section('Právě hrané zápasy',arenaMatches(matches.live)):'')+section('Poslední výsledky · '+matches.recent.length+'/5',arenaMatches(matches.recent)+'<p class="arena-note">Dostupné období: '+esc(range)+'.</p>')+section('Nejbližší zápasy · '+matches.next.length+'/5',arenaMatches(matches.next)+'<p class="arena-note">Pouze zápasy v uloženém rozpisu.</p>');
  const playerContent=()=>section('TOP 3 produktivita',seasonNote+arenaPlayerCards(pts,'points','Body'))+section('Kluboví brankáři',arenaPlayerCards(goalies,'wins','Výhry')+'<p class="arena-note">Řazeno podle výher v dostupných sezónních statistikách.</p>')+section('Další kluboví lídři',arenaPlayerCards(arenaSeasonPlayers(valid,code,'goals'),'goals','Góly')+arenaPlayerCards(arenaSeasonPlayers(valid,code,'assists'),'assists','Asistence'));
- return '<div class="club-arena-page" style="--club:'+color(code)+'">'+section('Klubová aréna',control)+hero+actions+arenaSwitch()+(view==='players'?playerContent():view==='history'?section('Historie a úspěchy',clubHistory(code,hist,records?.clubs?.[code])):seasonContent())+'</div>';
+ return '<div class="club-arena-page" style="--club:'+color(code)+'">'+section('Klubová aréna',control)+hero+actions+arenaSwitch()+(view==='players'?playerContent():view==='history'?section('Historie a úspěchy',clubHistory(code,hist,records?.clubs?.[code])+'<p class="arena-note">Grafika · '+esc(CLUB_HISTORY_RELEASE)+' · '+esc(hist?Object.keys(hist.cups).filter(k=>(hist.cups[k].length?hist.championsArt?.[k]?.[0]:hist.franchiseArt?.[k])?.path?.endsWith('.webp')).length:0)+'/32 maleb · <button type="button" data-refresh>Obnovit historii</button></p>'):seasonContent())+'</div>';
 }
 
 function rosterGroups(t,formations=false){return [['Útočníci',t.forwards,3,'Útok'],['Obránci',t.defense,2,'Obrana'],['Brankáři',t.goalies,0,'']].map(([l,list,size,label])=>{const items=Array.isArray(list)?list:[];const grouped=formations&&size>0&&items.length>0&&items.every(p=>Array.isArray(p)&&p.length===size&&p.every(n=>typeof n==='string'&&n.trim()));return `<h3 class="group-title">${l}</h3>${grouped?`<div class="formation-list">${items.map((p,i)=>`<div class="formation-line"><span class="formation-label">${label} ${i+1}</span><div class="formation-players" style="--formation-cols:${size}">${p.map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`).join('')}</div>`:`<div class="roster-grid">${items.length?items.map(p=>`<div class="roster-item">${esc(Array.isArray(p)?p.join(' · '):p)}</div>`).join(''):'<p class="roster-empty">Údaje nejsou dostupné.</p>'}</div>`}`}).join('')}

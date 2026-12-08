@@ -211,3 +211,21 @@ test('local painting importer is idempotent and preserves historical moment meta
   await rm(premium);assert.deepEqual(await promote(root),['BUF restored']);
  }finally{await rm(root,{recursive:true,force:true})}
 });
+
+test('historical artwork refresh bypasses HTTP and in-memory caches and preserves last valid data',async()=>{
+ const {readFile}=await import('node:fs/promises');const {runInNewContext}=await import('node:vm');
+ const source=await readFile(new URL('../arena.js',import.meta.url),'utf8');
+ const start=source.indexOf("const CLUB_HISTORY_RELEASE="),end=source.indexOf('async function loadClubRecords(',start);
+ assert.ok(start>=0&&end>start);
+ let now=1000,fail=false,version=0;const calls=[];
+ const load=runInNewContext(source.slice(start,end)+';loadClubHistory',{
+  Date:{now:()=>now},request:async(url,cache)=>{calls.push({url,cache});if(fail)throw Error('offline');return {schema:1,cups:Object.fromEntries(Array.from({length:32},(_,i)=>['T'+i,[]])),conn:[],version:++version}}
+ });
+ assert.equal((await load()).version,1);assert.equal((await load()).version,1);assert.equal(calls.length,1);
+ now++;assert.equal((await load(true)).version,2);assert.equal(calls.length,2);
+ assert.ok(calls.every(c=>c.cache==='no-store'&&c.url.includes('v=art38r17')));
+ assert.notEqual(calls[0].url,calls[1].url);
+ now+=60001;assert.equal((await load()).version,3);
+ fail=true;assert.equal((await load(true)).version,3);
+ assert.ok(source.includes("loadClubHistory(force||view==='history')"));
+});

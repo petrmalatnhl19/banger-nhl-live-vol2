@@ -741,31 +741,48 @@ body{
 .stats-teams .stand-slot{display:inline-block;font-size:9px;font-weight:850;font-style:normal;line-height:1.2;padding:1px 3px;border:1px solid #639fa5;border-radius:4px;color:#a9efdc;background:#123a38;white-space:nowrap}
 .stats-teams .stand-slot[data-slot="wild"]{border-color:#b39352;background:#3b321e;color:#ffe0a2}
 .stats-teams .stand-favorite{color:#f7d884;font-size:12px;line-height:1}
-.stats-teams .standings-results{--rank-width:29px;--team-width:132px;--num-width:29px;--goal-width:34px}
-.stats-teams .premium-standings{table-layout:fixed;width:100%;min-width:calc(var(--rank-width) + var(--team-width) + 5 * var(--num-width) + 2 * var(--goal-width));border-spacing:0;font-size:12px}
+.stats-teams .standings-results{--rank-width:28px;--team-width:140px;--num-width:26px;--goal-width:30px}
+.stats-teams .premium-standings{table-layout:fixed;width:calc(var(--rank-width) + var(--team-width) + 5 * var(--num-width) + 2 * var(--goal-width));min-width:0;border-spacing:0;font-size:12px}
 .stats-teams .stand-rank-col{width:var(--rank-width)}
 .stats-teams .stand-team-col{width:var(--team-width)}
 .stats-teams .stand-num-col{width:var(--num-width)}
 .stats-teams .stand-goal-col{width:var(--goal-width)}
-.stats-teams .premium-standings :is(th,td){padding:4px 3px;white-space:nowrap;height:36px;text-align:right}
+.stats-teams .premium-standings :is(th,td){padding:3px 2px;white-space:nowrap;height:40px;text-align:right}
 .stats-teams .premium-standings :is(th,td):first-child{width:var(--rank-width);min-width:var(--rank-width);max-width:var(--rank-width);padding:3px 2px;text-align:center;left:0}
 .stats-teams .premium-standings :is(th,td):nth-child(2){width:var(--team-width);min-width:var(--team-width);max-width:var(--team-width);left:var(--rank-width);text-align:left}
 .stats-teams .premium-standings tbody td{background:#0d2435;border-bottom:1px solid #31566a77}
 .stats-teams .premium-standings tbody tr:nth-child(even) td{background:#132d40}
 .stats-teams .premium-standings tbody tr td:nth-child(2){background:linear-gradient(100deg,color-mix(in srgb,var(--club) 34%,#0d2435),#0d2435)}
 .stats-teams .premium-standings tbody tr:nth-child(even) td:nth-child(2){background:linear-gradient(100deg,color-mix(in srgb,var(--club) 34%,#132d40),#132d40)}
-.stats-teams .stand-club{display:flex;align-items:center;gap:5px;min-width:0}
-.stats-teams .stand-club .mini-logo{width:29px;height:29px;flex:none;object-fit:contain;filter:none}
-.stats-teams .stand-club-copy{display:grid;min-width:0;gap:3px}
-.stats-teams .stand-name{font-size:11px;font-weight:800;line-height:1.15;white-space:normal;overflow-wrap:anywhere}
-.stats-teams .stand-markers{display:flex;align-items:center;gap:5px;min-height:12px}
+.stats-teams .stand-club{position:relative;display:flex;align-items:center;gap:4px;min-width:0}
+.stats-teams .stand-club .mini-logo{width:33px;height:33px;flex:none;object-fit:contain;filter:none}
+.stats-teams .stand-club-copy{display:flex;align-items:center;justify-content:space-between;flex:1;min-width:0;gap:3px}
+.stats-teams .stand-name{font-size:11px;font-weight:800;line-height:1.15;white-space:normal;min-width:0;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.stats-teams .stand-name-full{display:none}
+.stats-teams .stand-name-short{display:inline}
+.stats-teams .stand-fav-star{position:absolute;left:23px;bottom:0;color:#ffe09a;text-shadow:0 1px 2px #000}
+.stats-teams .stand-markers{display:flex;align-items:center;flex:none;gap:3px}
 .stats-teams .stand-rank{display:inline-grid;place-items:center;min-width:22px;height:23px;border:1px solid #43677d;border-radius:6px;color:#b9e8f4;font-weight:900;background:#102b3b}
 .stats-teams .premium-standings tr[data-place="1"]{--medal:#e2bf61;--medal-dark:#674a16}
 .stats-teams .premium-standings tr[data-place="2"]{--medal:#d0dce5;--medal-dark:#465f70}
 .stats-teams .premium-standings tr[data-place="3"]{--medal:#d59c70;--medal-dark:#754327}
 .stats-teams .premium-standings tr:is([data-place="1"],[data-place="2"],[data-place="3"]) .stand-rank{background:linear-gradient(150deg,var(--medal),var(--medal-dark));border-color:var(--medal);color:white;text-shadow:0 1px 2px #000b}
-.stats-teams .premium-standings tr[data-favorite="true"] td:nth-child(2){box-shadow:inset 0 2px #e8c66c,inset 0 -2px #e8c66c}
+
 .stats-teams .premium-standings thead th.stand-points,.stats-teams .premium-standings tbody tr td.stand-points{background:#173e50;color:#9beafa;font-weight:950}
-@media(min-width:700px){.stats-teams .standings-results{--rank-width:40px;--team-width:220px;--num-width:50px;--goal-width:54px}.stats-teams .stand-club .mini-logo{width:36px;height:36px}.stats-teams .stand-name{font-size:13px}.stats-teams .premium-standings :is(th,td){height:43px}}
-@media(max-width:350px){.stats-teams .standings-results{--rank-width:26px;--team-width:110px;--num-width:27px;--goal-width:31px}.stats-teams .stand-club .mini-logo{width:25px;height:25px}.stats-teams .stand-name{font-size:10px}.stats-teams .stand-rank{min-width:20px}}
+@media(min-width:700px){.stats-teams .standings-results{--rank-width:40px;--team-width:220px;--num-width:50px;--goal-width:54px}.stats-teams .premium-standings{width:100%;min-width:calc(var(--rank-width) + var(--team-width) + 5 * var(--num-width) + 2 * var(--goal-width))}.stats-teams .premium-standings :is(th,td):nth-child(-n+2){position:static}.stats-teams .stand-club .mini-logo{width:41px;height:41px}.stats-teams .stand-name{font-size:13px}.stats-teams .stand-name-full{display:inline}.stats-teams .stand-name-short{display:none}.stats-teams .stand-fav-star{left:31px}.stats-teams .premium-standings :is(th,td){height:48px}}
+@media(max-width:350px){.stats-teams .standings-results{--rank-width:26px;--team-width:122px;--num-width:25px;--goal-width:29px}.stats-teams .stand-club .mini-logo{width:29px;height:29px}.stats-teams .stand-fav-star{left:19px}.stats-teams .stand-name{font-size:10px}.stats-teams .stand-rank{min-width:20px}}
 @media(forced-colors:active){.stats-teams .premium-standings :is(th,td),.stats-teams .stand-rank,.stats-teams .stand-slot,.stats-teams .stand-slot[data-slot="wild"],.stats-teams .premium-standings tr:is([data-place="1"],[data-place="2"],[data-place="3"]) .stand-rank{background:Canvas;color:CanvasText;border-color:CanvasText;text-shadow:none}.stats-teams .premium-standings tbody tr td:nth-child(2),.stats-teams .premium-standings tbody tr:nth-child(even) td:nth-child(2),.stats-teams .premium-standings tbody tr td.stand-points{background:Canvas;color:CanvasText}.stats-teams .stand-favorite{color:CanvasText}}
+
+/* ART 36R4 — consistent mobile rows, inline playoff badges, full favorite outline. */
+.stats-teams .premium-standings tbody tr[data-favorite="true"] td{
+ box-shadow:inset 0 1px #e8c66c,inset 0 -1px #e8c66c;
+}
+.stats-teams .premium-standings tbody tr[data-favorite="true"] td:first-child{
+ box-shadow:inset 2px 0 #e8c66c,inset 0 1px #e8c66c,inset 0 -1px #e8c66c;
+}
+.stats-teams .premium-standings tbody tr[data-favorite="true"] td:last-child{
+ box-shadow:inset -2px 0 #e8c66c,inset 0 1px #e8c66c,inset 0 -1px #e8c66c;
+}
+@media(forced-colors:active){
+ .stats-teams .premium-standings tbody tr[data-favorite="true"] td{box-shadow:none;border-top:1px solid Highlight;border-bottom:1px solid Highlight}
+}

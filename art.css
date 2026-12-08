@@ -823,3 +823,11 @@ body{
 @media(min-width:700px){.lineup-page .section{padding:14px}.lineup-rink{padding:15px;max-width:690px;margin:auto}.lineup-player .lineup-face{height:75px}.lineup-player strong{font-size:13px}.lineup-roster-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:350px){.lineup-rink{padding:7px 5px}.lineup-player strong{font-size:10px}.lineup-player .lineup-face{height:43px}.lineup-hero h2{font-size:18px}}
 @media(forced-colors:active){.lineup-hero,.lineup-rink,.lineup-player,.lineup-archive-note{background:Canvas;border-color:CanvasText;color:CanvasText;box-shadow:none}.lineup-rink::before,.rink-center-mark{display:none}.lineup-player strong,.lineup-archive-note strong{color:CanvasText}}
+
+/* ART 37R1 — archived availability, compact information cards. */
+.lineup-page .lineup-availability{margin-top:9px;padding:8px;border:1px solid #456e82;border-radius:10px;background:#0e2638}
+.lineup-page .lineup-availability h3{font-size:12px;color:#c5eaf4;margin-bottom:5px}
+.lineup-page .lineup-availability-row{padding:7px 4px;border-top:1px solid #456e8266}
+.lineup-page .lineup-availability-row strong{display:block;color:#a6d9e8;font-size:11px;margin-bottom:3px}
+.lineup-page .lineup-availability-row p{font-size:11px;line-height:1.4;color:#e3eff7;overflow-wrap:anywhere}
+@media(forced-colors:active){.lineup-page .lineup-availability{background:Canvas;border-color:CanvasText}.lineup-page .lineup-availability h3,.lineup-page .lineup-availability-row strong,.lineup-page .lineup-availability-row p{color:CanvasText}}

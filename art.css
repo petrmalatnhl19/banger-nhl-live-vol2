@@ -831,3 +831,32 @@ body{
 .lineup-page .lineup-availability-row strong{display:block;color:#a6d9e8;font-size:11px;margin-bottom:3px}
 .lineup-page .lineup-availability-row p{font-size:11px;line-height:1.4;color:#e3eff7;overflow-wrap:anywhere}
 @media(forced-colors:active){.lineup-page .lineup-availability{background:Canvas;border-color:CanvasText}.lineup-page .lineup-availability h3,.lineup-page .lineup-availability-row strong,.lineup-page .lineup-availability-row p{color:CanvasText}}
+
+/* ART 37R2 — premium lineup. One view at a time; static club marks and rink. */
+.lineup-page .lineup-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:8px;padding:3px;border:1px solid #416e84;border-radius:10px;background:#0b2132}
+.lineup-page .lineup-switch button{min-height:38px;padding:6px;border:1px solid #416e84;border-radius:7px;background:#10293b;color:#b9dbe8;font-size:12px;font-weight:800;box-shadow:none}
+.lineup-page .lineup-switch button.active{border-color:#8ad0e2;background:linear-gradient(145deg,#24576b,#102f41);color:#f3fbff;box-shadow:inset 0 1px 1px #cceeff44}
+.lineup-page .lineup-switch button:focus-visible{outline:2px solid #a6efff;outline-offset:1px}
+.lineup-page .lineup-archive-note{padding:6px 8px;margin-bottom:8px;font-size:11px;line-height:1.35}
+.lineup-page .lineup-archive-top{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.lineup-page .lineup-archive-top .lineup-source{margin:0}
+.lineup-page .lineup-archive-note span{margin:2px 0}
+.lineup-page .lineup-rink{border-color:#8bb7c8;background:linear-gradient(180deg,#244757,#17364b 48%,#244757);padding:8px 6px}
+.lineup-page .lineup-rink::before{border-color:#d3edf17a;background:radial-gradient(circle at 23% 17%,transparent 0 29px,#c3e3ed66 30px 31px,transparent 32px),radial-gradient(circle at 77% 17%,transparent 0 29px,#c3e3ed66 30px 31px,transparent 32px),radial-gradient(circle at 23% 84%,transparent 0 29px,#c3e3ed66 30px 31px,transparent 32px),radial-gradient(circle at 77% 84%,transparent 0 29px,#c3e3ed66 30px 31px,transparent 32px),linear-gradient(to bottom,transparent 26%,#77b6ed99 26% 26.4%,transparent 26.4% 49.8%,#d87b8c99 49.8% 50.2%,transparent 50.2% 73.6%,#77b6ed99 73.6% 74%,transparent 74%)}
+.lineup-page .rink-center-mark{opacity:.34}
+.lineup-page .lineup-zone h3{font-weight:850;font-size:13px;border-bottom-color:#a5d2e077;padding:5px 4px;color:#e5f6fb}
+.lineup-page .rink-line{padding:0 0 6px;margin:0 0 5px;border-bottom:1px solid #8bb9cf44}
+.lineup-page .rink-line:last-child{border-bottom:0}
+.lineup-page .rink-line-label{display:table;margin:0 0 4px;padding:3px 7px;border-radius:5px;border:1px solid #6b9db2;background:#102b3c;color:#c9e8f3;font-size:10px;line-height:1.15;font-weight:850}
+.lineup-page .rink-line[data-line="1"] .rink-line-label{border-color:#b3d3de;color:#effaff}
+.lineup-page .lineup-player{--portrait-height:65px;min-width:0;display:grid;grid-template-rows:var(--portrait-height) minmax(2.4em,auto);align-content:start;justify-items:stretch;gap:2px;padding:3px 3px 4px;border-radius:9px;border-color:#648da0;background:linear-gradient(145deg,color-mix(in srgb,var(--club,#18424f) 36%,#102334),#0b1d2e 80%);box-shadow:inset 0 1px 1px #cceeff28;font-size:11px;line-height:1.2}
+.lineup-page .lineup-portrait{position:relative;isolation:isolate;width:100%;height:var(--portrait-height);display:grid;place-items:end center;overflow:hidden}
+.lineup-page .lineup-watermark{position:absolute;inset:0;display:grid;place-items:center;opacity:.20;pointer-events:none;z-index:-1}
+.lineup-page .lineup-watermark .mini-logo{width:62px;height:62px;object-fit:contain;filter:none}
+.lineup-page .lineup-player .lineup-face{width:100%;height:var(--portrait-height);object-fit:contain;object-position:center bottom;filter:none}
+.lineup-page .lineup-player .lineup-fallback{width:47px;height:var(--portrait-height);padding:5px;object-position:center}
+.lineup-page .lineup-player strong{font-size:inherit;line-height:1.2;min-height:2.4em;display:grid;align-content:center;overflow-wrap:anywhere;padding:0 1px}
+.lineup-page .lineup-roster-grid,.lineup-page .rink-players{gap:5px}
+@media(min-width:700px){.lineup-page .lineup-player{--portrait-height:96px;font-size:13px}.lineup-page .lineup-watermark .mini-logo{width:88px;height:88px}}
+@media(max-width:350px){.lineup-page .lineup-player{--portrait-height:56px;font-size:10px}.lineup-page .lineup-watermark .mini-logo{width:51px;height:51px}}
+@media(forced-colors:active){.lineup-page .lineup-rink,.lineup-page .lineup-player,.lineup-page .lineup-switch,.lineup-page .lineup-switch button,.lineup-page .rink-line-label{background:Canvas;color:CanvasText;border-color:CanvasText;box-shadow:none}.lineup-page .lineup-switch button.active{border-color:Highlight;color:Highlight}.lineup-page .lineup-watermark,.lineup-page .lineup-rink::before{display:none}.lineup-page .lineup-zone h3{color:CanvasText}}

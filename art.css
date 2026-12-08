@@ -930,3 +930,29 @@ body{
 @media(min-width:700px){.club-arena-page .club-hero>.mini-logo{width:180px;height:180px}.club-arena-page .arena-metrics{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:350px){.club-arena-page .club-hero>.mini-logo{width:110px;height:110px}.club-arena-page .arena-metric small{font-size:9px}}
 @media(forced-colors:active){.club-arena-page .club-hero,.club-arena-page .arena-switch,.club-arena-page .arena-switch button,.club-arena-page .arena-record-holder,.club-arena-page .arena-record-grid>div,.club-arena-page .arena-retired{background:Canvas;color:CanvasText;border-color:CanvasText}.club-arena-page .arena-switch button.active{border-color:Highlight;color:Highlight}.club-arena-page .arena-metric[data-tone] strong,.club-arena-page .arena-record-grid b,.club-arena-page .arena-retired b{color:CanvasText}}
+
+/* ART 38R2 — Hall of Legends. Lightweight static graphics, no new animations. */
+.club-arena-page .club-hero{aspect-ratio:auto;min-height:0;padding:10px 9px 9px;gap:3px;background:radial-gradient(ellipse at 50% 20%,color-mix(in srgb,var(--club) 34%,#102334),transparent 65%),linear-gradient(180deg,#0715235c,#071523df),url('stadium-ice.webp') center/cover}
+.club-arena-page .arena-emblem{display:grid;place-items:center;width:100%;height:118px;margin:0}
+.club-arena-page .arena-emblem .mini-logo{width:156px;height:118px;max-width:90%;padding:0;border:0;border-radius:0;background:none;box-shadow:none;object-fit:contain;filter:none}
+.club-arena-page .club-hero h1{margin:0;line-height:1.12;font-size:clamp(23px,6vw,34px)}
+.club-arena-page .club-hero p{margin:2px 0;font-size:11px}
+.club-arena-page .club-hero-summary{margin-top:5px}
+.club-arena-page .club-hero-summary .arena-metric{min-height:43px}
+.club-arena-page .arena-cup{padding:10px;gap:11px;background:linear-gradient(120deg,#39321f,#102b3b 80%)}
+.club-arena-page .arena-cup-symbol{position:relative;width:80px;height:105px;flex:none;display:grid;place-items:center;overflow:hidden;border-radius:7px;background:#10212c}
+.club-arena-page .arena-cup-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.club-arena-page .arena-cup-art{width:62px;height:96px}
+.club-arena-page .arena-legends{display:grid;gap:6px;margin:7px 0}
+.club-arena-page .arena-legend{display:grid;grid-template-columns:45px minmax(0,1fr);align-items:center;gap:9px;padding:8px;border:1px solid #9a814a;border-radius:10px;background:linear-gradient(120deg,#3b3221,#10293b 72%)}
+.club-arena-page .arena-legend-mark{display:grid;place-items:center;min-height:38px;border:1px solid #ad9254;border-radius:7px;background:#25251e;color:#ffe0a2;font-size:14px;font-weight:900}
+.club-arena-page .arena-legend strong{display:block;color:#f5e1af;font-size:13px;font-weight:850}
+.club-arena-page .arena-legend small{display:block;margin-top:3px;color:#c0d8e6;font-size:11px;line-height:1.3}
+.club-arena-page .arena-retired{padding:6px 3px 8px;align-content:start;background:linear-gradient(180deg,#112f3e,#0a2031);border-color:#638191}
+.club-arena-page .arena-jersey{width:78px;max-width:100%;height:69px;display:grid;place-items:center;clip-path:polygon(24% 4%,39% 0,50% 8%,61% 0,76% 4%,100% 24%,87% 45%,76% 39%,76% 100%,24% 100%,24% 39%,13% 45%,0 24%);background:linear-gradient(180deg,color-mix(in srgb,var(--club) 70%,#102334) 0 67%,#dceaf0 67% 72%,#142a3b 72% 86%,color-mix(in srgb,var(--club) 70%,#102334) 86%);border-bottom:1px solid #d5e5e9}
+.club-arena-page .arena-jersey b{color:#fff;font-size:24px;text-shadow:0 1px 2px #000b}
+.club-arena-page .arena-retired span{min-height:2.4em;font-size:11px;line-height:1.2;display:grid;align-content:center}
+.club-arena-page .arena-record-holder{border-color:#9a814a;background:linear-gradient(120deg,#2c2d25,#10293b 80%)}
+@media(min-width:700px){.club-arena-page .arena-emblem{height:150px}.club-arena-page .arena-emblem .mini-logo{width:210px;height:150px}.club-arena-page .arena-jersey{width:94px;height:84px}}
+@media(max-width:350px){.club-arena-page .arena-emblem{height:100px}.club-arena-page .arena-emblem .mini-logo{height:100px;width:135px}.club-arena-page .arena-cup-symbol{width:65px;height:95px}.club-arena-page .arena-jersey{width:62px;height:61px}}
+@media(forced-colors:active){.club-arena-page .arena-legend,.club-arena-page .arena-legend-mark,.club-arena-page .arena-jersey,.club-arena-page .arena-retired{background:Canvas;color:CanvasText;border:1px solid CanvasText}.club-arena-page .arena-legend strong,.club-arena-page .arena-jersey b{color:CanvasText}.club-arena-page .arena-cup-photo{display:none}}

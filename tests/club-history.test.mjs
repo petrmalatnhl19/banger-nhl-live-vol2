@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {retiredNumbers,normalizeRows,skaterMetrics,goalieMetrics,collect} from '../scripts/refresh-club-history.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import {retiredNumbers,normalizeRows,skaterMetrics,goalieMetrics,collect,inspectGoalieSource} from '../scripts/refresh-club-history.mjs';
 test('retired numbers preserve shared numbers and decode entities',()=>{const r=retiredNumbers('<ul><li>5 &ndash;&nbsp;Bernie Geoffrion (1950-64)</li><li>5 – Guy Lapointe (1968-82)</li></ul>');assert.equal(r.length,2);assert.equal(r[0].name,'Bernie Geoffrion');assert.equal(r[1].number,5)});
 test('explicit none and invalid format',()=>{assert.deepEqual(retiredNumbers('<ul><li>None</li></ul>'),[]);assert.throws(()=>retiredNumbers(null));assert.throws(()=>retiredNumbers('<li>unexpected</li>'))});
 const row=(id,points,franchiseId=15)=>({franchiseId,playerId:id,firstName:'Test',lastName:String(id),points,goals:points,assists:0,gamesPlayed:100});
@@ -30,4 +30,11 @@ test('goalie feed without explicit regular-season identity preserves prior data'
  const fetcher=async url=>{const path=new URL(url).pathname.split('/').pop();const data=path==='franchise'?[{id:15,teamAbbrev:'DAL',lastSeasonId:null}]:path==='franchise-detail'?[{id:15,teamAbbrev:'DAL',active:true,retiredNumbersSummary:'<li>9 – Test</li>'}]:path==='goalie-career-totals-by-franchise'?[{franchiseId:15,playerId:99,firstName:'Test',lastName:'Goalie',gamesPlayed:100,wins:50,shutouts:4}]:[row(1,1)];return {ok:true,json:async()=>({data,total:data.length})}};
  const d=await collect({cups:{DAL:[1999]}},prior,fetcher,new Date('2026-12-08'),async()=>{});
  assert.deepEqual(d.clubs.DAL.goalies,prior.clubs.DAL.goalies);assert.equal(d.clubs.DAL.goaliesUpdatedAt,'2026-01-01');assert.ok(d.errors.some(e=>e.includes('Missing explicit regular-season identity')));
+});
+
+test('goalie diagnostic is bounded, read-only and stops on rate limit',async()=>{
+ const urls=[];const fetcher=async url=>{urls.push(url);return urls.length===2?{status:429,ok:false,text:async()=> 'rate limit'}:{status:200,ok:true,json:async()=>({total:1,data:[{franchiseId:15,playerId:99}]})}};
+ const result=await inspectGoalieSource(15,fetcher,async()=>{});
+ assert.equal(urls.length,2);assert.equal(result[0].sample[0].franchiseId,15);assert.equal(result[1].status,429);
+ assert.ok(urls.every(u=>new URL(u).searchParams.get('limit')==='2'));
 });

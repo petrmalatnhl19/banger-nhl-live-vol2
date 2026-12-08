@@ -81,11 +81,37 @@ export async function collect(seed,previous={},fetcher=fetch,now=new Date(),paus
  }
  return {schema:1,checkedAt:stamp,source:BASE,clubs:Object.fromEntries(codes.map(code=>[code,clubs[code]])),errors};
 }
+// Read-only diagnostic: sample a single franchise without changing validated data.
+export async function inspectGoalieSource(franchiseId,fetcher=fetch,pause=ms=>new Promise(resolve=>setTimeout(resolve,ms))){
+ if(!Number.isInteger(franchiseId)||franchiseId<=0)throw Error('Invalid diagnostic franchise');
+ const filters=['','franchiseId='+franchiseId,'franchiseId='+franchiseId+' and gameTypeId=2'];
+ const probes=[];
+ for(const resource of [goalieResource,'goalie-career-stats']){
+  for(const filter of filters){
+   const q=new URLSearchParams({limit:'2'});if(filter)q.set('cayenneExp',filter);
+   await pause(1200);
+   try{
+    const response=await fetcher(BASE+resource+'?'+q,{signal:AbortSignal.timeout(15000),headers:{Accept:'application/json'}});
+    const p={resource,filter,status:response.status};
+    if(response.ok){const body=await response.json();p.total=body.total;p.sample=Array.isArray(body.data)?body.data.slice(0,2):null;}
+    else {p.error=(await response.text()).slice(0,600);}
+    probes.push(p);if(response.status===429)return probes;
+   }catch(e){probes.push({resource,filter,error:String(e.message).slice(0,300)})}
+  }
+ }
+ return probes;
+}
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const seed=JSON.parse(await readFile('data/club-history.json','utf8'));let previous={};
  try{previous=JSON.parse(await readFile('data/club-records.json','utf8'))}catch(e){if(e.code!=='ENOENT')throw e}
  const d=await collect(seed,previous);
  await writeFile('data/club-records.json.tmp',JSON.stringify(d));await rename('data/club-records.json.tmp','data/club-records.json');
  console.log('History import: '+Object.keys(d.clubs).length+' franchises; '+d.errors.length+' category errors');
- if(d.errors.length){console.error(d.errors.join('\n'));process.exitCode=1}
+ if(d.errors.length){
+  console.error(d.errors.join('\n'));process.exitCode=1;
+  if(d.errors.some(e=>e.includes(goalieResource+' HTTP 400'))&&!d.errors.some(e=>e.includes('429'))){
+   const sample=Object.values(d.clubs).find(c=>Number.isInteger(c.franchiseId)&&!c.goalies);
+   if(sample)console.log('GOALIE SOURCE DIAGNOSTIC '+JSON.stringify(await inspectGoalieSource(sample.franchiseId)));
+  }
+ }
 }

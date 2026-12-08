@@ -786,3 +786,40 @@ body{
 @media(forced-colors:active){
  .stats-teams .premium-standings tbody tr[data-favorite="true"] td{box-shadow:none;border-top:1px solid Highlight;border-bottom:1px solid Highlight}
 }
+
+/* ART 37 — LINEUP ARENA. Static rink geometry, no blur, animation or new assets. */
+.lineup-page{min-width:0}
+.lineup-page .section{padding:10px}
+.lineup-select{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.lineup-select label{font-size:11px;color:#afd3e3;white-space:nowrap}
+.lineup-select select{flex:1;min-width:0;border:1px solid #568399;border-radius:8px;background:#102c40;padding:8px;color:#eef8ff;font-size:12px}
+.lineup-hero{display:flex;align-items:center;gap:13px;border:1px solid #568399;border-radius:12px;padding:12px;background:linear-gradient(115deg,color-mix(in srgb,var(--club) 36%,#102334),#0b1d2e 75%)}
+.lineup-hero>.mini-logo{width:63px;height:63px;flex:none;object-fit:contain;filter:none}
+.lineup-hero h2{font-size:20px;line-height:1.15;overflow-wrap:anywhere}
+.lineup-hero small{font-size:10px;letter-spacing:.13em;color:#9edce9;font-weight:800}
+.lineup-hero p{font-size:11px;color:#b1ccdc;margin-top:3px}
+.lineup-archive-note{padding:8px 9px;margin-bottom:10px;border:1px solid #8e7650;border-radius:8px;background:#2c2a22;color:#e9d8b8;font-size:11px;line-height:1.4}
+.lineup-archive-note strong{display:block;color:#ffdd96;letter-spacing:.05em;font-size:11px}
+.lineup-archive-note span{display:block;margin:2px 0}
+.lineup-source{display:inline-block;margin-top:4px;color:#a8e7f2;font-weight:750}
+.lineup-rink{position:relative;isolation:isolate;overflow:hidden;padding:9px 7px;border:2px solid #6895a9;border-radius:25px;background:linear-gradient(180deg,#193747,#0e273b 52%,#193747)}
+.lineup-rink::before{content:"";position:absolute;inset:5px;border:1px solid #a8cbd35c;border-radius:20px;z-index:-1;pointer-events:none;background:radial-gradient(circle at 23% 17%,transparent 0 29px,#b5d7e024 30px 31px,transparent 32px),radial-gradient(circle at 77% 17%,transparent 0 29px,#b5d7e024 30px 31px,transparent 32px),radial-gradient(circle at 23% 84%,transparent 0 29px,#b5d7e024 30px 31px,transparent 32px),radial-gradient(circle at 77% 84%,transparent 0 29px,#b5d7e024 30px 31px,transparent 32px),linear-gradient(to bottom,transparent 26%,#6598c34d 26% 26.4%,transparent 26.4% 49.8%,#af63744d 49.8% 50.2%,transparent 50.2% 73.6%,#6598c34d 73.6% 74%,transparent 74%)}
+.rink-center-mark{position:absolute;z-index:-1;top:50%;left:50%;width:112px;height:112px;border:1px solid #bad5e033;border-radius:50%;transform:translate(-50%,-50%);display:grid;place-items:center;opacity:.22;pointer-events:none}
+.rink-center-mark .mini-logo{width:80px;height:80px;object-fit:contain}
+.lineup-zone{position:relative;margin:0 0 10px}
+.lineup-zone:last-child{margin-bottom:0}
+.lineup-zone h3{margin:2px 0 6px;padding:5px 7px;border-bottom:1px solid #82acc655;color:#c5eaf4;font-size:13px;letter-spacing:.02em}
+.rink-line{margin:0 0 6px}
+.rink-line-label{display:block;margin:0 0 3px;padding-left:4px;font-size:10px;font-weight:850;color:#9fcbdc}
+.rink-players{display:grid;grid-template-columns:repeat(var(--line-size),minmax(0,1fr));gap:5px}
+.lineup-player{min-width:0;display:grid;justify-items:center;align-content:start;text-align:center;padding:4px 3px 6px;border:1px solid #527d91;border-radius:8px;background:linear-gradient(150deg,color-mix(in srgb,var(--club,#18424f) 28%,#102a3c),#091d2d);box-shadow:inset 0 1px 0 #c4e7f12b}
+.lineup-player .lineup-face{display:block;width:100%;height:50px;object-fit:contain;object-position:center bottom;filter:none}
+.lineup-player .lineup-fallback{width:40px;height:50px;padding:5px}
+.lineup-player strong{font-size:11px;line-height:1.16;min-height:2.32em;display:grid;align-content:center;overflow-wrap:anywhere;color:#f0f8fc}
+.rink-goalies .rink-players{max-width:320px;margin:auto}
+.lineup-caption,.lineup-missing{font-size:10px;color:#afcbd9;line-height:1.4;padding:5px}
+.lineup-roster-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.lineup-roster-grid .lineup-player .lineup-face{height:45px}
+@media(min-width:700px){.lineup-page .section{padding:14px}.lineup-rink{padding:15px;max-width:690px;margin:auto}.lineup-player .lineup-face{height:75px}.lineup-player strong{font-size:13px}.lineup-roster-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:350px){.lineup-rink{padding:7px 5px}.lineup-player strong{font-size:10px}.lineup-player .lineup-face{height:43px}.lineup-hero h2{font-size:18px}}
+@media(forced-colors:active){.lineup-hero,.lineup-rink,.lineup-player,.lineup-archive-note{background:Canvas;border-color:CanvasText;color:CanvasText;box-shadow:none}.lineup-rink::before,.rink-center-mark{display:none}.lineup-player strong,.lineup-archive-note strong{color:CanvasText}}

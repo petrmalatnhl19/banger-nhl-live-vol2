@@ -29,6 +29,28 @@ export function normalizeRows(rows,franchiseId,metrics){
  });
  return Object.fromEntries(metrics.map(k=>[k,normalized.slice().sort((a,b)=>b[k]-a[k]||a.id-b.id).slice(0,10).map(p=>({id:p.id,name:p.name,value:p[k]}))]));
 }
+// NHL historical rows can have unknown totals. Never convert them to zero.
+export function normalizeGoalies(rows,franchiseId){
+ if(!Array.isArray(rows)||!rows.length)throw Error('Empty goalie career report');
+ const seen=new Set(),missing=Object.fromEntries(goalieMetrics.map(k=>[k,0]));
+ const checked=rows.map(p=>{
+  const id=p.playerId,display=name(p);
+  if(p.franchiseId!==franchiseId||p.gameTypeId!==2||!Number.isInteger(id)||id<=0||seen.has(id)||typeof display!=='string'||!display.trim()||(p.positionCode!=null&&p.positionCode!=='G'))throw Error('Invalid franchise goalie row');
+  seen.add(id);
+  const out={id,name:display};
+  for(const k of goalieMetrics){
+   const v=val(p,k);
+   if(v==null&&k!=='gamesPlayed'){missing[k]++;continue}
+   if(!Number.isInteger(v)||v<0||(k==='gamesPlayed'&&v<1))throw Error('Invalid goalie career metric '+k);
+   out[k]=v;
+  }
+  if(out.wins>out.gamesPlayed||out.shutouts>out.gamesPlayed)throw Error('Inconsistent goalie totals');
+  return out;
+ });
+ const rankings=Object.fromEntries(goalieMetrics.map(k=>[k,checked.filter(p=>p[k]!=null).sort((a,b)=>b[k]-a[k]||a.id-b.id).slice(0,10).map(p=>({id:p.id,name:p.name,value:p[k]}))]));
+ if(goalieMetrics.some(k=>!rankings[k].length))throw Error('No reported values for a goalie ranking');
+ return {rankings,missing};
+}
 export async function collect(seed,previous={},fetcher=fetch,now=new Date(),pause=ms=>new Promise(resolve=>setTimeout(resolve,ms))){
  const codes=Object.keys(seed.cups),clubs={...previous.clubs},errors=[];let limited=false,careerRequests=0,goalieRejected=null;
  async function page(resource,params={}){
@@ -77,7 +99,7 @@ export async function collect(seed,previous={},fetcher=fetch,now=new Date(),paus
   const code=f.teamAbbrev;
   if(recent(clubs[code],'goalies'))continue;
   if(goalieRejected){errors.push(code+' goalies: deferred after upstream HTTP '+goalieRejected);continue}
-  await save(code,'goalies',async()=>{const rows=await career(goalieResource,f.id,true);if(rows.some(p=>p.gameTypeId!==2))throw Error('Missing explicit regular-season identity');return normalizeRows(rows,f.id,goalieMetrics)});
+  await save(code,'goalies',async()=>{const rows=await career(goalieResource,f.id,true);if(rows.some(p=>p.gameTypeId!==2))throw Error('Missing explicit regular-season identity');const d=normalizeGoalies(rows,f.id);clubs[code].goalieMissingMetrics=d.missing;return d.rankings});
  }
  return {schema:1,checkedAt:stamp,source:BASE,clubs:Object.fromEntries(codes.map(code=>[code,clubs[code]])),errors};
 }

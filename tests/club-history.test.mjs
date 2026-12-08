@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {retiredNumbers,normalizeRows,skaterMetrics,goalieMetrics,collect,inspectGoalieSource} from '../scripts/refresh-club-history.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import {retiredNumbers,normalizeRows,skaterMetrics,goalieMetrics,collect,inspectGoalieSource,normalizeGoalies} from '../scripts/refresh-club-history.mjs';
 test('retired numbers preserve shared numbers and decode entities',()=>{const r=retiredNumbers('<ul><li>5 &ndash;&nbsp;Bernie Geoffrion (1950-64)</li><li>5 – Guy Lapointe (1968-82)</li></ul>');assert.equal(r.length,2);assert.equal(r[0].name,'Bernie Geoffrion');assert.equal(r[1].number,5)});
 test('explicit none and invalid format',()=>{assert.deepEqual(retiredNumbers('<ul><li>None</li></ul>'),[]);assert.throws(()=>retiredNumbers(null));assert.throws(()=>retiredNumbers('<li>unexpected</li>'))});
 const row=(id,points,franchiseId=15)=>({franchiseId,playerId:id,firstName:'Test',lastName:String(id),points,goals:points,assists:0,gamesPlayed:100});
@@ -46,4 +46,17 @@ test('verified NHL goalie career response normalizes regular season franchise to
  assert.equal(d.shutouts[0].value,27);assert.equal(d.gamesPlayed[0].value,441);
  assert.throws(()=>normalizeRows([{...p,franchiseId:null}],32,goalieMetrics));
  assert.throws(()=>normalizeRows([{...p,gameTypeId:3}],32,goalieMetrics));
+});
+
+test('unknown goalie wins and shutouts are excluded independently, never imputed',()=>{
+ const p={franchiseId:15,gameTypeId:2,positionCode:'G',firstName:'Test',lastName:'Goalie',gamesPlayed:100};
+ const result=normalizeGoalies([{...p,playerId:1,wins:null,shutouts:3},{...p,playerId:2,wins:50,shutouts:null},{...p,playerId:3,wins:0,shutouts:0}],15);
+ assert.deepEqual(result.rankings.wins.map(x=>[x.id,x.value]),[[2,50],[3,0]]);
+ assert.deepEqual(result.rankings.shutouts.map(x=>[x.id,x.value]),[[1,3],[3,0]]);
+ assert.equal(result.rankings.gamesPlayed.length,3);
+ assert.deepEqual(result.missing,{wins:1,shutouts:1,gamesPlayed:0});
+ assert.throws(()=>normalizeGoalies([{...p,playerId:1,wins:-1,shutouts:0}],15));
+ assert.throws(()=>normalizeGoalies([{...p,playerId:1,wins:101,shutouts:0}],15));
+ assert.throws(()=>normalizeGoalies([{...p,playerId:1,wins:null,shutouts:0}],15));
+ assert.throws(()=>normalizeGoalies([{...p,playerId:1,gameTypeId:3,wins:1,shutouts:0}],15));
 });

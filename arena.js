@@ -264,12 +264,28 @@ function retiredJersey(code,p){
  '<text x="83" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="'+nameSize+'" textLength="'+Math.min(83,Math.max(15,name.length*nameSize*.62))+'" lengthAdjust="spacingAndGlyphs" fill="'+lettering+'">'+esc(name)+'</text>'+
  '<text x="83" y="94" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="'+numberSize+'" letter-spacing="-1.5" paint-order="stroke fill" stroke="'+(lettering===band?body:band)+'" stroke-width="2.8" stroke-linejoin="round" fill="'+lettering+'">'+esc(num)+'</text></g></g><path d="M24 263 H243" stroke="'+trim+'" stroke-opacity=".45" stroke-width="1"/><text x="133.5" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" letter-spacing="3" fill="#b9d1de">BANGER · LEGACY</text></svg>';
 }
-function arenaRecordSummary(c){
- const categories=[['skaters','points','Body'],['skaters','goals','Góly'],['skaters','assists','Asistence'],['skaters','gamesPlayed','Zápasy'],['goalies','wins','Výhry brankářů'],['goalies','shutouts','Čistá konta'],['goalies','gamesPlayed','Zápasy brankářů']];
- const leaders=new Map();
- for(const [kind,key,label] of categories){const p=c?.[kind]?.[key]?.[0];if(!p)continue;const id=p.id||p.name;const v=leaders.get(id)||{...p,metrics:[]};v.metrics.push({label,value:p.value});leaders.set(id,v)}
- if(!leaders.size)return '';
- return '<h3 class="group-title">Kluboví rekordmani</h3><div class="arena-record-leaders">'+[...leaders.values()].map(p=>'<article class="arena-record-leader"><div class="arena-record-person">'+historyPortrait(p.id)+'<strong>'+esc(p.name)+'</strong></div><div class="arena-record-values">'+p.metrics.map(m=>'<div><small>'+esc(m.label)+'</small><b>'+esc(m.value.toLocaleString('cs-CZ'))+'</b></div>').join('')+'</div></article>').join('')+'</div><p class="arena-note">Základní část · klubová organizace.</p>';
+// ART 38R12 — BANGER's editorial gallery, not an official Hall of Fame membership list.
+function arenaHallOfFame(code,h,c){
+ const categories=[['skaters','points','Body'],['skaters','goals','Góly'],['skaters','assists','Asistence'],['skaters','gamesPlayed','Zápasy'],['goalies','wins','Výhry'],['goalies','shutouts','Čistá konta'],['goalies','gamesPlayed','Zápasy brankáře']];
+ const people=new Map(),key=p=>p.id>0?'id:'+p.id:'name:'+String(p.name).trim().toLowerCase();
+ for(const [kind,metric,label] of categories){
+  const p=c?.[kind]?.[metric]?.[0];
+  if(!p||typeof p.name!=='string'||!Number.isInteger(p.value)||p.value<0)continue;
+  const k=key(p),v=people.get(k)||{id:p.id,name:p.name,metrics:[],notes:[],role:kind==='goalies'?'Brankář':'Hráč v poli'};
+  v.metrics.push({label,value:p.value});people.set(k,v);
+ }
+ for(const item of h?.legends?.[code]||[]){
+  const [name,detail,mark]=item;if(typeof name!=='string'||!name.trim())continue;
+  const id=h.portraitIds?.[name],k=key({id,name});
+  const match=people.has(k)?k:[...people.keys()].find(q=>people.get(q).name.toLowerCase()===name.toLowerCase());
+  const v=people.get(match||k)||{id,name,metrics:[],notes:[],role:'Vybraná osobnost'};
+  if(typeof detail==='string'&&detail.trim())v.notes.push(detail);
+  if(!v.id&&Number.isInteger(id))v.id=id;
+  people.set(match||k,v);
+ }
+ if(!people.size)return '';
+ const incomplete=Object.values(c?.goalieMissingMetrics||{}).some(n=>n>0);
+ return '<section class="arena-hall"><div class="arena-hall-heading"><div><small>BANGER · HALL OF FAME</small><h3>Osobnosti klubové historie</h3></div><b>'+people.size+'</b></div><p class="arena-hall-note">Výběr BANGER: lídři dostupných klubových rekordů a doložené osobnosti. Nejde o seznam členů oficiální Síně slávy.</p><div class="arena-hall-grid">'+[...people.values()].map(p=>'<article class="arena-hall-card"><div class="arena-hall-portrait"><span class="arena-hall-monogram" aria-hidden="true">'+esc(p.name.split(/\s+/).map(s=>s[0]).filter(Boolean).slice(0,2).join('').toUpperCase())+'</span>'+historyPortrait(p.id)+'<span class="arena-hall-role">'+esc(p.role)+'</span></div><div class="arena-hall-body"><strong>'+esc(p.name)+'</strong>'+(p.metrics.length?'<div class="arena-hall-metrics">'+p.metrics.map(m=>'<div><small>'+esc(m.label)+'</small><b>'+esc(m.value.toLocaleString('cs-CZ'))+'</b></div>').join('')+'</div>':'')+p.notes.map(note=>'<p class="arena-hall-detail">'+esc(note)+'</p>').join('')+'</div></article>').join('')+'</div><p class="arena-note">Rekordy: základní část · klubová organizace · NHL Records.'+(incomplete?' Některé starší brankářské hodnoty nejsou dostupné.':'')+'</p></section>';
 }
 function arenaTrophyArt(key){
  const forms={artRoss:'<path d="M12 12 H36 L33 22 Q24 32 15 22Z M20 28 H28 V36 H20Z"/><path d="M13 14 Q3 12 7 22 L15 24 M35 14 Q45 12 41 22 L33 24" fill="none" stroke="#e9ddad" stroke-width="2"/>',presidents:'<path d="M10 7 H38 V32 H10Z"/><path d="M15 12 H33 V27 H15Z" fill="#152b3c"/><circle cx="24" cy="19" r="5"/>',selke:'<path d="M12 11 Q24 3 36 11 L31 28 L24 33 L17 28Z"/><path d="M23 32 H25 V37 H23Z"/>',hart:'<path d="M15 8 Q24 4 33 8 L36 18 Q24 31 12 18Z M20 24 H28 V36 H20Z"/>',jennings:'<path d="M9 10 H39 L34 25 Q24 32 14 25Z M20 30 H28 V36 H20Z"/>'};
@@ -311,11 +327,11 @@ function arenaTrophyImage(h){
  return path?'<div class="arena-trophy-art"><div class="arena-art-fallback">'+fallback+'</div><img class="arena-art-overlay" src="'+esc(path)+'" alt="" loading="lazy" decoding="async" width="300" height="305"></div>':fallback;
 }
 function arenaLegacyDetails(code,h,c){
- const d=h.details?.[code],legends=h.legends?.[code]||[];
- let out=legends.length?'<h3 class="group-title">Klubové legendy · vybrané osobnosti</h3><div class="arena-legends">'+legends.map(([name,detail,mark])=>'<article class="arena-legend"><span class="arena-legend-mark" aria-hidden="true">'+esc(mark)+historyPortrait(h.portraitIds?.[name])+'</span><div><strong>'+esc(name)+'</strong><small>'+esc(detail)+'</small></div></article>').join('')+'</div>':'';
+ const d=h.details?.[code];
+ let out=arenaHallOfFame(code,h,c);
  const selected=h.selectedRecords?.[code];if(selected&&!c?.skaters)out+='<h3 class="group-title">Historická produktivita · vybraná osobnost</h3><div class="arena-record-holder"><strong>'+esc(selected.holder)+'</strong><small>Základní část · klubové součty</small><div class="arena-record-grid">'+selected.records.map(([label,value])=>'<div><b>'+value.toLocaleString('cs-CZ')+'</b><small>'+esc(label)+'</small></div>').join('')+'</div></div>';
  if(d?.records&&!c?.skaters)out+='<h3 class="group-title">Historické rekordy organizace</h3><div class="arena-record-holder"><strong>'+esc(d.holder)+'</strong><small>Rekordy v základní části</small><div class="arena-record-grid">'+d.records.map(([label,value])=>'<div><b>'+value.toLocaleString('cs-CZ')+'</b><small>'+esc(label)+'</small></div>').join('')+'</div></div>';
- out+=arenaRecordSummary(c)+historyLeaderboards(c);
+ out+=historyLeaderboards(c);
  const retired=Array.isArray(c?.retired)?c.retired:Array.isArray(d?.retired)?d.retired.map(([number,name])=>({number,name})):null;
  out+='<h3 class="group-title">Vyřazená čísla dresů</h3><p class="arena-note">Historie organizace podle NHL Records; dresy jsou stylizované zadní pohledy v současných klubových barvách, nikoli historické repliky.</p>'+(retired?retired.length?'<div class="arena-retired-grid">'+retired.map(p=>'<article class="arena-retired" title="'+esc(p.detail||p.name)+'">'+arenaRetiredArt(code,h,p)+'<span>'+esc(p.name)+'</span></article>').join('')+'</div>':empty('Podle NHL Records nejsou uvedena žádná klubová vyřazená čísla.'):empty('Vyřazená čísla zatím nebyla ověřena.'));
  if(d?.honors?.length&&!h.awards?.selke?.rows?.some(p=>p.club===code))out+='<h3 class="group-title">Další doložená ocenění</h3><div class="arena-awards">'+d.honors.map(([award,name,count])=>'<div class="arena-award"><span class="arena-award-year">'+esc(count)+'</span><strong>'+esc(name)+'</strong><small>'+esc(award)+(award==='Frank J. Selke Trophy'?' · 1998, 1999, 2003':'')+'</small></div>').join('')+'</div>';

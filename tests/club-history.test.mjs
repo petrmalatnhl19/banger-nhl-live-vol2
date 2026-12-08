@@ -142,3 +142,23 @@ test('portrait jersey renderer covers all imported retired entries and preserves
  assert.ok(count>=187);
  assert.match(render('MIN',h,{number:1,name:'In Honor of Wild Fans'}),/FANS/);
 });
+
+test('BANGER Hall of Fame renders all 32 clubs from real career leaders without official membership claims',async()=>{
+ const {readFile}=await import('node:fs/promises');const {runInNewContext}=await import('node:vm');
+ const [source,raw,records]=await Promise.all([readFile(new URL('../arena.js',import.meta.url),'utf8'),readFile(new URL('../data/club-history.json',import.meta.url),'utf8'),readFile(new URL('../data/club-records.json',import.meta.url),'utf8')]);
+ const h=JSON.parse(raw),clubs=JSON.parse(records).clubs;
+ const start=source.indexOf('function arenaHallOfFame('),end=source.indexOf('function arenaTrophyArt(',start);
+ assert.ok(start>=0&&end>start);
+ const render=runInNewContext(source.slice(start,end)+';arenaHallOfFame',{esc:String,historyPortrait:id=>Number.isInteger(id)?'<img data-id="'+id+'">':''});
+ assert.equal(Object.keys(clubs).length,32);
+ for(const [code,c] of Object.entries(clubs)){
+  const out=render(code,h,c);
+  assert.match(out,/BANGER · HALL OF FAME/);assert.match(out,/Nejde o seznam členů oficiální Síně slávy/);
+  assert.ok(out.includes(c.skaters.points[0].name));assert.ok(out.includes(c.goalies.wins[0].name));
+  assert.ok(out.includes(c.skaters.points[0].value.toLocaleString('cs-CZ')));
+ }
+ const dal=render('DAL',h,clubs.DAL);
+ assert.equal(dal.split('>Mike Modano<').length-1,1);
+ assert.ok(dal.includes('Joe Nieuwendyk'));assert.ok(dal.includes('Ed Belfour'));
+ assert.equal(render('XXX',{},null),'');
+});

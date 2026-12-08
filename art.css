@@ -1100,3 +1100,27 @@ body{
 @media(min-width:700px){.club-arena-page .arena-retired-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.club-arena-page .arena-retired>span{font-size:13px}}
 @media(max-width:350px){.club-arena-page .arena-retired-grid{gap:4px}.club-arena-page .arena-retired>span{font-size:10px}}
 @media(forced-colors:active){.club-arena-page .arena-jersey-art,.club-arena-page .arena-retired{background:Canvas;border:1px solid CanvasText}}
+
+/* ART 38R12 — Hall of Fame cards generated from validated club career records. */
+.club-arena-page .arena-hall{margin:12px 0 15px}
+.club-arena-page .arena-hall-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 11px;border:1px solid #aa9259;border-radius:10px;background:linear-gradient(115deg,#3b3020,color-mix(in srgb,var(--club) 28%,#10293b));color:#f7e2a8}
+.club-arena-page .arena-hall-heading small{font-size:9px;font-weight:850;letter-spacing:.15em;color:#e3c88d}
+.club-arena-page .arena-hall-heading h3{margin-top:3px;font-size:18px;font-weight:950;color:#f7edce}
+.club-arena-page .arena-hall-heading>b{font-size:26px;line-height:1;font-weight:950}
+.club-arena-page .arena-hall-note{font-size:11px;color:#b9d1de;margin:7px 2px 9px;line-height:1.35}
+.club-arena-page .arena-hall-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.club-arena-page .arena-hall-card{min-width:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid #a48b56;border-radius:10px;background:linear-gradient(150deg,#112c3e,#0a1a28);box-shadow:0 3px 9px #0004}
+.club-arena-page .arena-hall-portrait{height:clamp(90px,31vw,165px);position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 34%,color-mix(in srgb,var(--club) 70%,#78949f),#101d2a 78%)}
+.club-arena-page .arena-hall-portrait::before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(130deg,#d9f3ff0b 0 1px,transparent 1px 24px)}
+.club-arena-page .arena-hall-monogram{font-size:34px;font-weight:950;color:#d9ecf522}
+.club-arena-page .arena-hall-portrait .arena-legacy-face{position:absolute;inset:3px 0 0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 8px #0008)}
+.club-arena-page .arena-hall-role{position:absolute;left:5px;bottom:5px;max-width:calc(100% - 10px);padding:3px 5px;border-radius:4px;background:#07121de6;border:1px solid #c5ae7160;color:#e6d09b;font-size:9px;font-weight:800;line-height:1.2}
+.club-arena-page .arena-hall-body{padding:7px;display:grid;gap:6px;min-width:0}
+.club-arena-page .arena-hall-body>strong{font-size:13px;font-weight:900;color:#f4e3b2;overflow-wrap:anywhere;line-height:1.2}
+.club-arena-page .arena-hall-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.club-arena-page .arena-hall-metrics>div{min-width:0;padding:4px;border:1px solid #7d9bac45;border-radius:5px;background:#091b2b}
+.club-arena-page .arena-hall-metrics small{font-size:9px;line-height:1.2;color:#b6cbd6;display:block;overflow-wrap:anywhere}
+.club-arena-page .arena-hall-metrics b{font-size:17px;font-weight:900;color:#ffe0a2;display:block;font-variant-numeric:tabular-nums}
+.club-arena-page .arena-hall-detail{font-size:10px;color:#c5d9e4;line-height:1.35}
+@media(min-width:700px){.club-arena-page .arena-hall-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.club-arena-page .arena-hall-body>strong{font-size:16px}}
+@media(forced-colors:active){.club-arena-page .arena-hall-heading,.club-arena-page .arena-hall-card,.club-arena-page .arena-hall-metrics>div,.club-arena-page .arena-hall-role{background:Canvas;border:1px solid CanvasText;color:CanvasText}.club-arena-page .arena-hall-heading h3,.club-arena-page .arena-hall-body>strong,.club-arena-page .arena-hall-metrics b{color:CanvasText}}

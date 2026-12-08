@@ -244,23 +244,25 @@ function retiredJersey(code,p){
  const ref=k=>'url(#'+id+'-'+k+')';
  const shape='M57 12 Q69 19 83 19 Q97 19 109 12 L128 17 Q142 22 148 41 L163 112 Q163 116 159 117 L141 121 L130 72 L130 128 Q83 137 36 128 L36 72 L25 121 L7 117 Q3 116 3 112 L18 41 Q24 22 38 17Z';
  const stripe=code==='DAL'?'#ffffff':trim;
- const patch=Object.hasOwn(jerseyPalettes,code)?'<image href="https://assets.nhle.com/logos/nhl/svg/'+code+'_dark.svg" x="30" y="23" width="17" height="15" opacity=".96"/><image href="https://assets.nhle.com/logos/nhl/svg/'+code+'_dark.svg" x="119" y="23" width="17" height="15" opacity=".96"/>':'';
+ const patch='<path d="M37 24 L44 26 L42 34 L34 32Z M129 24 L122 26 L124 34 L132 32Z" fill="'+trim+'" opacity=".65" stroke="'+band+'" stroke-width=".6"/>';
  const yoke=code!=='DAL'&&['navy','blue','gold','orange','black','red'].includes(style)?'<path d="M37 18 Q61 10 83 21 Q105 10 129 18 L133 35 Q109 30 83 34 Q57 30 33 35Z" fill="'+band+'"/>':'';
  const center=style==='chest'?'<path d="M35 64 H131 V88 H35Z" fill="'+band+'"/><path d="M35 63 H131 M35 89 H131" stroke="'+trim+'" stroke-width="2"/>':'';
  const sleeve=(mirror)=>'<g'+(mirror?' transform="translate(166 0) scale(-1 1)"':'')+'><path d="M10 80 L34 86 L31 102 L7 96Z" fill="'+band+'"/><path d="M10 79 L34 85 L33 90 L9 84Z M8 93 L31 99 L30 104 L7 98Z" fill="'+stripe+'"/><path d="M19 48 Q18 75 10 106 M29 57 L23 110" stroke="#000" stroke-opacity=".20" stroke-width="2" fill="none"/><path d="M23 37 Q18 54 16 70" stroke="#fff" stroke-opacity=".18" stroke-width="2" fill="none"/></g>';
  const numberSize=num.length>2?35:53,nameSize=name.length>12?9:name.length>9?10:12;
- return '<svg class="arena-jersey-back" viewBox="0 0 166 139" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs>'+
+ const contrast=(a,b)=>{const lum=h=>{const rgb=h.slice(1).match(/../g).map(x=>parseInt(x,16)/255).map(v=>v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4));return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2]};return (Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05)};
+ const lettering=contrast(ink,body)>=3?ink:contrast('#ffffff',body)>contrast('#111111',body)?'#ffffff':'#111111';
+ return '<svg class="arena-jersey-back" viewBox="0 0 267 300" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs>'+
  '<linearGradient id="'+id+'-fabric" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#000" stop-opacity=".55"/><stop offset=".18" stop-color="#000" stop-opacity=".10"/><stop offset=".39" stop-color="#fff" stop-opacity=".14"/><stop offset=".61" stop-color="#fff" stop-opacity=".035"/><stop offset=".84" stop-color="#000" stop-opacity=".17"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient>'+
  '<linearGradient id="'+id+'-depth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".15"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset=".75" stop-color="#000" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>'+
  '<pattern id="'+id+'-mesh" width="3" height="3" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".42" fill="#fff" opacity=".13"/></pattern><clipPath id="'+id+'-clip"><path d="'+shape+'"/></clipPath></defs>'+
- '<path d="'+shape+'" fill="'+body+'" stroke="#000" stroke-opacity=".55" stroke-width="1.2"/><g clip-path="'+ref('clip')+'">'+yoke+center+sleeve(false)+sleeve(true)+
+ '<g transform="translate(9 45) scale(1.5)"><path d="'+shape+'" transform="translate(1 5)" fill="#000" opacity=".46"/><path d="'+shape+'" fill="'+body+'" stroke="#000" stroke-opacity=".55" stroke-width="1.2"/><g clip-path="'+ref('clip')+'">'+yoke+center+sleeve(false)+sleeve(true)+
  '<path d="M35 108 Q83 114 131 108 L131 127 Q83 136 35 127Z" fill="'+band+'"/><path d="M35 108 Q83 114 131 108 M35 125 Q83 132 131 125" stroke="'+stripe+'" stroke-width="5" fill="none"/>'+
  '<path d="'+shape+'" fill="'+ref('fabric')+'"/><path d="'+shape+'" fill="'+ref('depth')+'"/><path d="'+shape+'" fill="'+ref('mesh')+'"/>'+
  '<path d="M56 12 Q83 28 110 12 L110 17 Q83 35 56 17Z" fill="'+ink+'"/><path d="M61 13 Q83 24 105 13 L105 15 Q83 29 61 15Z" fill="'+band+'"/>'+
  '<path d="M38 20 Q48 35 36 72 M128 20 Q118 35 130 72 M40 71 Q45 91 41 106 M126 71 Q121 91 125 106" stroke="#000" stroke-opacity=".27" stroke-width="1.5" fill="none"/>'+
  '<path d="M43 22 Q51 38 41 70 M123 22 Q115 38 125 70 M45 83 L48 105 M121 83 L118 105" stroke="#fff" stroke-opacity=".15" stroke-width="1" fill="none"/>'+patch+
- '<text x="83" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="'+nameSize+'" textLength="'+Math.min(83,Math.max(15,name.length*nameSize*.62))+'" lengthAdjust="spacingAndGlyphs" fill="'+ink+'">'+esc(name)+'</text>'+
- '<text x="83" y="94" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="'+numberSize+'" letter-spacing="-1.5" paint-order="stroke fill" stroke="'+(ink===band?body:band)+'" stroke-width="2.8" stroke-linejoin="round" fill="'+ink+'">'+esc(num)+'</text></g></svg>';
+ '<text x="83" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="'+nameSize+'" textLength="'+Math.min(83,Math.max(15,name.length*nameSize*.62))+'" lengthAdjust="spacingAndGlyphs" fill="'+lettering+'">'+esc(name)+'</text>'+
+ '<text x="83" y="94" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="'+numberSize+'" letter-spacing="-1.5" paint-order="stroke fill" stroke="'+(lettering===band?body:band)+'" stroke-width="2.8" stroke-linejoin="round" fill="'+lettering+'">'+esc(num)+'</text></g></g><path d="M24 263 H243" stroke="'+trim+'" stroke-opacity=".45" stroke-width="1"/><text x="133.5" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" letter-spacing="3" fill="#b9d1de">BANGER · LEGACY</text></svg>';
 }
 function arenaRecordSummary(c){
  const categories=[['skaters','points','Body'],['skaters','goals','Góly'],['skaters','assists','Asistence'],['skaters','gamesPlayed','Zápasy'],['goalies','wins','Výhry brankářů'],['goalies','shutouts','Čistá konta'],['goalies','gamesPlayed','Zápasy brankářů']];
@@ -284,7 +286,7 @@ function arenaRetiredArt(code,h,p){
  const fallback=retiredJersey(code,p);
  const art=(h.jerseyArt?.[code]||[]).find(x=>x.number===p.number&&x.name===p.name);
  const path=legacyArtPath(art?.path);
- return path?'<div class="arena-jersey-art"><div class="arena-art-fallback">'+fallback+'</div><img class="arena-art-overlay" src="'+esc(path)+'" alt="" loading="lazy" decoding="async" width="267" height="300"></div>':fallback;
+ return path?'<div class="arena-jersey-art"><div class="arena-art-fallback">'+fallback+'</div><img class="arena-art-overlay" src="'+esc(path)+'" alt="" loading="lazy" decoding="async" width="267" height="300"></div>':'<div class="arena-jersey-art arena-jersey-vector"><div class="arena-art-fallback">'+fallback+'</div></div>';
 }
 function arenaChampionArt(code,h,years){
  if(!Array.isArray(years)||!years.length)return '';

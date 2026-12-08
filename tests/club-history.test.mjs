@@ -119,3 +119,26 @@ test('all legacy vector artwork exists, is local and has the expected club assig
  }
  assert.equal(count,31);
 });
+
+test('portrait jersey renderer covers all imported retired entries and preserves Dallas originals',async()=>{
+ const {readFile}=await import('node:fs/promises');const {runInNewContext}=await import('node:vm');
+ const [source,raw,records]=await Promise.all([readFile(new URL('../arena.js',import.meta.url),'utf8'),readFile(new URL('../data/club-history.json',import.meta.url),'utf8'),readFile(new URL('../data/club-records.json',import.meta.url),'utf8')]);
+ const h=JSON.parse(raw),clubs=JSON.parse(records).clubs;
+ const start=source.indexOf('const jerseyPalettes='),end=source.indexOf('function arenaRecordSummary(',start);
+ const pstart=source.indexOf('function legacyArtPath('),pend=source.indexOf('function arenaChampionArt(',pstart);
+ assert.ok(start>=0&&end>start&&pstart>=0&&pend>pstart);
+ const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+ const render=runInNewContext(source.slice(start,end)+source.slice(pstart,pend)+';arenaRetiredArt',{esc:escapeText});
+ let count=0;const ids=new Set();
+ for(const [code,c] of Object.entries(clubs)){
+  for(const p of c.retired){
+   const out=render(code,h,p);count++;
+   assert.ok(out.includes('viewBox="0 0 267 300"'));assert.ok(out.includes('>'+p.number+'</text>'));
+   assert.ok(!out.includes('https://'));assert.ok(out.includes('BANGER · LEGACY'));
+   const key=out.match(/id="(jersey-[^"]+-fabric)"/)?.[1];assert.ok(key);assert.ok(!ids.has(key));ids.add(key);
+   if(code==='DAL')assert.ok(out.includes('.webp'));else assert.ok(out.includes('arena-jersey-vector'));
+  }
+ }
+ assert.ok(count>=187);
+ assert.match(render('MIN',h,{number:1,name:'In Honor of Wild Fans'}),/FANS/);
+});

@@ -1089,3 +1089,14 @@ body{
 .club-arena-page .arena-franchise-has-art .arena-franchise-overline,.club-arena-page .arena-franchise-has-art .arena-franchise-emblem,.club-arena-page .arena-franchise-has-art .arena-franchise-motif{z-index:1}
 .club-arena-page .arena-franchise-has-art .arena-franchise-emblem{width:min(28%,120px);align-self:center}
 @media(forced-colors:active){.club-arena-page .arena-franchise-photo{display:none}}
+
+/* ART 38R11 — shared portrait sweater gallery; no per-player asset duplication. */
+.club-arena-page .arena-retired-grid{gap:7px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.club-arena-page .arena-retired{position:relative;align-content:start;align-items:start;gap:4px;padding:4px 3px 8px;min-width:0;background:linear-gradient(180deg,#0b141a 75%,#10293b);border-color:#638191}
+.club-arena-page .arena-jersey-art{width:100%;height:auto;aspect-ratio:267/300;background:radial-gradient(ellipse at 50% 35%,color-mix(in srgb,var(--club) 37%,#172b39),#080f18 80%);box-shadow:inset 0 0 0 1px #b7d5e51c;isolation:isolate}
+.club-arena-page .arena-jersey-art .arena-jersey-back{display:block;width:100%;max-width:none;height:100%;aspect-ratio:267/300;filter:drop-shadow(0 3px 4px #0007)}
+.club-arena-page .arena-jersey-vector::before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(130deg,#d9f3ff07 0 1px,transparent 1px 17px);pointer-events:none}
+.club-arena-page .arena-retired>span{display:block;min-height:2.4em;font-size:11px;line-height:1.2;font-weight:650;padding:1px 2px 0;overflow-wrap:anywhere}
+@media(min-width:700px){.club-arena-page .arena-retired-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.club-arena-page .arena-retired>span{font-size:13px}}
+@media(max-width:350px){.club-arena-page .arena-retired-grid{gap:4px}.club-arena-page .arena-retired>span{font-size:10px}}
+@media(forced-colors:active){.club-arena-page .arena-jersey-art,.club-arena-page .arena-retired{background:Canvas;border:1px solid CanvasText}}

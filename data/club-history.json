@@ -1,0 +1,588 @@
+{
+  "schema": 1,
+  "throughSeason": 20252026,
+  "cups": {
+    "ANA": [
+      2007
+    ],
+    "BOS": [
+      1929,
+      1939,
+      1941,
+      1970,
+      1972,
+      2011
+    ],
+    "BUF": [],
+    "CAR": [
+      2006,
+      2026
+    ],
+    "CBJ": [],
+    "CGY": [
+      1989
+    ],
+    "CHI": [
+      1934,
+      1938,
+      1961,
+      2010,
+      2013,
+      2015
+    ],
+    "COL": [
+      1996,
+      2001,
+      2022
+    ],
+    "DAL": [
+      1999
+    ],
+    "DET": [
+      1936,
+      1937,
+      1943,
+      1950,
+      1952,
+      1954,
+      1955,
+      1997,
+      1998,
+      2002,
+      2008
+    ],
+    "EDM": [
+      1984,
+      1985,
+      1987,
+      1988,
+      1990
+    ],
+    "FLA": [
+      2024,
+      2025
+    ],
+    "LAK": [
+      2012,
+      2014
+    ],
+    "MIN": [],
+    "MTL": [
+      1916,
+      1924,
+      1930,
+      1931,
+      1944,
+      1946,
+      1953,
+      1956,
+      1957,
+      1958,
+      1959,
+      1960,
+      1965,
+      1966,
+      1968,
+      1969,
+      1971,
+      1973,
+      1976,
+      1977,
+      1978,
+      1979,
+      1986,
+      1993
+    ],
+    "NJD": [
+      1995,
+      2000,
+      2003
+    ],
+    "NSH": [],
+    "NYI": [
+      1980,
+      1981,
+      1982,
+      1983
+    ],
+    "NYR": [
+      1928,
+      1933,
+      1940,
+      1994
+    ],
+    "OTT": [],
+    "PHI": [
+      1974,
+      1975
+    ],
+    "PIT": [
+      1991,
+      1992,
+      2009,
+      2016,
+      2017
+    ],
+    "SEA": [],
+    "SJS": [],
+    "STL": [
+      2019
+    ],
+    "TBL": [
+      2004,
+      2020,
+      2021
+    ],
+    "TOR": [
+      1918,
+      1922,
+      1932,
+      1942,
+      1945,
+      1947,
+      1948,
+      1949,
+      1951,
+      1962,
+      1963,
+      1964,
+      1967
+    ],
+    "UTA": [],
+    "VAN": [],
+    "VGK": [
+      2023
+    ],
+    "WPG": [],
+    "WSH": [
+      2018
+    ]
+  },
+  "conn": [
+    [
+      2026,
+      "CAR",
+      "Jordan Staal"
+    ],
+    [
+      2025,
+      "FLA",
+      "Sam Bennett"
+    ],
+    [
+      2024,
+      "EDM",
+      "Connor McDavid",
+      true
+    ],
+    [
+      2023,
+      "VGK",
+      "Jonathan Marchessault"
+    ],
+    [
+      2022,
+      "COL",
+      "Cale Makar"
+    ],
+    [
+      2021,
+      "TBL",
+      "Andrei Vasilevskiy"
+    ],
+    [
+      2020,
+      "TBL",
+      "Victor Hedman"
+    ],
+    [
+      2019,
+      "STL",
+      "Ryan O'Reilly"
+    ],
+    [
+      2018,
+      "WSH",
+      "Alex Ovechkin"
+    ],
+    [
+      2017,
+      "PIT",
+      "Sidney Crosby"
+    ],
+    [
+      2016,
+      "PIT",
+      "Sidney Crosby"
+    ],
+    [
+      2015,
+      "CHI",
+      "Duncan Keith"
+    ],
+    [
+      2014,
+      "LAK",
+      "Justin Williams"
+    ],
+    [
+      2013,
+      "CHI",
+      "Patrick Kane"
+    ],
+    [
+      2012,
+      "LAK",
+      "Jonathan Quick"
+    ],
+    [
+      2011,
+      "BOS",
+      "Tim Thomas"
+    ],
+    [
+      2010,
+      "CHI",
+      "Jonathan Toews"
+    ],
+    [
+      2009,
+      "PIT",
+      "Evgeni Malkin"
+    ],
+    [
+      2008,
+      "DET",
+      "Henrik Zetterberg"
+    ],
+    [
+      2007,
+      "ANA",
+      "Scott Niedermayer"
+    ],
+    [
+      2006,
+      "CAR",
+      "Cam Ward"
+    ],
+    [
+      2004,
+      "TBL",
+      "Brad Richards"
+    ],
+    [
+      2003,
+      "ANA",
+      "Jean-Sebastien Giguere",
+      true
+    ],
+    [
+      2002,
+      "DET",
+      "Nicklas Lidstrom"
+    ],
+    [
+      2001,
+      "COL",
+      "Patrick Roy"
+    ],
+    [
+      2000,
+      "NJD",
+      "Scott Stevens"
+    ],
+    [
+      1999,
+      "DAL",
+      "Joe Nieuwendyk"
+    ],
+    [
+      1998,
+      "DET",
+      "Steve Yzerman"
+    ],
+    [
+      1997,
+      "DET",
+      "Mike Vernon"
+    ],
+    [
+      1996,
+      "COL",
+      "Joe Sakic"
+    ],
+    [
+      1995,
+      "NJD",
+      "Claude Lemieux"
+    ],
+    [
+      1994,
+      "NYR",
+      "Brian Leetch"
+    ],
+    [
+      1993,
+      "MTL",
+      "Patrick Roy"
+    ],
+    [
+      1992,
+      "PIT",
+      "Mario Lemieux"
+    ],
+    [
+      1991,
+      "PIT",
+      "Mario Lemieux"
+    ],
+    [
+      1990,
+      "EDM",
+      "Bill Ranford"
+    ],
+    [
+      1989,
+      "CGY",
+      "Al MacInnis"
+    ],
+    [
+      1988,
+      "EDM",
+      "Wayne Gretzky"
+    ],
+    [
+      1987,
+      "PHI",
+      "Ron Hextall",
+      true
+    ],
+    [
+      1986,
+      "MTL",
+      "Patrick Roy"
+    ],
+    [
+      1985,
+      "EDM",
+      "Wayne Gretzky"
+    ],
+    [
+      1984,
+      "EDM",
+      "Mark Messier"
+    ],
+    [
+      1983,
+      "NYI",
+      "Billy Smith"
+    ],
+    [
+      1982,
+      "NYI",
+      "Mike Bossy"
+    ],
+    [
+      1981,
+      "NYI",
+      "Butch Goring"
+    ],
+    [
+      1980,
+      "NYI",
+      "Bryan Trottier"
+    ],
+    [
+      1979,
+      "MTL",
+      "Bob Gainey"
+    ],
+    [
+      1978,
+      "MTL",
+      "Larry Robinson"
+    ],
+    [
+      1977,
+      "MTL",
+      "Guy Lafleur"
+    ],
+    [
+      1976,
+      "PHI",
+      "Reggie Leach",
+      true
+    ],
+    [
+      1975,
+      "PHI",
+      "Bernie Parent"
+    ],
+    [
+      1974,
+      "PHI",
+      "Bernie Parent"
+    ],
+    [
+      1973,
+      "MTL",
+      "Yvan Cournoyer"
+    ],
+    [
+      1972,
+      "BOS",
+      "Bobby Orr"
+    ],
+    [
+      1971,
+      "MTL",
+      "Ken Dryden"
+    ],
+    [
+      1970,
+      "BOS",
+      "Bobby Orr"
+    ],
+    [
+      1969,
+      "MTL",
+      "Serge Savard"
+    ],
+    [
+      1968,
+      "STL",
+      "Glenn Hall",
+      true
+    ],
+    [
+      1967,
+      "TOR",
+      "Dave Keon"
+    ],
+    [
+      1966,
+      "DET",
+      "Roger Crozier",
+      true
+    ],
+    [
+      1965,
+      "MTL",
+      "Jean Beliveau"
+    ]
+  ],
+  "sources": {
+    "cups": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+    "conn": "https://www.nhl.com/news/topic/nhl-awards/nhl-conn-smythe-trophy-winners-complete-list-287709808",
+    "records": "https://records.nhl.com/"
+  },
+  "details": {
+    "DAL": {
+      "records": [
+        [
+          "Body",
+          1359
+        ],
+        [
+          "Góly",
+          557
+        ],
+        [
+          "Asistence",
+          802
+        ],
+        [
+          "Zápasy",
+          1459
+        ]
+      ],
+      "holder": "Mike Modano",
+      "retired": [
+        [
+          7,
+          "Neal Broten"
+        ],
+        [
+          8,
+          "Bill Goldsworthy"
+        ],
+        [
+          9,
+          "Mike Modano"
+        ],
+        [
+          19,
+          "Bill Masterton"
+        ],
+        [
+          26,
+          "Jere Lehtinen"
+        ],
+        [
+          56,
+          "Sergei Zubov"
+        ]
+      ],
+      "honors": [
+        [
+          "Frank J. Selke Trophy",
+          "Jere Lehtinen",
+          "3×"
+        ]
+      ],
+      "source": "https://www.nhl.com/stars/team/history/retired-numbers"
+    }
+  },
+  "legends": {
+    "DAL": [
+      [
+        "Mike Modano",
+        "Klubový rekordman · 1 359 bodů",
+        "9"
+      ],
+      [
+        "Joe Nieuwendyk",
+        "Conn Smythe 1999 · klubová síň slávy 2025",
+        "1999"
+      ],
+      [
+        "Ed Belfour",
+        "Klubová síň slávy 2023 · 160 výher za Dallas",
+        "2023"
+      ]
+    ],
+    "EDM": [
+      [
+        "Wayne Gretzky",
+        "1 669 bodů za Oilers v základní části",
+        "99"
+      ],
+      [
+        "Jari Kurri",
+        "1 043 bodů za Oilers v základní části",
+        "17"
+      ],
+      [
+        "Mark Messier",
+        "1 034 bodů za Oilers v základní části",
+        "11"
+      ]
+    ]
+  },
+  "legendSources": {
+    "DAL": "https://www.nhl.com/stars/team/history/dallas-stars-hall-of-fame",
+    "EDM": "https://records.nhl.com/edm/records/skater-records/points/most-points-career"
+  },
+  "portraitIds": {
+    "Ed Belfour": 8445386,
+    "Wayne Gretzky": 8447400,
+    "Jari Kurri": 8448569,
+    "Mark Messier": 8449573
+  },
+  "cupPhoto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Stanley_Cup_no_background.png/250px-Stanley_Cup_no_background.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Stanley_Cup_no_background.png",
+    "credit": "Alexey Chernyadyev / J.delanoy (odstraněné pozadí); Liandrei",
+    "license": "https://creativecommons.org/licenses/by/3.0/"
+  }
+}

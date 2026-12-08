@@ -956,3 +956,17 @@ body{
 @media(min-width:700px){.club-arena-page .arena-emblem{height:150px}.club-arena-page .arena-emblem .mini-logo{width:210px;height:150px}.club-arena-page .arena-jersey{width:94px;height:84px}}
 @media(max-width:350px){.club-arena-page .arena-emblem{height:100px}.club-arena-page .arena-emblem .mini-logo{height:100px;width:135px}.club-arena-page .arena-cup-symbol{width:65px;height:95px}.club-arena-page .arena-jersey{width:62px;height:61px}}
 @media(forced-colors:active){.club-arena-page .arena-legend,.club-arena-page .arena-legend-mark,.club-arena-page .arena-jersey,.club-arena-page .arena-retired{background:Canvas;color:CanvasText;border:1px solid CanvasText}.club-arena-page .arena-legend strong,.club-arena-page .arena-jersey b{color:CanvasText}.club-arena-page .arena-cup-photo{display:none}}
+
+/* ART 38R3 — transparent trophy, historical leaderboards; no animated effects. */
+.club-arena-page .arena-cup-symbol{width:78px;height:118px;background:transparent}
+.club-arena-page .arena-cup-photo{object-fit:contain;object-position:center;background:transparent}
+.club-arena-page .arena-legend-mark{position:relative;overflow:hidden}
+.club-arena-page .arena-legend-mark .arena-legacy-face{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#243545}
+.club-arena-page .arena-history-rank{margin:5px 0;border:1px solid #496f83;border-radius:8px;background:#10293b;overflow:hidden}
+.club-arena-page .arena-history-rank summary{cursor:pointer;padding:9px;color:#c5eaf4;font-size:12px;font-weight:850}
+.club-arena-page .arena-history-row{display:flex;align-items:center;gap:6px;min-height:35px;padding:4px 7px;border-top:1px solid #456e8266;font-size:11px}
+.club-arena-page .arena-history-row>span{width:18px;flex:none;color:#b9dbe8}
+.club-arena-page .arena-history-row .arena-legacy-face{width:32px;height:32px;object-fit:contain;flex:none}
+.club-arena-page .arena-history-row strong{flex:1;min-width:0;overflow-wrap:anywhere}
+.club-arena-page .arena-history-row b{color:#f5dc97;font-variant-numeric:tabular-nums}
+@media(forced-colors:active){.club-arena-page .arena-history-rank{background:Canvas;border-color:CanvasText}.club-arena-page .arena-history-row b{color:CanvasText}}

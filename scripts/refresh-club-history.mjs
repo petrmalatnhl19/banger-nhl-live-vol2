@@ -1,0 +1,75 @@
+import {readFile,writeFile,rename} from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+const BASE='https://records.nhl.com/site/api/';
+export const skaterMetrics=['points','goals','assists','gamesPlayed'];
+export const goalieMetrics=['wins','shutouts','gamesPlayed'];
+const name=p=>[p.firstName,p.lastName].filter(x=>typeof x==='string'&&x.trim()).join(' ').trim()||p.skaterFullName||p.goalieFullName||'';
+const val=(p,k)=>p[k]??(k==='gamesPlayed'?p.games:undefined);
+const decode=s=>s.replace(/&(?:nbsp|ndash|mdash|amp|apos|quot|lt|gt|#39|#160|#8211|#8212);/gi,m=>({'&nbsp;':' ','&ndash;':'–','&mdash;':'—','&amp;':'&','&apos;':"'",'&quot;':'"','&lt;':'<','&gt;':'>','&#39;':"'",'&#160;':' ','&#8211;':'–','&#8212;':'—'}[m.toLowerCase()]||m)).replace(/\s+/g,' ').trim();
+export function retiredNumbers(html){
+ if(typeof html!=='string'||!html.trim())throw Error('Missing retired numbers');
+ const entries=[...html.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map(m=>decode(m[1].replace(/<[^>]+>/g,'')));
+ if(entries.length===1&&/^none\.?$/i.test(entries[0]))return [];
+ if(!entries.length)throw Error('Unexpected retired-number format');
+ return entries.map(x=>{const m=x.match(/^(\d{1,2})\s*[-–—:]\s*(.+)$/);if(!m||m[2].length>180)throw Error('Unparsed retired-number entry');return {number:Number(m[1]),name:m[2].replace(/\s*\([^)]*\)\s*$/,'').trim(),detail:m[2]};});
+}
+export function normalizeRows(rows,franchiseId,metrics){
+ if(!Array.isArray(rows)||!rows.length)throw Error('Empty career report');
+ const seen=new Set();
+ const normalized=rows.map(p=>{
+  const id=p.playerId,display=name(p);
+  if(p.franchiseId!==franchiseId||!Number.isInteger(id)||id<=0||seen.has(id)||!display||typeof display!=='string'||(p.gameTypeId!=null&&p.gameTypeId!==2))throw Error('Invalid franchise career row');
+  seen.add(id);
+  const out={id,name:display};
+  for(const k of metrics){const v=val(p,k);if(!Number.isInteger(v)||v<0)throw Error('Missing career metric '+k);out[k]=v;}
+  if(out.gamesPlayed<1||('points' in out&&out.goals+out.assists!==out.points))throw Error('Inconsistent career totals');
+  return out;
+ });
+ return Object.fromEntries(metrics.map(k=>[k,normalized.slice().sort((a,b)=>b[k]-a[k]||a.id-b.id).slice(0,10).map(p=>({id:p.id,name:p.name,value:p[k]}))]));
+}
+export async function collect(seed,previous={},fetcher=fetch,now=new Date()){
+ const codes=Object.keys(seed.cups),clubs={...previous.clubs},errors=[];
+ async function page(resource,params={}){
+  const q=new URLSearchParams(Object.entries(params).map(([k,v])=>[k,String(v)]));
+  const response=await fetcher(BASE+resource+(q.size?'?'+q:''),{signal:AbortSignal.timeout(25000),headers:{Accept:'application/json'}});
+  if(!response.ok)throw Error(resource+' HTTP '+response.status);
+  const p=await response.json();if(!Array.isArray(p.data)||!Number.isInteger(p.total)||p.total<0)throw Error('Invalid '+resource+' payload');return p;
+ }
+ const [franchises,details]=await Promise.all([page('franchise'),page('franchise-detail')]);
+ if(franchises.data.length!==franchises.total||details.data.length!==details.total)throw Error('Incomplete franchise directory');
+ const active=franchises.data.filter(f=>f.lastSeasonId===null&&codes.includes(f.teamAbbrev));
+ if(active.length!==codes.length||new Set(active.map(f=>f.teamAbbrev)).size!==codes.length||new Set(active.map(f=>f.id)).size!==codes.length)throw Error('Incomplete active franchise mapping');
+ async function career(resource,id){
+  let rows=[],total=null;
+  for(let start=0;start<5000;){
+   const p=await page(resource,{cayenneExp:'franchiseId='+id,start,limit:250,sort:JSON.stringify([{property:'playerId',direction:'ASC'}])});
+   if(total!==null&&p.total!==total||p.total>5000||p.total<1)throw Error('Unstable career pagination');
+   total=p.total;rows.push(...p.data);start+=p.data.length;
+   if(start===total)return rows;
+   if(!p.data.length||start>total)throw Error('Incomplete career pagination');
+  }
+  throw Error('Career pagination limit');
+ }
+ const stamp=now.toISOString();
+ // Each category retains its previous validated value on an independent source failure.
+ for(let i=0;i<active.length;i+=4)await Promise.all(active.slice(i,i+4).map(async f=>{
+  const code=f.teamAbbrev,id=f.id,prior=clubs[code];
+  const c=prior?.franchiseId===id?{...prior}:{franchiseId:id};
+  async function save(key,task){try{c[key]=await task();c[key+'UpdatedAt']=stamp}catch(e){errors.push(code+' '+key+': '+e.message)}}
+  await Promise.all([
+   save('retired',async()=>{const d=details.data.find(x=>x.id===id&&x.teamAbbrev===code&&x.active===true);if(!d)throw Error('Missing active franchise detail');return retiredNumbers(d.retiredNumbersSummary)}),
+   save('skaters',async()=>normalizeRows(await career('skater-career-scoring-regular-season',id),id,skaterMetrics)),
+   save('goalies',async()=>normalizeRows(await career('goalie-career-totals-by-franchise',id),id,goalieMetrics))
+  ]);
+  clubs[code]=c;
+ }));
+ return {schema:1,checkedAt:stamp,source:BASE,clubs:Object.fromEntries(codes.map(code=>[code,clubs[code]])),errors};
+}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+ const seed=JSON.parse(await readFile('data/club-history.json','utf8'));let previous={};
+ try{previous=JSON.parse(await readFile('data/club-records.json','utf8'))}catch(e){if(e.code!=='ENOENT')throw e}
+ const d=await collect(seed,previous);
+ await writeFile('data/club-records.json.tmp',JSON.stringify(d));await rename('data/club-records.json.tmp','data/club-records.json');
+ console.log('History import: '+Object.keys(d.clubs).length+' franchises; '+d.errors.length+' category errors');
+ if(d.errors.length){console.error(d.errors.join('\n'));process.exitCode=1}
+}

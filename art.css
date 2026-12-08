@@ -970,3 +970,10 @@ body{
 .club-arena-page .arena-history-row strong{flex:1;min-width:0;overflow-wrap:anywhere}
 .club-arena-page .arena-history-row b{color:#f5dc97;font-variant-numeric:tabular-nums}
 @media(forced-colors:active){.club-arena-page .arena-history-rank{background:Canvas;border-color:CanvasText}.club-arena-page .arena-history-row b{color:CanvasText}}
+
+/* ART 38R5 — back-view team sweaters, no external assets or animation. */
+.club-arena-page .arena-retired{min-width:0;padding:5px 3px 7px;gap:3px;grid-template-rows:auto minmax(2.4em,auto);align-items:center;justify-items:center}
+.club-arena-page .arena-jersey-back{display:block;width:100%;max-width:138px;height:auto;aspect-ratio:144/128;overflow:visible}
+.club-arena-page .arena-retired>span{font-size:11px;line-height:1.2;overflow-wrap:anywhere;min-width:0}
+@media(min-width:700px){.club-arena-page .arena-jersey-back{max-width:164px}}
+@media(max-width:350px){.club-arena-page .arena-retired>span{font-size:10px}}

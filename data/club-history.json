@@ -1154,16 +1154,17 @@
       {
         "year": 2011,
         "captain": "Zdeno Chára",
-        "path": "assets/legacy/bos-moment-2011.svg",
+        "path": "assets/legacy/bos-moment-2011.webp",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector",
+        "kind": "ai",
         "moment": {
           "year": 2011,
           "title": "Triumf v sedmém zápase",
           "description": "Konec čekání na titul",
           "source": "https://www.nhl.com/news/nhl-stanley-cup-final-game-7-history-307799358",
           "motif": "bear"
-        }
+        },
+        "fallbackPath": "assets/legacy/bos-moment-2011.svg"
       }
     ],
     "CAR": [
@@ -1218,16 +1219,17 @@
       {
         "year": 2022,
         "captain": "Gabriel Landeskog",
-        "path": "assets/legacy/col-moment-2022.svg",
+        "path": "assets/legacy/col-moment-2022.webp",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector",
+        "kind": "ai",
         "moment": {
           "year": 2022,
           "title": "Třetí Stanley Cup",
           "description": "Návrat Avalanche na vrchol",
           "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
           "motif": "mountain"
-        }
+        },
+        "fallbackPath": "assets/legacy/col-moment-2022.svg"
       }
     ],
     "DET": [
@@ -1620,48 +1622,52 @@
   },
   "franchiseArt": {
     "BUF": {
-      "path": "assets/legacy/buf-moment-1994.svg",
-      "kind": "vector",
+      "path": "assets/legacy/buf-moment-1994.webp",
+      "kind": "ai",
       "moment": {
         "year": 1994,
         "title": "Dominik Hašek: 70 zákroků",
         "description": "Čisté konto proti New Jersey v maratonu play-off",
         "source": "https://www.nhl.com/sabres/news/buffalo-sabres-dominik-hasek-dave-hannan-four-overtime-316252590",
         "motif": "save"
-      }
+      },
+      "fallbackPath": "assets/legacy/buf-moment-1994.svg"
     },
     "CBJ": {
-      "path": "assets/legacy/cbj-moment-2019.svg",
-      "kind": "vector",
+      "path": "assets/legacy/cbj-moment-2019.webp",
+      "kind": "ai",
       "moment": {
         "year": 2019,
         "title": "První vyhraná série play-off",
         "description": "Columbus vyřadil Tampu Bay 4:0 na zápasy",
         "source": "https://www.nhl.com/news/tampa-bay-lightning-columbus-blue-jackets-game-4-recap-306819236",
         "motif": "sweep"
-      }
+      },
+      "fallbackPath": "assets/legacy/cbj-moment-2019.svg"
     },
     "MIN": {
-      "path": "assets/legacy/min-moment-2003.svg",
-      "kind": "vector",
+      "path": "assets/legacy/min-moment-2003.webp",
+      "kind": "ai",
       "moment": {
         "year": 2003,
         "title": "Dva obraty z 1:3",
         "description": "Wild otočili série proti Coloradu i Vancouveru",
         "source": "https://www.nhl.com/wild/news/then-and-now-112617-293241252",
         "motif": "wild"
-      }
+      },
+      "fallbackPath": "assets/legacy/min-moment-2003.svg"
     },
     "NSH": {
-      "path": "assets/legacy/nsh-moment-2017.svg",
-      "kind": "vector",
+      "path": "assets/legacy/nsh-moment-2017.webp",
+      "kind": "ai",
       "moment": {
         "year": 2017,
         "title": "První postup do finále",
         "description": "Predators vyřadili Anaheim v šesti zápasech",
         "source": "https://www.nhl.com/news/nashville-predators-anaheim-ducks-game-6-recap-289568254",
         "motif": "music"
-      }
+      },
+      "fallbackPath": "assets/legacy/nsh-moment-2017.svg"
     },
     "OTT": {
       "path": "assets/legacy/ott-moment-2007.svg",
@@ -1675,26 +1681,28 @@
       }
     },
     "SEA": {
-      "path": "assets/legacy/sea-moment-2023.svg",
-      "kind": "vector",
+      "path": "assets/legacy/sea-moment-2023.webp",
+      "kind": "ai",
       "moment": {
         "year": 2023,
         "title": "První vítězná série play-off",
         "description": "Seattle vyřadil obhájce titulu Colorado v sedmi zápasech",
         "source": "https://www.nhl.com/news/nhl-year-in-review-top-moments-of-2023",
         "motif": "wave"
-      }
+      },
+      "fallbackPath": "assets/legacy/sea-moment-2023.svg"
     },
     "SJS": {
-      "path": "assets/legacy/sjs-moment-2016.svg",
-      "kind": "vector",
+      "path": "assets/legacy/sjs-moment-2016.webp",
+      "kind": "ai",
       "moment": {
         "year": 2016,
         "title": "První postup do finále",
         "description": "Sharks porazili St. Louis v šestém zápase série",
         "source": "https://www.nhl.com/news/sharks-beat-blues-reach-first-stanley-cup-final-280806204",
         "motif": "shark"
-      }
+      },
+      "fallbackPath": "assets/legacy/sjs-moment-2016.svg"
     },
     "UTA": {
       "path": "assets/legacy/uta-moment-2024.svg",

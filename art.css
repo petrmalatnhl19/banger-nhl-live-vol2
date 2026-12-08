@@ -1071,3 +1071,14 @@ body{
 .club-arena-page .arena-franchise-source{display:block;font-size:10px;color:#a7c3d0;margin-top:8px}
 @media(max-width:350px){.club-arena-page .arena-franchise-leader .arena-legacy-face{width:27px;height:35px}.club-arena-page .arena-franchise-leader{gap:3px;padding:5px}.club-arena-page .arena-franchise-leader strong{font-size:11px}}
 @media(forced-colors:active){.club-arena-page .arena-franchise-legacy,.club-arena-page .arena-franchise-stage,.club-arena-page .arena-franchise-caption,.club-arena-page .arena-franchise-leader{background:Canvas;border:1px solid CanvasText;color:CanvasText}.club-arena-page .arena-franchise-caption h3,.club-arena-page .arena-franchise-overline,.club-arena-page .arena-franchise-motif,.club-arena-page .arena-franchise-leader b,.club-arena-page .arena-franchise-leader strong{color:CanvasText;text-shadow:none}}
+
+/* ART 38R10B: compact championship posters while bespoke artwork is added. */
+.club-arena-page .arena-champion-stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:900/507;min-height:145px;background:radial-gradient(ellipse at 68% 42%,#c9b2765c,transparent 45%),radial-gradient(ellipse at 20% 28%,color-mix(in srgb,var(--club) 84%,#d1e6f4),transparent 65%),linear-gradient(145deg,#102338,#070e19)}
+.club-arena-page .arena-champion-stage::before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,#e1faff0d 0 1px,transparent 1px 42px),linear-gradient(175deg,transparent 66%,#c9eeff26 67%,transparent 68%),linear-gradient(0deg,#0009,transparent 40%)}
+.club-arena-page .arena-champion-stage-logo{position:absolute;top:8%;left:5%;width:41%;height:64%;display:grid;place-items:center;filter:drop-shadow(0 6px 12px #000b)}
+.club-arena-page .arena-champion-stage-logo .mini-logo{width:100%;height:100%;object-fit:contain}
+.club-arena-page .arena-champion-stage-cup{position:absolute;right:9%;top:7%;height:82%;width:37%;display:grid;place-items:center}
+.club-arena-page .arena-champion-stage-cup img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 14px #000b)}
+.club-arena-page .arena-champion-stage-year{position:absolute;left:6%;bottom:12%;font-size:clamp(34px,10vw,76px);font-weight:950;line-height:1;letter-spacing:-.05em;color:#ffe4a0;text-shadow:0 3px 8px #000}
+.club-arena-page .arena-champion-stage-word{position:absolute;bottom:5%;left:6%;font-size:clamp(8px,2.4vw,16px);font-weight:850;letter-spacing:.18em;color:#f8e6bf;text-shadow:0 2px 6px #000}
+@media(forced-colors:active){.club-arena-page .arena-champion-stage{background:Canvas}.club-arena-page .arena-champion-stage-word,.club-arena-page .arena-champion-stage-year{color:CanvasText;text-shadow:none}}

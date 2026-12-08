@@ -1162,5 +1162,117 @@
       }
     ]
   },
-  "trophyArt": "assets/legacy/banger-cup.webp"
+  "trophyArt": "assets/legacy/banger-cup.webp",
+  "championCaptains": {
+    "ANA": {
+      "year": 2007,
+      "captain": "Scott Niedermayer",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "BOS": {
+      "year": 2011,
+      "captain": "Zdeno Chára",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "CAR": {
+      "year": 2026,
+      "captain": "Jordan Staal",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "CGY": {
+      "year": 1989,
+      "captain": "Lanny McDonald · Jim Peplinski",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "CHI": {
+      "year": 2015,
+      "captain": "Jonathan Toews",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "COL": {
+      "year": 2022,
+      "captain": "Gabriel Landeskog",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "DAL": {
+      "year": 1999,
+      "captain": "Derian Hatcher",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "DET": {
+      "year": 2008,
+      "captain": "Nicklas Lidström",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "EDM": {
+      "year": 1990,
+      "captain": "Mark Messier",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "FLA": {
+      "year": 2025,
+      "captain": "Aleksander Barkov",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "LAK": {
+      "year": 2014,
+      "captain": "Dustin Brown",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "MTL": {
+      "year": 1993,
+      "captain": "Guy Carbonneau",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "NJD": {
+      "year": 2003,
+      "captain": "Scott Stevens",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "NYI": {
+      "year": 1983,
+      "captain": "Denis Potvin",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "NYR": {
+      "year": 1994,
+      "captain": "Mark Messier",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "PHI": {
+      "year": 1975,
+      "captain": "Bobby Clarke",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "PIT": {
+      "year": 2017,
+      "captain": "Sidney Crosby",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "STL": {
+      "year": 2019,
+      "captain": "Alex Pietrangelo",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "TBL": {
+      "year": 2021,
+      "captain": "Steven Stamkos",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "TOR": {
+      "year": 1967,
+      "captain": "George Armstrong",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "VGK": {
+      "year": 2023,
+      "captain": "Mark Stone",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    },
+    "WSH": {
+      "year": 2018,
+      "captain": "Alex Ovechkin",
+      "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    }
+  }
 }

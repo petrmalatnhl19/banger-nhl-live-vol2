@@ -78,3 +78,21 @@ test('Franchise Legacy covers all ten non-champions without invented titles or t
  assert.match(render('BUF',h,null),/po načtení dat/);
  assert.equal(render('XXX',h,null),'');
 });
+
+test('Champions Legacy covers every winning club with matching latest title and captain',async()=>{
+ const {readFile}=await import('node:fs/promises');const {runInNewContext}=await import('node:vm');
+ const [source,raw]=await Promise.all([readFile(new URL('../arena.js',import.meta.url),'utf8'),readFile(new URL('../data/club-history.json',import.meta.url),'utf8')]);
+ const h=JSON.parse(raw),start=source.indexOf('function arenaChampionArt('),end=source.indexOf('// ART 38R10A',start);
+ assert.ok(start>=0&&end>start);
+ const render=runInNewContext(source.slice(start,end)+';arenaChampionArt',{esc:String,logo:code=>'<img data-club="'+code+'">',legacyArtPath:path=>typeof path==='string'&&/^assets\\/legacy\\/[a-z0-9-]+\\.webp$/.test(path)?path:''});
+ const codes=Object.keys(h.cups).filter(k=>h.cups[k].length);
+ assert.equal(codes.length,22);assert.equal(Object.keys(h.championCaptains).length,22);
+ for(const [code,years] of Object.entries(h.cups)){
+  const out=render(code,h,years);
+  if(!years.length){assert.equal(out,'');continue}
+  const record=h.championCaptains[code];assert.equal(record.year,Math.max(...years));assert.ok(record.captain);
+  assert.match(out,/CHAMPIONS LEGACY/);assert.ok(out.includes(record.captain));
+  if(code==='DAL'){assert.match(out,/dal-1999.webp/);assert.match(out,/AI ilustrace/)}else assert.match(out,/Symbolická klubová grafika/);
+ }
+ assert.match(render('CGY',h,h.cups.CGY),/Spolukapitáni/);
+});

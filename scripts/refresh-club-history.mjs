@@ -3,7 +3,7 @@ import {pathToFileURL} from 'node:url';
 const BASE='https://records.nhl.com/site/api/';
 export const skaterMetrics=['points','goals','assists','gamesPlayed'];
 export const goalieMetrics=['wins','shutouts','gamesPlayed'];
-export const goalieResource='goalie-career-totals-by-franchise';
+export const goalieResource='goalie-career-stats';
 const name=p=>[p.firstName,p.lastName].filter(x=>typeof x==='string'&&x.trim()).join(' ').trim()||p.skaterFullName||p.goalieFullName||'';
 const val=(p,k)=>p[k]??(k==='gamesPlayed'?p.games:undefined);
 const decode=s=>s.replace(/&(?:nbsp|ndash|mdash|amp|apos|quot|lt|gt|rsquo|lsquo|#39|#160|#8211|#8212);/gi,m=>({'&nbsp;':' ','&ndash;':'–','&mdash;':'—','&amp;':'&','&apos;':"'",'&rsquo;':'’','&lsquo;':'‘','&quot;':'"','&lt;':'<','&gt;':'>','&#39;':"'",'&#160;':' ','&#8211;':'–','&#8212;':'—'}[m.toLowerCase()]||m)).replace(/\s+/g,' ').trim();
@@ -34,7 +34,7 @@ export async function collect(seed,previous={},fetcher=fetch,now=new Date(),paus
  async function page(resource,params={}){
   const q=new URLSearchParams(Object.entries(params).map(([k,v])=>[k,String(v)]));
   if(limited)throw Error('Deferred: upstream HTTP 429');
-  if(resource.includes('career')){if(careerRequests>=20)throw Error('Deferred: historical request budget');careerRequests++;await pause(1200)}
+  if(resource.includes('career')){if(careerRequests>=(resource===goalieResource?36:20))throw Error('Deferred: historical request budget');careerRequests++;await pause(1200)}
   const response=await fetcher(BASE+resource+(q.size?'?'+q:''),{signal:AbortSignal.timeout(25000),headers:{Accept:'application/json'}});
   if(!response.ok){if(response.status===429)limited=true;if(resource===goalieResource&&[400,404].includes(response.status))goalieRejected=response.status;throw Error(resource+' HTTP '+response.status)}
   const p=await response.json();if(!Array.isArray(p.data)||!Number.isInteger(p.total)||p.total<0)throw Error('Invalid '+resource+' payload');return p;
@@ -86,7 +86,7 @@ export async function inspectGoalieSource(franchiseId,fetcher=fetch,pause=ms=>ne
  if(!Number.isInteger(franchiseId)||franchiseId<=0)throw Error('Invalid diagnostic franchise');
  const filters=['','franchiseId='+franchiseId,'franchiseId='+franchiseId+' and gameTypeId=2'];
  const probes=[];
- for(const resource of [goalieResource,'goalie-career-stats']){
+ for(const resource of [goalieResource,'goalie-career-totals-by-franchise']){
   for(const filter of filters){
    const q=new URLSearchParams({limit:'2'});if(filter)q.set('cayenneExp',filter);
    await pause(1200);

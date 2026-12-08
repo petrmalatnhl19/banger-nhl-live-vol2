@@ -977,3 +977,22 @@ body{
 .club-arena-page .arena-retired>span{font-size:11px;line-height:1.2;overflow-wrap:anywhere;min-width:0}
 @media(min-width:700px){.club-arena-page .arena-jersey-back{max-width:164px}}
 @media(max-width:350px){.club-arena-page .arena-retired>span{font-size:10px}}
+
+/* ART 38R6 — premium fabric and original trophy, compact source panel. */
+.club-arena-page .arena-retired{padding:4px 3px 6px;grid-template-rows:auto minmax(1.3em,auto);gap:1px;align-content:start;background:radial-gradient(ellipse at 50% 30%,#214657,#0a2031 80%)}
+.club-arena-page .arena-jersey-back{width:100%;max-width:151px;aspect-ratio:166/139;height:auto;filter:none}
+.club-arena-page .arena-retired>span{min-height:0;font-size:11px;line-height:1.2;padding:1px 0 3px}
+.club-arena-page .arena-cup-symbol{width:86px;height:135px;overflow:visible}
+.club-arena-page .arena-cup-original{width:100%;height:100%;object-fit:contain;display:block}
+.club-arena-page .arena-record-leaders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:6px 0}
+.club-arena-page .arena-record-leader{display:flex;align-items:center;gap:4px;min-width:0;padding:5px;background:#10293b;border:1px solid #857143;border-radius:8px}
+.club-arena-page .arena-record-leader .arena-legacy-face{width:36px;height:43px;object-fit:contain;flex:none;border-radius:5px}
+.club-arena-page .arena-record-leader div{display:grid;gap:2px;min-width:0}
+.club-arena-page .arena-record-leader small{color:#b4d7e5;font-size:9px}
+.club-arena-page .arena-record-leader strong{font-size:11px;overflow-wrap:anywhere;line-height:1.2}
+.club-arena-page .arena-record-leader b{font-size:17px;color:#f5dc97;line-height:1.1}
+.club-arena-page .arena-history-sources{margin-top:12px;padding:8px;border:1px solid #456e82;border-radius:8px;background:#10293b}
+.club-arena-page .arena-history-sources summary{cursor:pointer;font-size:11px;font-weight:700;color:#a8c9da}
+.club-arena-page .arena-history-sources .arena-history-link{font-size:11px;margin:8px 0}
+@media(min-width:700px){.club-arena-page .arena-jersey-back{max-width:180px}.club-arena-page .arena-record-leaders{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:350px){.club-arena-page .arena-record-leader .arena-legacy-face{width:28px;height:35px}.club-arena-page .arena-retired>span{font-size:10px}}

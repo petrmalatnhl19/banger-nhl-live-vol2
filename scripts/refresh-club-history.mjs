@@ -33,19 +33,19 @@ export async function collect(seed,previous={},fetcher=fetch,now=new Date(),paus
  async function page(resource,params={}){
   const q=new URLSearchParams(Object.entries(params).map(([k,v])=>[k,String(v)]));
   if(limited)throw Error('Deferred: upstream HTTP 429');
-  if(resource.includes('career')){if(careerRequests>=20)throw Error('Deferred: historical request budget');careerRequests++;await pause(1200)}
+  if(resource.includes('career')||resource==='franchise-goalie-records'){if(careerRequests>=20)throw Error('Deferred: historical request budget');careerRequests++;await pause(1200)}
   const response=await fetcher(BASE+resource+(q.size?'?'+q:''),{signal:AbortSignal.timeout(25000),headers:{Accept:'application/json'}});
-  if(!response.ok){if(response.status===429)limited=true;if(resource==='goalie-career-totals-by-franchise'&&response.status===400)goalieRejected=true;throw Error(resource+' HTTP '+response.status)}
+  if(!response.ok){if(response.status===429)limited=true;if(resource==='franchise-goalie-records'&&response.status===400)goalieRejected=true;throw Error(resource+' HTTP '+response.status)}
   const p=await response.json();if(!Array.isArray(p.data)||!Number.isInteger(p.total)||p.total<0)throw Error('Invalid '+resource+' payload');return p;
  }
  const [franchises,details]=await Promise.all([page('franchise'),page('franchise-detail')]);
  if(franchises.data.length!==franchises.total||details.data.length!==details.total)throw Error('Incomplete franchise directory');
  const active=franchises.data.filter(f=>f.lastSeasonId===null&&codes.includes(f.teamAbbrev));
  if(active.length!==codes.length||new Set(active.map(f=>f.teamAbbrev)).size!==codes.length||new Set(active.map(f=>f.id)).size!==codes.length)throw Error('Incomplete active franchise mapping');
- async function career(resource,id){
+ async function career(resource,id,regularOnly=false){
   let rows=[],total=null;
   for(let start=0;start<5000;){
-   const p=await page(resource,{cayenneExp:'franchiseId='+id,start,limit:250,sort:JSON.stringify([{property:'playerId',direction:'ASC'}])});
+   const p=await page(resource,{cayenneExp:'franchiseId='+id+(regularOnly?' and gameTypeId=2':''),start,limit:250,sort:JSON.stringify([{property:'playerId',direction:'ASC'}])});
    if(total!==null&&p.total!==total||p.total>5000||p.total<1)throw Error('Unstable career pagination');
    total=p.total;rows.push(...p.data);start+=p.data.length;
    if(start===total)return rows;
@@ -62,8 +62,8 @@ export async function collect(seed,previous={},fetcher=fetch,now=new Date(),paus
   const c=prior?.franchiseId===id?{...prior}:{franchiseId:id};
   async function save(key,task){try{c[key]=await task();c[key+'UpdatedAt']=stamp}catch(e){errors.push(code+' '+key+': '+e.message)}}
   await save('retired',async()=>{const d=details.data.find(x=>x.id===id&&x.teamAbbrev===code&&x.active===true);if(!d)throw Error('Missing active franchise detail');return retiredNumbers(d.retiredNumbersSummary)});
+  if(!recent(c,'goalies')){if(goalieRejected)errors.push(code+' goalies: deferred after upstream HTTP 400');else await save('goalies',async()=>{const rows=await career('franchise-goalie-records',id,true);if(rows.some(p=>p.gameTypeId!==2))throw Error('Missing explicit regular-season identity');return normalizeRows(rows,id,goalieMetrics)})}
   if(!recent(c,'skaters'))await save('skaters',async()=>normalizeRows(await career('skater-career-scoring-regular-season',id),id,skaterMetrics));
-  if(!recent(c,'goalies')){if(goalieRejected)errors.push(code+' goalies: deferred after upstream HTTP 400');else await save('goalies',async()=>normalizeRows(await career('goalie-career-totals-by-franchise',id),id,goalieMetrics))}
   clubs[code]=c;
  }
  return {schema:1,checkedAt:stamp,source:BASE,clubs:Object.fromEntries(codes.map(code=>[code,clubs[code]])),errors};

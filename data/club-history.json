@@ -610,5 +610,512 @@
       ],
       "source": "https://records.nhl.com/edm/records/skater-records/points/most-points-career"
     }
-  }
+  },
+  "awards": {
+    "artRoss": {
+      "label": "Art Ross Trophy",
+      "description": "Nejproduktivnější hráč základní části",
+      "complete": true,
+      "from": 1948,
+      "through": 2026,
+      "source": "https://www.nhl.com/news/nhl-art-ross-trophy-winners-complete-list-287899824",
+      "rows": [
+        {
+          "club": "EDM",
+          "name": "Connor McDavid",
+          "years": [
+            2017,
+            2018,
+            2021,
+            2022,
+            2023,
+            2026
+          ]
+        },
+        {
+          "club": "TBL",
+          "name": "Nikita Kucherov",
+          "years": [
+            2019,
+            2024,
+            2025
+          ]
+        },
+        {
+          "club": "EDM",
+          "name": "Leon Draisaitl",
+          "years": [
+            2020
+          ]
+        },
+        {
+          "club": "CHI",
+          "name": "Patrick Kane",
+          "years": [
+            2016
+          ]
+        },
+        {
+          "club": "DAL",
+          "name": "Jamie Benn",
+          "years": [
+            2015
+          ]
+        },
+        {
+          "club": "PIT",
+          "name": "Sidney Crosby",
+          "years": [
+            2007,
+            2014
+          ]
+        },
+        {
+          "club": "TBL",
+          "name": "Martin St. Louis",
+          "years": [
+            2004,
+            2013
+          ]
+        },
+        {
+          "club": "PIT",
+          "name": "Evgeni Malkin",
+          "years": [
+            2009,
+            2012
+          ]
+        },
+        {
+          "club": "VAN",
+          "name": "Daniel Sedin",
+          "years": [
+            2011
+          ]
+        },
+        {
+          "club": "VAN",
+          "name": "Henrik Sedin",
+          "years": [
+            2010
+          ]
+        },
+        {
+          "club": "WSH",
+          "name": "Alex Ovechkin",
+          "years": [
+            2008
+          ]
+        },
+        {
+          "club": "SJS",
+          "name": "Joe Thornton",
+          "years": [
+            2006
+          ],
+          "note": "V oceněné sezóně hrál za Boston i San Jose."
+        },
+        {
+          "club": "COL",
+          "name": "Peter Forsberg",
+          "years": [
+            2003
+          ]
+        },
+        {
+          "club": "CGY",
+          "name": "Jarome Iginla",
+          "years": [
+            2002
+          ]
+        },
+        {
+          "club": "PIT",
+          "name": "Jaromir Jagr",
+          "years": [
+            1995,
+            1998,
+            1999,
+            2000,
+            2001
+          ]
+        },
+        {
+          "club": "PIT",
+          "name": "Mario Lemieux",
+          "years": [
+            1988,
+            1989,
+            1992,
+            1993,
+            1996,
+            1997
+          ]
+        },
+        {
+          "club": "LAK",
+          "name": "Wayne Gretzky",
+          "years": [
+            1990,
+            1991,
+            1994
+          ]
+        },
+        {
+          "club": "EDM",
+          "name": "Wayne Gretzky",
+          "years": [
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987
+          ]
+        },
+        {
+          "club": "LAK",
+          "name": "Marcel Dionne",
+          "years": [
+            1980
+          ]
+        },
+        {
+          "club": "NYI",
+          "name": "Bryan Trottier",
+          "years": [
+            1979
+          ]
+        },
+        {
+          "club": "MTL",
+          "name": "Guy Lafleur",
+          "years": [
+            1976,
+            1977,
+            1978
+          ]
+        },
+        {
+          "club": "BOS",
+          "name": "Bobby Orr",
+          "years": [
+            1970,
+            1975
+          ]
+        },
+        {
+          "club": "BOS",
+          "name": "Phil Esposito",
+          "years": [
+            1969,
+            1971,
+            1972,
+            1973,
+            1974
+          ]
+        },
+        {
+          "club": "CHI",
+          "name": "Stan Mikita",
+          "years": [
+            1964,
+            1965,
+            1967,
+            1968
+          ]
+        },
+        {
+          "club": "CHI",
+          "name": "Bobby Hull",
+          "years": [
+            1960,
+            1962,
+            1966
+          ]
+        },
+        {
+          "club": "DET",
+          "name": "Gordie Howe",
+          "years": [
+            1951,
+            1952,
+            1953,
+            1954,
+            1957,
+            1963
+          ]
+        },
+        {
+          "club": "MTL",
+          "name": "Bernie Geoffrion",
+          "years": [
+            1955,
+            1961
+          ]
+        },
+        {
+          "club": "MTL",
+          "name": "Dickie Moore",
+          "years": [
+            1958,
+            1959
+          ]
+        },
+        {
+          "club": "MTL",
+          "name": "Jean Beliveau",
+          "years": [
+            1956
+          ]
+        },
+        {
+          "club": "DET",
+          "name": "Ted Lindsay",
+          "years": [
+            1950
+          ]
+        },
+        {
+          "club": "CHI",
+          "name": "Roy Conacher",
+          "years": [
+            1949
+          ]
+        },
+        {
+          "club": "MTL",
+          "name": "Elmer Lach",
+          "years": [
+            1948
+          ]
+        }
+      ]
+    },
+    "presidents": {
+      "label": "Presidents’ Trophy",
+      "description": "Nejlepší tým základní části",
+      "complete": true,
+      "from": 1986,
+      "through": 2026,
+      "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-presidents-trophy-winners-complete-list-287820790",
+      "rows": [
+        {
+          "club": "COL",
+          "years": [
+            1997,
+            2001,
+            2021,
+            2026
+          ]
+        },
+        {
+          "club": "WPG",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "club": "NYR",
+          "years": [
+            1992,
+            1994,
+            2015,
+            2024
+          ]
+        },
+        {
+          "club": "BOS",
+          "years": [
+            1990,
+            2014,
+            2020,
+            2023
+          ]
+        },
+        {
+          "club": "FLA",
+          "years": [
+            2022
+          ]
+        },
+        {
+          "club": "TBL",
+          "years": [
+            2019
+          ]
+        },
+        {
+          "club": "NSH",
+          "years": [
+            2018
+          ]
+        },
+        {
+          "club": "WSH",
+          "years": [
+            2010,
+            2016,
+            2017
+          ]
+        },
+        {
+          "club": "CHI",
+          "years": [
+            1991,
+            2013
+          ]
+        },
+        {
+          "club": "VAN",
+          "years": [
+            2011,
+            2012
+          ]
+        },
+        {
+          "club": "SJS",
+          "years": [
+            2009
+          ]
+        },
+        {
+          "club": "DET",
+          "years": [
+            1995,
+            1996,
+            2002,
+            2004,
+            2006,
+            2008
+          ]
+        },
+        {
+          "club": "BUF",
+          "years": [
+            2007
+          ]
+        },
+        {
+          "club": "OTT",
+          "years": [
+            2003
+          ]
+        },
+        {
+          "club": "STL",
+          "years": [
+            2000
+          ]
+        },
+        {
+          "club": "DAL",
+          "years": [
+            1998,
+            1999
+          ]
+        },
+        {
+          "club": "PIT",
+          "years": [
+            1993
+          ]
+        },
+        {
+          "club": "CGY",
+          "years": [
+            1988,
+            1989
+          ]
+        },
+        {
+          "club": "EDM",
+          "years": [
+            1986,
+            1987
+          ]
+        }
+      ]
+    },
+    "selke": {
+      "label": "Frank J. Selke Trophy",
+      "description": "Nejlépe bránící útočník",
+      "complete": false,
+      "source": "https://www.nhl.com/cs/news/tymy-ctvrtstoleti-dallas-stars",
+      "rows": [
+        {
+          "club": "DAL",
+          "name": "Jere Lehtinen",
+          "years": [
+            1998,
+            1999,
+            2003
+          ]
+        }
+      ]
+    },
+    "hart": {
+      "label": "Hart Memorial Trophy",
+      "description": "Nejužitečnější hráč základní části",
+      "complete": false,
+      "source": "https://www.nhl.com/news/connor-mcdavid-wins-conn-smythe-trophy-for-oilers-as-playoff-mvp",
+      "rows": [
+        {
+          "club": "EDM",
+          "name": "Connor McDavid",
+          "years": [
+            2017,
+            2021,
+            2023
+          ]
+        }
+      ]
+    },
+    "jennings": {
+      "label": "William M. Jennings Trophy",
+      "description": "Brankáři týmu s nejméně inkasovanými góly",
+      "complete": false,
+      "source": "https://www.nhl.com/news/topic/game-recaps/nhl-william-m-jennings-trophy-winners-complete-list-288169802",
+      "rows": [
+        {
+          "club": "DAL",
+          "name": "Ed Belfour / Roman Turek",
+          "years": [
+            1999
+          ]
+        },
+        {
+          "club": "WPG",
+          "name": "Connor Hellebuyck",
+          "years": [
+            2024
+          ]
+        }
+      ]
+    }
+  },
+  "milestones": {
+    "DAL": [
+      {
+        "year": 1993,
+        "label": "Přesun organizace z Minnesoty do Dallasu"
+      },
+      {
+        "year": 1999,
+        "label": "První Stanley Cup v historii organizace"
+      }
+    ],
+    "EDM": [
+      {
+        "year": 1979,
+        "label": "Vstup Edmonton Oilers do NHL"
+      },
+      {
+        "year": 1984,
+        "label": "První Stanley Cup"
+      }
+    ]
+  },
+  "milestoneSource": "https://records.nhl.com/history"
 }

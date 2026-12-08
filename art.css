@@ -996,3 +996,27 @@ body{
 .club-arena-page .arena-history-sources .arena-history-link{font-size:11px;margin:8px 0}
 @media(min-width:700px){.club-arena-page .arena-jersey-back{max-width:180px}.club-arena-page .arena-record-leaders{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:350px){.club-arena-page .arena-record-leader .arena-legacy-face{width:28px;height:35px}.club-arena-page .arena-retired>span{font-size:10px}}
+
+/* ART 38R7 — deduplicated historical leaders and original award illustrations. */
+.club-arena-page .arena-record-leaders{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.club-arena-page .arena-record-leader{display:block;padding:8px;min-width:0}
+.club-arena-page .arena-record-leader .arena-record-person{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.club-arena-page .arena-record-person .arena-legacy-face{width:48px;height:48px}
+.club-arena-page .arena-record-person strong{font-size:13px;color:#f5e1af}
+.club-arena-page .arena-record-leader .arena-record-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.club-arena-page .arena-record-values>div{padding:5px;border:1px solid #456e82;border-radius:6px;background:#0a2031}
+.club-arena-page .arena-history-place{display:grid;place-items:center;min-height:22px;border:1px solid transparent;border-radius:5px;font-weight:800;font-variant-numeric:tabular-nums}
+.club-arena-page .arena-history-row[data-place="1"] .arena-history-place{background:linear-gradient(140deg,#e6ca82,#795715);border-color:#e4c673;color:#fff}
+.club-arena-page .arena-history-row[data-place="2"] .arena-history-place{background:linear-gradient(140deg,#c9d8e2,#5b7485);border-color:#b9c9d6;color:#fff}
+.club-arena-page .arena-history-row[data-place="3"] .arena-history-place{background:linear-gradient(140deg,#d2a27d,#774728);border-color:#d2a27d;color:#fff}
+.club-arena-page .arena-history-row[data-place="1"]{background:linear-gradient(90deg,#c4a24e22,transparent 65%)}
+.club-arena-page .arena-trophies{display:grid;gap:7px}
+.club-arena-page .arena-trophy-card{padding:8px;border:1px solid #927743;border-radius:9px;background:linear-gradient(140deg,#2c2d25,#10293b 70%)}
+.club-arena-page .arena-trophy-head{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.club-arena-page .arena-award-art{width:42px;height:42px;flex:none}
+.club-arena-page .arena-trophy-head strong,.club-arena-page .arena-trophy-head small,.club-arena-page .arena-trophy-winner small{display:block}
+.club-arena-page .arena-trophy-head strong{font-size:13px;color:#f5e1af}
+.club-arena-page .arena-trophy-head small,.club-arena-page .arena-trophy-winner small{font-size:10px;color:#b4d7e5}
+.club-arena-page .arena-trophy-winner{display:grid;gap:3px;padding:6px 4px;border-top:1px solid #456e8266;font-size:11px}
+.club-arena-page .arena-trophy-winner span{font-variant-numeric:tabular-nums;color:#f5dc97}
+@media(forced-colors:active){.club-arena-page .arena-history-row[data-place] .arena-history-place,.club-arena-page .arena-trophy-card{background:Canvas;color:CanvasText;border:1px solid CanvasText}}

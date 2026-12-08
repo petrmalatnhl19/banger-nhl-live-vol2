@@ -67,7 +67,9 @@ test('Franchise Legacy covers all ten non-champions without invented titles or t
  const h=JSON.parse(raw),c=JSON.parse(records).clubs;
  const start=source.indexOf('function arenaFranchiseLegacy('),end=source.indexOf('function arenaTrophyImage(',start);
  assert.ok(start>=0&&end>start);
- const render=runInNewContext(source.slice(start,end)+';arenaFranchiseLegacy',{esc:String,logo:code=>'<img data-club="'+code+'">',historyPortrait:id=>'<img data-player="'+id+'">'});
+ const pathStart=source.indexOf('function legacyArtPath('),pathEnd=source.indexOf('function arenaRetiredArt(',pathStart);
+ assert.ok(pathStart>=0&&pathEnd>pathStart);
+ const render=runInNewContext(source.slice(pathStart,pathEnd)+source.slice(start,end)+';arenaFranchiseLegacy',{esc:String,logo:code=>'<img data-club="'+code+'">',historyPortrait:id=>'<img data-player="'+id+'">' });
  const codes=Object.keys(h.cups).filter(k=>h.cups[k].length===0);
  assert.equal(codes.length,10);
  for(const code of Object.keys(h.cups)){
@@ -77,6 +79,8 @@ test('Franchise Legacy covers all ten non-champions without invented titles or t
  }
  assert.match(render('BUF',h,null),/po načtení dat/);
  assert.equal(render('XXX',h,null),'');
+ assert.match(render('BUF',{...h,franchiseArt:{BUF:{path:'assets/legacy/buf-heritage.webp'}}},c.BUF),/arena-franchise-photo/);
+ assert.doesNotMatch(render('BUF',{...h,franchiseArt:{BUF:{path:'https://example.com/image.webp'}}},c.BUF),/arena-franchise-photo/);
 });
 
 test('Champions Legacy covers every winning club with matching latest title and captain',async()=>{
@@ -84,7 +88,9 @@ test('Champions Legacy covers every winning club with matching latest title and 
  const [source,raw]=await Promise.all([readFile(new URL('../arena.js',import.meta.url),'utf8'),readFile(new URL('../data/club-history.json',import.meta.url),'utf8')]);
  const h=JSON.parse(raw),start=source.indexOf('function arenaChampionArt('),end=source.indexOf('// ART 38R10A',start);
  assert.ok(start>=0&&end>start);
- const render=runInNewContext(source.slice(start,end)+';arenaChampionArt',{esc:String,logo:code=>'<img data-club="'+code+'">',legacyArtPath:path=>typeof path==='string'&&/^assets\\/legacy\\/[a-z0-9-]+\\.webp$/.test(path)?path:''});
+ const pathStart=source.indexOf('function legacyArtPath('),pathEnd=source.indexOf('function arenaRetiredArt(',pathStart);
+ assert.ok(pathStart>=0&&pathEnd>pathStart);
+ const render=runInNewContext(source.slice(pathStart,pathEnd)+source.slice(start,end)+';arenaChampionArt',{esc:String,logo:code=>'<img data-club="'+code+'">'});
  const codes=Object.keys(h.cups).filter(k=>h.cups[k].length);
  assert.equal(codes.length,22);assert.equal(Object.keys(h.championCaptains).length,22);
  for(const [code,years] of Object.entries(h.cups)){

@@ -60,3 +60,21 @@ test('unknown goalie wins and shutouts are excluded independently, never imputed
  assert.throws(()=>normalizeGoalies([{...p,playerId:1,wins:null,shutouts:0}],15));
  assert.throws(()=>normalizeGoalies([{...p,playerId:1,gameTypeId:3,wins:1,shutouts:0}],15));
 });
+
+test('Franchise Legacy covers all ten non-champions without invented titles or totals',async()=>{
+ const {readFile}=await import('node:fs/promises');const {runInNewContext}=await import('node:vm');
+ const [source,raw,records]=await Promise.all([readFile(new URL('../arena.js',import.meta.url),'utf8'),readFile(new URL('../data/club-history.json',import.meta.url),'utf8'),readFile(new URL('../data/club-records.json',import.meta.url),'utf8')]);
+ const h=JSON.parse(raw),c=JSON.parse(records).clubs;
+ const start=source.indexOf('function arenaFranchiseLegacy('),end=source.indexOf('function arenaTrophyImage(',start);
+ assert.ok(start>=0&&end>start);
+ const render=runInNewContext(source.slice(start,end)+';arenaFranchiseLegacy',{esc:String,logo:code=>'<img data-club="'+code+'">',historyPortrait:id=>'<img data-player="'+id+'">'});
+ const codes=Object.keys(h.cups).filter(k=>h.cups[k].length===0);
+ assert.equal(codes.length,10);
+ for(const code of Object.keys(h.cups)){
+  const out=render(code,h,c[code]);
+  if(!codes.includes(code)){assert.equal(out,'');continue}
+  assert.match(out,/FRANCHISE LEGACY/);assert.match(out,/Dosud bez Stanley Cupu/);assert.ok(out.includes(c[code].skaters.points[0].name));assert.ok(out.includes(c[code].goalies.wins[0].name));assert.doesNotMatch(out,/CHAMPIONS|arena-cup-symbol/);
+ }
+ assert.match(render('BUF',h,null),/po načtení dat/);
+ assert.equal(render('XXX',h,null),'');
+});

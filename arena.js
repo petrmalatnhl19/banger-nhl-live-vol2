@@ -291,6 +291,13 @@ function arenaChampionArt(code,h,years){
  const art=entries[0];if(!art)return '';
  return '<figure class="arena-champion-art"><img class="arena-champion-photo" src="'+esc(art.path)+'" width="900" height="507" loading="lazy" decoding="async" alt="Umělecká rekonstrukce vítězství Stanley Cupu"><figcaption><div class="arena-champion-kicker">BANGER · CHAMPIONS LEGACY</div><div class="arena-champion-title"><strong>'+esc(art.year)+'</strong><span>STANLEY CUP<br>CHAMPIONS</span></div><b>'+esc(art.captain)+'</b><small>Kapitán vítězného týmu · AI ilustrace, nikoli historická fotografie</small></figcaption></figure>';
 }
+// ART 38R10A — a distinct heritage treatment for franchises without a Cup.
+function arenaFranchiseLegacy(code,h,c){
+ if(!Array.isArray(h?.cups?.[code])||h.cups[code].length!==0)return '';
+ const leaders=[['Historické body',c?.skaters?.points?.[0]],['Výhry brankářů',c?.goalies?.wins?.[0]]].filter(([,p])=>p&&typeof p.name==='string'&&Number.isInteger(p.value)&&p.value>=0);
+ const motifs={BUF:'BLUE & GOLD',CBJ:'UNION SPIRIT',MIN:'NORTH STAR SPIRIT',NSH:'GOLDEN ICE',OTT:'CAPITAL ICE',SEA:'DEEP BLUE',SJS:'TEAL LEGACY',UTA:'MOUNTAIN ICE',VAN:'PACIFIC ICE',WPG:'NORTHERN ICE'};
+ return '<article class="arena-franchise-legacy"><div class="arena-franchise-stage"><div class="arena-franchise-overline">BANGER · FRANCHISE LEGACY</div><div class="arena-franchise-emblem">'+logo(code)+'</div><div class="arena-franchise-motif">'+esc(motifs[code]||'CLUB HERITAGE')+'</div><div class="arena-franchise-stripe" aria-hidden="true"></div></div><div class="arena-franchise-caption"><h3>Historie se píše dál</h3><p>Dosud bez Stanley Cupu · dědictví klubové organizace</p>'+(leaders.length?'<div class="arena-franchise-leaders">'+leaders.map(([label,p])=>'<div class="arena-franchise-leader">'+historyPortrait(p.id)+'<div><small>'+esc(label)+'</small><strong>'+esc(p.name)+'</strong><b>'+esc(p.value.toLocaleString('cs-CZ'))+'</b></div></div>').join('')+'</div><small class="arena-franchise-source">Základní část · dostupné kariérní součty NHL Records</small>':'<small class="arena-franchise-source">Ověřené rekordy se zobrazí po načtení dat.</small>')+'</div></article>';
+}
 function arenaTrophyImage(h){
  const fallback='<img class="arena-cup-original" src="assets/banger-stanley-cup.svg" alt="" decoding="async">';
  const path=legacyArtPath(h.trophyArt);
@@ -310,7 +317,7 @@ function arenaLegacyDetails(code,h,c){
 function clubHistory(code,h,c){
  if(!h?.cups||!Object.hasOwn(h.cups,code))return empty('Historická databáze není dostupná.');
  const years=h.cups[code],winners=h.conn.filter(x=>x[1]===code),base=h.sources.records+code.toLowerCase()+'/records/';
- return '<div class="arena-championship">'+arenaChampionArt(code,h,years)+'<div class="arena-cup"><div class="arena-cup-symbol">'+arenaTrophyImage(h)+'</div><div><strong>'+years.length+'</strong><span>Stanley Cup · historie klubu</span><small>'+(years.length?'Poslední titul: '+years[years.length-1]:'Dosud bez titulu')+'</small></div></div></div>'+
+ return (years.length?'<div class="arena-championship">'+arenaChampionArt(code,h,years)+'<div class="arena-cup"><div class="arena-cup-symbol">'+arenaTrophyImage(h)+'</div><div><strong>'+years.length+'</strong><span>Stanley Cup · historie klubu</span><small>Poslední titul: '+years[years.length-1]+'</small></div></div></div>':arenaFranchiseLegacy(code,h,c))+
  (years.length?'<div class="arena-cup-years">'+years.slice().reverse().map(y=>'<span>'+y+'</span>').join('')+'</div>':'')+
  '<p class="arena-note">Tituly do konce sezóny 2025/26 včetně historických názvů stejné organizace.'+(code==='MTL'?' Včetně titulu z roku 1916 před vznikem NHL.':'')+'</p>'+
  '<h3 class="group-title">Conn Smythe Trophy · hráčské úspěchy</h3><p class="arena-note">Nejužitečnější hráč play-off od roku 1965.</p>'+

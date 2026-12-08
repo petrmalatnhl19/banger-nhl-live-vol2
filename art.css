@@ -1046,3 +1046,28 @@ body{
 .club-arena-page .arena-retired:has(.arena-jersey-art){background:linear-gradient(180deg,#0b141a 75%,#10293b);gap:4px;padding:4px 3px 7px}
 @media(min-width:700px){.club-arena-page .arena-champion-title strong{font-size:44px}.club-arena-page .arena-jersey-art{max-width:180px}}
 @media(forced-colors:active){.club-arena-page .arena-championship,.club-arena-page .arena-champion-art figcaption{background:Canvas;border-color:CanvasText}.club-arena-page .arena-champion-title strong,.club-arena-page .arena-champion-title span,.club-arena-page .arena-champion-art figcaption>b,.club-arena-page .arena-champion-kicker{color:CanvasText}}
+
+/* ART 38R10A: Franchise Legacy, original responsive club-branded arena treatment. */
+.club-arena-page .arena-franchise-legacy{border:1px solid color-mix(in srgb,var(--club) 50%,#a9c5d5);border-radius:12px;overflow:hidden;background:#10293b;box-shadow:0 6px 20px #0005}
+.club-arena-page .arena-franchise-stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:900/507;min-height:145px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;gap:7px;padding:13px 10px 15px;background:radial-gradient(ellipse at 50% 30%,color-mix(in srgb,var(--club) 80%,#a2b9c9) 0%,color-mix(in srgb,var(--club) 50%,#101b2c) 33%,#071321 78%)}
+.club-arena-page .arena-franchise-stage::before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,#e1faff0b 0 1px,transparent 1px 42px),linear-gradient(170deg,transparent 66%,#c9eeff26 67%,transparent 68%),linear-gradient(8deg,#d9f7ff24 0%,transparent 35%);pointer-events:none}
+.club-arena-page .arena-franchise-stage::after{content:'';position:absolute;z-index:-1;width:72%;height:34%;bottom:-17%;border:2px solid #c5e7ee54;border-radius:50%;box-shadow:0 0 18px #d5faff30,inset 0 0 18px #d5faff22;pointer-events:none}
+.club-arena-page .arena-franchise-overline{color:#e4f3fa;font-size:10px;font-weight:850;letter-spacing:.15em;text-shadow:0 2px 6px #000}
+.club-arena-page .arena-franchise-emblem{display:grid;place-items:center;min-height:0;width:min(60%,300px);height:100%}
+.club-arena-page .arena-franchise-emblem .mini-logo{width:100%;height:100%;max-height:160px;object-fit:contain;filter:drop-shadow(0 6px 12px #000a)}
+.club-arena-page .arena-franchise-motif{color:#f4faff;font-size:clamp(12px,4vw,25px);font-weight:950;letter-spacing:.15em;text-shadow:0 2px 7px #000;line-height:1.1}
+.club-arena-page .arena-franchise-stripe{position:absolute;height:3px;bottom:0;left:0;right:0;background:linear-gradient(90deg,transparent,#d4e9f4,var(--club),#d4e9f4,transparent)}
+.club-arena-page .arena-franchise-caption{padding:10px;background:linear-gradient(120deg,color-mix(in srgb,var(--club) 22%,#091c27),#10293b)}
+.club-arena-page .arena-franchise-caption h3{font-size:clamp(18px,5vw,25px);font-weight:950;letter-spacing:-.03em;color:#eefaff}
+.club-arena-page .arena-franchise-caption>p{font-size:11px;color:#c0d3de;margin:4px 0 10px}
+.club-arena-page .arena-franchise-leaders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.club-arena-page .arena-franchise-leader{display:flex;align-items:center;gap:5px;min-width:0;padding:6px;border:1px solid #94bccb40;border-radius:8px;background:#06152380}
+.club-arena-page .arena-franchise-leader .arena-legacy-face{width:38px;height:46px;object-fit:contain;flex:none;align-self:flex-end}
+.club-arena-page .arena-franchise-leader>div{min-width:0;flex:1}
+.club-arena-page .arena-franchise-leader small,.club-arena-page .arena-franchise-leader strong,.club-arena-page .arena-franchise-leader b{display:block;overflow-wrap:anywhere;line-height:1.2}
+.club-arena-page .arena-franchise-leader small{font-size:10px;color:#a9c6d6}
+.club-arena-page .arena-franchise-leader strong{font-size:12px;color:#f2faff;margin:3px 0}
+.club-arena-page .arena-franchise-leader b{font-size:20px;font-variant-numeric:tabular-nums;color:#ccefff}
+.club-arena-page .arena-franchise-source{display:block;font-size:10px;color:#a7c3d0;margin-top:8px}
+@media(max-width:350px){.club-arena-page .arena-franchise-leader .arena-legacy-face{width:27px;height:35px}.club-arena-page .arena-franchise-leader{gap:3px;padding:5px}.club-arena-page .arena-franchise-leader strong{font-size:11px}}
+@media(forced-colors:active){.club-arena-page .arena-franchise-legacy,.club-arena-page .arena-franchise-stage,.club-arena-page .arena-franchise-caption,.club-arena-page .arena-franchise-leader{background:Canvas;border:1px solid CanvasText;color:CanvasText}.club-arena-page .arena-franchise-caption h3,.club-arena-page .arena-franchise-overline,.club-arena-page .arena-franchise-motif,.club-arena-page .arena-franchise-leader b,.club-arena-page .arena-franchise-leader strong{color:CanvasText;text-shadow:none}}

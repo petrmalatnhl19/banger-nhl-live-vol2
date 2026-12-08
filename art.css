@@ -1138,3 +1138,9 @@ body{
 .club-arena-page .arena-franchise-art-note{display:block;color:#b5cbd6;font-size:10px;margin-bottom:8px}
 .club-arena-page .arena-franchise-leaders{margin-top:8px;padding-top:8px;border-top:1px solid #a68d5055}
 @media(forced-colors:active){.club-arena-page .arena-franchise-caption,.club-arena-page .arena-champion-art figcaption{background:Canvas;border-color:CanvasText}.club-arena-page .arena-franchise-caption h3{color:CanvasText}}
+
+/* ART 38R14: historical story captions, shared frame but individual artwork. */
+.club-arena-page .arena-moment-story{padding:7px 0;margin:3px 0 7px;border-top:1px solid #a68d5044;border-bottom:1px solid #a68d5044}
+.club-arena-page .arena-moment-story>strong{display:block;color:#f6e1aa;font-size:clamp(15px,4vw,20px);line-height:1.2}
+.club-arena-page .arena-moment-story p{color:#d5e5ee;font-size:12px;line-height:1.35;margin:3px 0}
+.club-arena-page .arena-moment-story .arena-history-link{font-size:10px;display:inline-block;margin-top:3px}

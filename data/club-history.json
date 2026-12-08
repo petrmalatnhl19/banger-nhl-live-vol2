@@ -1124,196 +1124,350 @@
         "year": 1999,
         "captain": "Derian Hatcher",
         "path": "assets/legacy/dal-1999.webp",
-        "source": "https://records.nhl.com/playoff-summary/stanley-cup-winner?season=19981999"
+        "source": "https://records.nhl.com/playoff-summary/stanley-cup-winner?season=19981999",
+        "moment": {
+          "year": 1999,
+          "title": "První Stanley Cup",
+          "description": "Vítězství Dallasu v roce 1999",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "original"
+        }
       }
     ],
     "ANA": [
       {
         "year": 2007,
         "captain": "Scott Niedermayer",
-        "path": "assets/legacy/ana-2007.svg",
+        "path": "assets/legacy/ana-moment-2007.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2007,
+          "title": "První Stanley Cup",
+          "description": "Kalifornský triumf",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "cupSun"
+        }
       }
     ],
     "BOS": [
       {
         "year": 2011,
         "captain": "Zdeno Chára",
-        "path": "assets/legacy/bos-2011.svg",
+        "path": "assets/legacy/bos-moment-2011.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2011,
+          "title": "Triumf v sedmém zápase",
+          "description": "Konec čekání na titul",
+          "source": "https://www.nhl.com/news/nhl-stanley-cup-final-game-7-history-307799358",
+          "motif": "bear"
+        }
       }
     ],
     "CAR": [
       {
         "year": 2026,
         "captain": "Jordan Staal",
-        "path": "assets/legacy/car-2026.svg",
+        "path": "assets/legacy/car-moment-2026.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2026,
+          "title": "Pohár putuje od kapitána k brankáři",
+          "description": "Jordan Staal předává trofej Frederiku Andersenovi",
+          "source": "https://www.nhl.com/news/frederik-andersen-first-to-get-stanley-cup-from-carolina-captain-jordan-staal",
+          "motif": "handoff"
+        }
       }
     ],
     "CGY": [
       {
         "year": 1989,
         "captain": "Lanny McDonald · Jim Peplinski",
-        "path": "assets/legacy/cgy-1989.svg",
+        "path": "assets/legacy/cgy-moment-1989.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 1989,
+          "title": "První Stanley Cup Flames",
+          "description": "Zlatý pohár uprostřed ohně",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "flame"
+        }
       }
     ],
     "CHI": [
       {
         "year": 2015,
         "captain": "Jonathan Toews",
-        "path": "assets/legacy/chi-2015.svg",
+        "path": "assets/legacy/chi-moment-2015.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2015,
+          "title": "Třetí titul v šesti sezonách",
+          "description": "Vítězná léta 2010, 2013 a 2015",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "triple"
+        }
       }
     ],
     "COL": [
       {
         "year": 2022,
         "captain": "Gabriel Landeskog",
-        "path": "assets/legacy/col-2022.svg",
+        "path": "assets/legacy/col-moment-2022.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2022,
+          "title": "Třetí Stanley Cup",
+          "description": "Návrat Avalanche na vrchol",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "mountain"
+        }
       }
     ],
     "DET": [
       {
         "year": 2008,
         "captain": "Nicklas Lidström",
-        "path": "assets/legacy/det-2008.svg",
+        "path": "assets/legacy/det-moment-2008.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2008,
+          "title": "Jedenáctý Stanley Cup",
+          "description": "Další kapitola historie Red Wings",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "wheel"
+        }
       }
     ],
     "EDM": [
       {
         "year": 1990,
         "captain": "Mark Messier",
-        "path": "assets/legacy/edm-1990.svg",
+        "path": "assets/legacy/edm-moment-1990.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 1990,
+          "title": "Pátý Stanley Cup",
+          "description": "Pět titulů v letech 1984–1990",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "oil"
+        }
       }
     ],
     "FLA": [
       {
         "year": 2025,
         "captain": "Aleksander Barkov",
-        "path": "assets/legacy/fla-2025.svg",
+        "path": "assets/legacy/fla-moment-2025.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2025,
+          "title": "Obhajoba Stanley Cupu",
+          "description": "Druhý titul v řadě po roce 2024",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "panther"
+        }
       }
     ],
     "LAK": [
       {
         "year": 2014,
         "captain": "Dustin Brown",
-        "path": "assets/legacy/lak-2014.svg",
+        "path": "assets/legacy/lak-moment-2014.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2014,
+          "title": "Druhý Stanley Cup",
+          "description": "Los Angeles znovu na vrcholu",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "crown"
+        }
       }
     ],
     "MTL": [
       {
         "year": 1993,
         "captain": "Guy Carbonneau",
-        "path": "assets/legacy/mtl-1993.svg",
+        "path": "assets/legacy/mtl-moment-1993.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 1993,
+          "title": "Čtyřiadvacátý Stanley Cup",
+          "description": "Historická sbírka Canadiens",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "banners"
+        }
       }
     ],
     "NJD": [
       {
         "year": 2003,
         "captain": "Scott Stevens",
-        "path": "assets/legacy/njd-2003.svg",
+        "path": "assets/legacy/njd-moment-2003.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2003,
+          "title": "Třetí Stanley Cup Devils",
+          "description": "Tituly 1995, 2000 a 2003",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "devil"
+        }
       }
     ],
     "NYI": [
       {
         "year": 1983,
         "captain": "Denis Potvin",
-        "path": "assets/legacy/nyi-1983.svg",
+        "path": "assets/legacy/nyi-moment-1983.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 1983,
+          "title": "Čtvrtý titul v řadě",
+          "description": "Dynastie Islanders 1980–1983",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "island"
+        }
       }
     ],
     "NYR": [
       {
         "year": 1994,
         "captain": "Mark Messier",
-        "path": "assets/legacy/nyr-1994.svg",
+        "path": "assets/legacy/nyr-moment-1994.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 1994,
+          "title": "Stanley Cup po 54 letech",
+          "description": "Vítězství v sedmém zápase finále",
+          "source": "https://www.nhl.com/news/nhl-stanley-cup-final-game-7-history-307799358",
+          "motif": "ny"
+        }
       }
     ],
     "PHI": [
       {
         "year": 1975,
         "captain": "Bobby Clarke",
-        "path": "assets/legacy/phi-1975.svg",
+        "path": "assets/legacy/phi-moment-1975.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 1975,
+          "title": "Druhý titul v řadě",
+          "description": "Vítězné roky 1974 a 1975",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "flyer"
+        }
       }
     ],
     "PIT": [
       {
         "year": 2017,
         "captain": "Sidney Crosby",
-        "path": "assets/legacy/pit-2017.svg",
+        "path": "assets/legacy/pit-moment-2017.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2017,
+          "title": "Obhajoba Stanley Cupu",
+          "description": "Dva tituly za sebou v letech 2016 a 2017",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "bridge"
+        }
       }
     ],
     "STL": [
       {
         "year": 2019,
         "captain": "Alex Pietrangelo",
-        "path": "assets/legacy/stl-2019.svg",
+        "path": "assets/legacy/stl-moment-2019.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2019,
+          "title": "První Stanley Cup Blues",
+          "description": "Výhra v sedmém zápase finále v Bostonu",
+          "source": "https://www.nhl.com/news/nhl-stanley-cup-final-game-7-history-307799358",
+          "motif": "blues"
+        }
       }
     ],
     "TBL": [
       {
         "year": 2021,
         "captain": "Steven Stamkos",
-        "path": "assets/legacy/tbl-2021.svg",
+        "path": "assets/legacy/tbl-moment-2021.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2021,
+          "title": "Obhajoba Stanley Cupu",
+          "description": "Triumfy 2020 a 2021",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "bolt"
+        }
       }
     ],
     "TOR": [
       {
         "year": 1967,
         "captain": "George Armstrong",
-        "path": "assets/legacy/tor-1967.svg",
+        "path": "assets/legacy/tor-moment-1967.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 1967,
+          "title": "Třináctý Stanley Cup",
+          "description": "Vítězství Maple Leafs v roce 1967",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "leaf"
+        }
       }
     ],
     "VGK": [
       {
         "year": 2023,
         "captain": "Mark Stone",
-        "path": "assets/legacy/vgk-2023.svg",
+        "path": "assets/legacy/vgk-moment-2023.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2023,
+          "title": "První Stanley Cup",
+          "description": "Zlatí rytíři slaví svůj první titul",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "knight"
+        }
       }
     ],
     "WSH": [
       {
         "year": 2018,
         "captain": "Alex Ovechkin",
-        "path": "assets/legacy/wsh-2018.svg",
+        "path": "assets/legacy/wsh-moment-2018.svg",
         "source": "https://records.nhl.com/awards/stanley-cup/winners",
-        "kind": "vector"
+        "kind": "vector",
+        "moment": {
+          "year": 2018,
+          "title": "První Stanley Cup Capitals",
+          "description": "Washington konečně slaví svůj první titul",
+          "source": "https://www.nhl.com/news/topic/nhl-awards/nhl-stanley-cup-champions-winners-complete-list-287705398",
+          "motif": "capital"
+        }
       }
     ]
   },
@@ -1466,44 +1620,114 @@
   },
   "franchiseArt": {
     "BUF": {
-      "path": "assets/legacy/buf-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/buf-moment-1994.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 1994,
+        "title": "Dominik Hašek: 70 zákroků",
+        "description": "Čisté konto proti New Jersey v maratonu play-off",
+        "source": "https://www.nhl.com/sabres/news/buffalo-sabres-dominik-hasek-dave-hannan-four-overtime-316252590",
+        "motif": "save"
+      }
     },
     "CBJ": {
-      "path": "assets/legacy/cbj-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/cbj-moment-2019.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 2019,
+        "title": "První vyhraná série play-off",
+        "description": "Columbus vyřadil Tampu Bay 4:0 na zápasy",
+        "source": "https://www.nhl.com/news/tampa-bay-lightning-columbus-blue-jackets-game-4-recap-306819236",
+        "motif": "sweep"
+      }
     },
     "MIN": {
-      "path": "assets/legacy/min-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/min-moment-2003.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 2003,
+        "title": "Dva obraty z 1:3",
+        "description": "Wild otočili série proti Coloradu i Vancouveru",
+        "source": "https://www.nhl.com/wild/news/then-and-now-112617-293241252",
+        "motif": "wild"
+      }
     },
     "NSH": {
-      "path": "assets/legacy/nsh-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/nsh-moment-2017.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 2017,
+        "title": "První postup do finále",
+        "description": "Predators vyřadili Anaheim v šesti zápasech",
+        "source": "https://www.nhl.com/news/nashville-predators-anaheim-ducks-game-6-recap-289568254",
+        "motif": "music"
+      }
     },
     "OTT": {
-      "path": "assets/legacy/ott-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/ott-moment-2007.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 2007,
+        "title": "Alfredssonův gól v prodloužení",
+        "description": "Rozhodující gól proti Buffalu a postup do finále",
+        "source": "https://www.nhl.com/senators/news/top-25-moments-of-the-last-25-years-ian-mendes",
+        "motif": "ot"
+      }
     },
     "SEA": {
-      "path": "assets/legacy/sea-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/sea-moment-2023.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 2023,
+        "title": "První vítězná série play-off",
+        "description": "Seattle vyřadil obhájce titulu Colorado v sedmi zápasech",
+        "source": "https://www.nhl.com/news/nhl-year-in-review-top-moments-of-2023",
+        "motif": "wave"
+      }
     },
     "SJS": {
-      "path": "assets/legacy/sjs-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/sjs-moment-2016.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 2016,
+        "title": "První postup do finále",
+        "description": "Sharks porazili St. Louis v šestém zápase série",
+        "source": "https://www.nhl.com/news/sharks-beat-blues-reach-first-stanley-cup-final-280806204",
+        "motif": "shark"
+      }
     },
     "UTA": {
-      "path": "assets/legacy/uta-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/uta-moment-2024.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 2024,
+        "title": "První zápas, první výhra",
+        "description": "Utah Hockey Club porazil Chicago 5:2",
+        "source": "https://www.nhl.com/news/utah-hockey-club-wins-first-game-in-franchise-history",
+        "motif": "utah"
+      }
     },
     "VAN": {
-      "path": "assets/legacy/van-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/van-moment-1994.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 1994,
+        "title": "Pavel Bure: rozhodující únik",
+        "description": "Gól ve druhém prodloužení sedmého zápasu proti Calgary",
+        "source": "https://www.nhl.com/news/vancouver-canucks-game-7-history",
+        "motif": "breakaway"
+      }
     },
     "WPG": {
-      "path": "assets/legacy/wpg-heritage.svg",
-      "kind": "vector"
+      "path": "assets/legacy/wpg-moment-2018.svg",
+      "kind": "vector",
+      "moment": {
+        "year": 2018,
+        "title": "První konferenční finále",
+        "description": "Jets vyhráli sedmý zápas v Nashvillu 5:1",
+        "source": "https://www.nhl.com/jets/news/jets-eliminate-predators-with-game-7-win-in-nashville-298561824",
+        "motif": "jet"
+      }
     }
   }
 }

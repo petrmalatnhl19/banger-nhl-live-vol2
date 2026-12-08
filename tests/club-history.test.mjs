@@ -69,7 +69,7 @@ test('Franchise Legacy covers all ten non-champions without invented titles or t
  assert.ok(start>=0&&end>start);
  const pathStart=source.indexOf('function legacyArtPath('),pathEnd=source.indexOf('function arenaRetiredArt(',pathStart);
  assert.ok(pathStart>=0&&pathEnd>pathStart);
- const render=runInNewContext(source.slice(pathStart,pathEnd)+source.slice(start,end)+';arenaFranchiseLegacy',{esc:String,logo:code=>'<img data-club="'+code+'">',historyPortrait:id=>'<img data-player="'+id+'">' });
+ const render=runInNewContext(source.slice(pathStart,pathEnd)+source.slice(start,end)+';arenaFranchiseLegacy',{esc:String,logo:code=>'<img data-club="'+code+'">',historyPortrait:id=>'<img data-player="'+id+'">',historyLink:()=>'' });
  const codes=Object.keys(h.cups).filter(k=>h.cups[k].length===0);
  assert.equal(codes.length,10);
  for(const code of Object.keys(h.cups)){
@@ -90,7 +90,7 @@ test('Champions Legacy covers every winning club with matching latest title and 
  assert.ok(start>=0&&end>start);
  const pathStart=source.indexOf('function legacyArtPath('),pathEnd=source.indexOf('function arenaRetiredArt(',pathStart);
  assert.ok(pathStart>=0&&pathEnd>pathStart);
- const render=runInNewContext(source.slice(pathStart,pathEnd)+source.slice(start,end)+';arenaChampionArt',{esc:String,logo:code=>'<img data-club="'+code+'">'});
+ const render=runInNewContext(source.slice(pathStart,pathEnd)+source.slice(start,end)+';arenaChampionArt',{esc:String,logo:code=>'<img data-club="'+code+'">',historyLink:()=>''});
  const codes=Object.keys(h.cups).filter(k=>h.cups[k].length);
  assert.equal(codes.length,22);assert.equal(Object.keys(h.championCaptains).length,22);
  for(const [code,years] of Object.entries(h.cups)){
@@ -168,4 +168,19 @@ test('BANGER Hall of Fame renders all 32 clubs from real career leaders without 
  assert.equal(dal.split('>Mike Modano<').length-1,1);
  assert.ok(dal.includes('Joe Nieuwendyk'));assert.ok(dal.includes('Ed Belfour'));
  assert.equal(render('XXX',{},null),'');
+});
+
+test('all 32 teams have an individual historical moment and 31 distinct new local illustrations',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const h=JSON.parse(await readFile(new URL('../data/club-history.json',import.meta.url),'utf8'));
+ const motifs=new Set(),paths=new Set(),artwork=new Set();
+ for(const [code,years] of Object.entries(h.cups)){
+  const a=years.length?h.championsArt[code][0]:h.franchiseArt[code],m=a.moment;
+  assert.ok(m&&m.title&&m.description&&Number.isInteger(m.year)&&m.source.startsWith('https://'),code);
+  assert.ok(!motifs.has(m.motif));motifs.add(m.motif);assert.ok(!paths.has(a.path));paths.add(a.path);
+  if(years.length)assert.equal(m.year,Math.max(...years));
+  const bytes=await readFile(new URL('../'+a.path,import.meta.url));
+  if(code!=='DAL'){const svg=bytes.toString('utf8');assert.ok(svg.includes(code+' / BANGER LEGACY'));assert.ok(svg.includes('HISTORICAL ART'));assert.ok(!artwork.has(svg));artwork.add(svg)}
+ }
+ assert.equal(motifs.size,32);assert.equal(paths.size,32);assert.equal(artwork.size,31);
 });

@@ -3,6 +3,7 @@ import {pathToFileURL} from 'node:url';
 const BASE='https://records.nhl.com/site/api/';
 export const skaterMetrics=['points','goals','assists','gamesPlayed'];
 export const goalieMetrics=['wins','shutouts','gamesPlayed'];
+export const goalieResource='goalie-career-totals-by-franchise';
 const name=p=>[p.firstName,p.lastName].filter(x=>typeof x==='string'&&x.trim()).join(' ').trim()||p.skaterFullName||p.goalieFullName||'';
 const val=(p,k)=>p[k]??(k==='gamesPlayed'?p.games:undefined);
 const decode=s=>s.replace(/&(?:nbsp|ndash|mdash|amp|apos|quot|lt|gt|rsquo|lsquo|#39|#160|#8211|#8212);/gi,m=>({'&nbsp;':' ','&ndash;':'–','&mdash;':'—','&amp;':'&','&apos;':"'",'&rsquo;':'’','&lsquo;':'‘','&quot;':'"','&lt;':'<','&gt;':'>','&#39;':"'",'&#160;':' ','&#8211;':'–','&#8212;':'—'}[m.toLowerCase()]||m)).replace(/\s+/g,' ').trim();
@@ -29,13 +30,13 @@ export function normalizeRows(rows,franchiseId,metrics){
  return Object.fromEntries(metrics.map(k=>[k,normalized.slice().sort((a,b)=>b[k]-a[k]||a.id-b.id).slice(0,10).map(p=>({id:p.id,name:p.name,value:p[k]}))]));
 }
 export async function collect(seed,previous={},fetcher=fetch,now=new Date(),pause=ms=>new Promise(resolve=>setTimeout(resolve,ms))){
- const codes=Object.keys(seed.cups),clubs={...previous.clubs},errors=[];let limited=false,careerRequests=0,goalieRejected=false;
+ const codes=Object.keys(seed.cups),clubs={...previous.clubs},errors=[];let limited=false,careerRequests=0,goalieRejected=null;
  async function page(resource,params={}){
   const q=new URLSearchParams(Object.entries(params).map(([k,v])=>[k,String(v)]));
   if(limited)throw Error('Deferred: upstream HTTP 429');
-  if(resource.includes('career')||resource==='franchise-goalie-records'){if(careerRequests>=20)throw Error('Deferred: historical request budget');careerRequests++;await pause(1200)}
+  if(resource.includes('career')){if(careerRequests>=20)throw Error('Deferred: historical request budget');careerRequests++;await pause(1200)}
   const response=await fetcher(BASE+resource+(q.size?'?'+q:''),{signal:AbortSignal.timeout(25000),headers:{Accept:'application/json'}});
-  if(!response.ok){if(response.status===429)limited=true;if(resource==='franchise-goalie-records'&&response.status===400)goalieRejected=true;throw Error(resource+' HTTP '+response.status)}
+  if(!response.ok){if(response.status===429)limited=true;if(resource===goalieResource&&[400,404].includes(response.status))goalieRejected=response.status;throw Error(resource+' HTTP '+response.status)}
   const p=await response.json();if(!Array.isArray(p.data)||!Number.isInteger(p.total)||p.total<0)throw Error('Invalid '+resource+' payload');return p;
  }
  const [franchises,details]=await Promise.all([page('franchise'),page('franchise-detail')]);
@@ -56,15 +57,27 @@ export async function collect(seed,previous={},fetcher=fetch,now=new Date(),paus
  const stamp=now.toISOString();
  // Each category retains its previous validated value on an independent source failure.
  const recent=(c,key)=>c?.[key]!==undefined&&Number.isFinite(Date.parse(c[key+'UpdatedAt']))&&now-Date.parse(c[key+'UpdatedAt'])<30*86400000;
- active.sort((a,b)=>Number(recent(clubs[a.teamAbbrev],'skaters'))-Number(recent(clubs[b.teamAbbrev],'skaters'))||a.id-b.id);
+ // Separate category passes: unavailable goalie feeds must not exhaust the skater budget.
+ const ordered=key=>active.slice().sort((a,b)=>{
+  const left=clubs[a.teamAbbrev],right=clubs[b.teamAbbrev];
+  const age=c=>c?.[key]&&Number.isFinite(Date.parse(c[key+'UpdatedAt']))?Date.parse(c[key+'UpdatedAt']):-Infinity;
+  return (age(left)<age(right)?-1:age(left)>age(right)?1:0)||a.id-b.id;
+ });
+ async function save(code,key,task){const c=clubs[code];try{c[key]=await task();c[key+'UpdatedAt']=stamp}catch(e){errors.push(code+' '+key+': '+e.message)}}
  for(const f of active){
   const code=f.teamAbbrev,id=f.id,prior=clubs[code];
-  const c=prior?.franchiseId===id?{...prior}:{franchiseId:id};
-  async function save(key,task){try{c[key]=await task();c[key+'UpdatedAt']=stamp}catch(e){errors.push(code+' '+key+': '+e.message)}}
-  await save('retired',async()=>{const d=details.data.find(x=>x.id===id&&x.teamAbbrev===code&&x.active===true);if(!d)throw Error('Missing active franchise detail');return retiredNumbers(d.retiredNumbersSummary)});
-  if(!recent(c,'goalies')){if(goalieRejected)errors.push(code+' goalies: deferred after upstream HTTP 400');else await save('goalies',async()=>{const rows=await career('franchise-goalie-records',id,true);if(rows.some(p=>p.gameTypeId!==2))throw Error('Missing explicit regular-season identity');return normalizeRows(rows,id,goalieMetrics)})}
-  if(!recent(c,'skaters'))await save('skaters',async()=>normalizeRows(await career('skater-career-scoring-regular-season',id),id,skaterMetrics));
-  clubs[code]=c;
+  clubs[code]=prior?.franchiseId===id?{...prior}:{franchiseId:id};
+  await save(code,'retired',async()=>{const d=details.data.find(x=>x.id===id&&x.teamAbbrev===code&&x.active===true);if(!d)throw Error('Missing active franchise detail');return retiredNumbers(d.retiredNumbersSummary)});
+ }
+ for(const f of ordered('skaters')){
+  const code=f.teamAbbrev;
+  if(!recent(clubs[code],'skaters'))await save(code,'skaters',async()=>normalizeRows(await career('skater-career-scoring-regular-season',f.id),f.id,skaterMetrics));
+ }
+ for(const f of ordered('goalies')){
+  const code=f.teamAbbrev;
+  if(recent(clubs[code],'goalies'))continue;
+  if(goalieRejected){errors.push(code+' goalies: deferred after upstream HTTP '+goalieRejected);continue}
+  await save(code,'goalies',async()=>{const rows=await career(goalieResource,f.id,true);if(rows.some(p=>p.gameTypeId!==2))throw Error('Missing explicit regular-season identity');return normalizeRows(rows,f.id,goalieMetrics)});
  }
  return {schema:1,checkedAt:stamp,source:BASE,clubs:Object.fromEntries(codes.map(code=>[code,clubs[code]])),errors};
 }

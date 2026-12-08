@@ -9,4 +9,25 @@ test('failed category preserves prior data and successful retirement is updated'
 test('honored numbers and source footnotes are not separate retired jerseys',()=>{const r=retiredNumbers('<ul><li>3 – Al Hamilton (1972-80)*</li><li>* Includes time with WHA’s Edmonton Oilers</li></ul><p><strong>Honored Numbers</strong></p><ul><li>9 – Other</li></ul>');assert.equal(r.length,1);assert.equal(r[0].name,'Al Hamilton')});
 test('stop further requests after 429',async()=>{let calls=0;const fetcher=async url=>{calls++;const path=new URL(url).pathname.split('/').pop();const data=path==='franchise'?[{id:15,teamAbbrev:'DAL',lastSeasonId:null},{id:25,teamAbbrev:'EDM',lastSeasonId:null}]:path==='franchise-detail'?[{id:15,teamAbbrev:'DAL',active:true,retiredNumbersSummary:'<li>9 – Mike Modano</li>'},{id:25,teamAbbrev:'EDM',active:true,retiredNumbersSummary:'<li>99 – Wayne Gretzky</li>'}]:null;return data?{ok:true,json:async()=>({data,total:data.length})}:{ok:false,status:429}};const d=await collect({cups:{DAL:[1999],EDM:[1984]}},{},fetcher,new Date('2026-12-08'),async()=>{});assert.equal(calls,3);assert.equal(d.clubs.EDM.retired[0].number,99)});
 
-test('new goalie source requests only franchise regular season and publishes validated totals',async()=>{const seen=[];const fetcher=async url=>{const u=new URL(url),path=u.pathname.split('/').pop();seen.push([path,u.searchParams.get('cayenneExp')]);let data;if(path==='franchise')data=[{id:15,teamAbbrev:'DAL',lastSeasonId:null}];else if(path==='franchise-detail')data=[{id:15,teamAbbrev:'DAL',active:true,retiredNumbersSummary:'<li>9 – Mike Modano</li>'}];else if(path==='franchise-goalie-records')data=[{franchiseId:15,gameTypeId:2,playerId:99,firstName:'Test',lastName:'Goalie',gamesPlayed:100,wins:50,shutouts:4}];else data=[row(1,1)];return {ok:true,json:async()=>({data,total:data.length})}};const d=await collect({cups:{DAL:[1999]}},{},fetcher,new Date(),async()=>{});assert.equal(d.clubs.DAL.goalies.wins[0].value,50);assert.ok(seen.some(([path,filter])=>path==='franchise-goalie-records'&&filter==='franchiseId=15 and gameTypeId=2'));assert.equal(d.errors.length,0)});
+test('new goalie source requests only franchise regular season and publishes validated totals',async()=>{const seen=[];const fetcher=async url=>{const u=new URL(url),path=u.pathname.split('/').pop();seen.push([path,u.searchParams.get('cayenneExp')]);let data;if(path==='franchise')data=[{id:15,teamAbbrev:'DAL',lastSeasonId:null}];else if(path==='franchise-detail')data=[{id:15,teamAbbrev:'DAL',active:true,retiredNumbersSummary:'<li>9 – Mike Modano</li>'}];else if(path==='goalie-career-totals-by-franchise')data=[{franchiseId:15,gameTypeId:2,playerId:99,firstName:'Test',lastName:'Goalie',gamesPlayed:100,wins:50,shutouts:4}];else data=[row(1,1)];return {ok:true,json:async()=>({data,total:data.length})}};const d=await collect({cups:{DAL:[1999]}},{},fetcher,new Date(),async()=>{});assert.equal(d.clubs.DAL.goalies.wins[0].value,50);assert.ok(seen.some(([path,filter])=>path==='goalie-career-totals-by-franchise'&&filter==='franchiseId=15 and gameTypeId=2'));assert.equal(d.errors.length,0)});
+
+test('unavailable goalie endpoint is attempted only once and cannot block skater records',async()=>{
+ const calls=[];const franchises=[{id:15,teamAbbrev:'DAL',lastSeasonId:null},{id:25,teamAbbrev:'EDM',lastSeasonId:null}];
+ const fetcher=async url=>{
+  const u=new URL(url),path=u.pathname.split('/').pop();calls.push(path);
+  if(path==='goalie-career-totals-by-franchise')return {ok:false,status:404};
+  const data=path==='franchise'?franchises:path==='franchise-detail'?franchises.map(f=>({...f,active:true,retiredNumbersSummary:'<li>9 – Test</li>'})):[row(1,1,Number(u.searchParams.get('cayenneExp').split('=')[1]))];
+  return {ok:true,json:async()=>({data,total:data.length})};
+ };
+ const d=await collect({cups:{DAL:[1999],EDM:[1984]}},{},fetcher,new Date('2026-12-08'),async()=>{});
+ assert.equal(d.clubs.DAL.skaters.points.length,1);assert.equal(d.clubs.EDM.skaters.points.length,1);
+ assert.equal(calls.filter(p=>p==='goalie-career-totals-by-franchise').length,1);
+ assert.ok(calls.lastIndexOf('skater-career-scoring-regular-season')<calls.indexOf('goalie-career-totals-by-franchise'));
+ assert.equal(d.errors.length,2);assert.ok(d.errors.some(e=>e.includes('deferred after upstream HTTP 404')));
+});
+test('goalie feed without explicit regular-season identity preserves prior data',async()=>{
+ const prior={clubs:{DAL:{franchiseId:15,goalies:{wins:[{id:3,name:'Previous',value:50}]},goaliesUpdatedAt:'2026-01-01'}}};
+ const fetcher=async url=>{const path=new URL(url).pathname.split('/').pop();const data=path==='franchise'?[{id:15,teamAbbrev:'DAL',lastSeasonId:null}]:path==='franchise-detail'?[{id:15,teamAbbrev:'DAL',active:true,retiredNumbersSummary:'<li>9 – Test</li>'}]:path==='goalie-career-totals-by-franchise'?[{franchiseId:15,playerId:99,firstName:'Test',lastName:'Goalie',gamesPlayed:100,wins:50,shutouts:4}]:[row(1,1)];return {ok:true,json:async()=>({data,total:data.length})}};
+ const d=await collect({cups:{DAL:[1999]}},prior,fetcher,new Date('2026-12-08'),async()=>{});
+ assert.deepEqual(d.clubs.DAL.goalies,prior.clubs.DAL.goalies);assert.equal(d.clubs.DAL.goaliesUpdatedAt,'2026-01-01');assert.ok(d.errors.some(e=>e.includes('Missing explicit regular-season identity')));
+});

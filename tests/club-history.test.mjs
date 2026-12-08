@@ -180,7 +180,34 @@ test('all 32 teams have an individual historical moment and 31 distinct new loca
   assert.ok(!motifs.has(m.motif));motifs.add(m.motif);assert.ok(!paths.has(a.path));paths.add(a.path);
   if(years.length)assert.equal(m.year,Math.max(...years));
   const bytes=await readFile(new URL('../'+a.path,import.meta.url));
-  if(code!=='DAL'){const svg=bytes.toString('utf8');assert.ok(svg.includes(code+' / BANGER LEGACY'));assert.ok(svg.includes('HISTORICAL ART'));assert.ok(!artwork.has(svg));artwork.add(svg)}
+  if(code!=='DAL'){
+   const identity=bytes.toString('base64');assert.ok(!artwork.has(identity));artwork.add(identity);
+   if(a.kind==='vector'){const svg=bytes.toString('utf8');assert.ok(svg.includes(code+' / BANGER LEGACY'));assert.ok(svg.includes('HISTORICAL ART'))}
+   else{const {validateWebp}=await import('../scripts/promote-legacy-art.mjs');validateWebp(bytes);assert.equal(a.fallbackPath,'assets/legacy/'+code.toLowerCase()+'-moment-'+m.year+'.svg');await readFile(new URL('../'+a.fallbackPath,import.meta.url))}
+  }
  }
  assert.equal(motifs.size,32);assert.equal(paths.size,32);assert.equal(artwork.size,31);
+});
+
+test('local painting importer is idempotent and preserves historical moment metadata',async()=>{
+ const {mkdtemp,mkdir,readFile,writeFile,rm}=await import('node:fs/promises');
+ const {tmpdir}=await import('node:os');const {join}=await import('node:path');
+ const {promote,validateWebp}=await import('../scripts/promote-legacy-art.mjs');
+ const root=await mkdtemp(join(tmpdir(),'banger-art-'));
+ try{
+  await mkdir(join(root,'assets/legacy'),{recursive:true});await mkdir(join(root,'data'));
+  const a={path:'assets/legacy/buf-moment-1994.svg',kind:'vector',moment:{year:1994,title:'Moment',description:'Original facts'}};
+  const h={cups:{BUF:[]},franchiseArt:{BUF:a}};const manifest=join(root,'data/club-history.json');
+  await writeFile(manifest,JSON.stringify(h));await writeFile(join(root,a.path),'<svg/>');
+  assert.deepEqual(await promote(root),[]);
+  // Synthetic WebP frame header fixture; verifies header gate, not pixel decoding.
+  const b=Buffer.alloc(30);b.write('RIFF',0);b.writeUInt32LE(22,4);b.write('WEBPVP8 ',8);b.writeUInt32LE(10,16);b[23]=0x9d;b[24]=1;b[25]=0x2a;b.writeUInt16LE(900,26);b.writeUInt16LE(507,28);
+  assert.deepEqual(validateWebp(b),{width:900,height:507,bytes:30});
+  const premium=join(root,'assets/legacy/buf-moment-1994.webp');await writeFile(premium,b);
+  assert.deepEqual(await promote(root),['BUF promoted']);assert.deepEqual(await promote(root),[]);
+  const actual=JSON.parse(await readFile(manifest,'utf8')).franchiseArt.BUF;
+  assert.equal(actual.kind,'ai');assert.equal(actual.fallbackPath,a.path);assert.deepEqual(actual.moment,a.moment);
+  const wrong=Buffer.from(b);wrong.writeUInt16LE(800,26);assert.throws(()=>validateWebp(wrong));
+  await rm(premium);assert.deepEqual(await promote(root),['BUF restored']);
+ }finally{await rm(root,{recursive:true,force:true})}
 });

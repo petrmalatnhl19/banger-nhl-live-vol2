@@ -1126,6 +1126,195 @@
         "path": "assets/legacy/dal-1999.webp",
         "source": "https://records.nhl.com/playoff-summary/stanley-cup-winner?season=19981999"
       }
+    ],
+    "ANA": [
+      {
+        "year": 2007,
+        "captain": "Scott Niedermayer",
+        "path": "assets/legacy/ana-2007.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "BOS": [
+      {
+        "year": 2011,
+        "captain": "Zdeno Chára",
+        "path": "assets/legacy/bos-2011.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "CAR": [
+      {
+        "year": 2026,
+        "captain": "Jordan Staal",
+        "path": "assets/legacy/car-2026.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "CGY": [
+      {
+        "year": 1989,
+        "captain": "Lanny McDonald · Jim Peplinski",
+        "path": "assets/legacy/cgy-1989.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "CHI": [
+      {
+        "year": 2015,
+        "captain": "Jonathan Toews",
+        "path": "assets/legacy/chi-2015.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "COL": [
+      {
+        "year": 2022,
+        "captain": "Gabriel Landeskog",
+        "path": "assets/legacy/col-2022.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "DET": [
+      {
+        "year": 2008,
+        "captain": "Nicklas Lidström",
+        "path": "assets/legacy/det-2008.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "EDM": [
+      {
+        "year": 1990,
+        "captain": "Mark Messier",
+        "path": "assets/legacy/edm-1990.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "FLA": [
+      {
+        "year": 2025,
+        "captain": "Aleksander Barkov",
+        "path": "assets/legacy/fla-2025.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "LAK": [
+      {
+        "year": 2014,
+        "captain": "Dustin Brown",
+        "path": "assets/legacy/lak-2014.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "MTL": [
+      {
+        "year": 1993,
+        "captain": "Guy Carbonneau",
+        "path": "assets/legacy/mtl-1993.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "NJD": [
+      {
+        "year": 2003,
+        "captain": "Scott Stevens",
+        "path": "assets/legacy/njd-2003.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "NYI": [
+      {
+        "year": 1983,
+        "captain": "Denis Potvin",
+        "path": "assets/legacy/nyi-1983.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "NYR": [
+      {
+        "year": 1994,
+        "captain": "Mark Messier",
+        "path": "assets/legacy/nyr-1994.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "PHI": [
+      {
+        "year": 1975,
+        "captain": "Bobby Clarke",
+        "path": "assets/legacy/phi-1975.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "PIT": [
+      {
+        "year": 2017,
+        "captain": "Sidney Crosby",
+        "path": "assets/legacy/pit-2017.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "STL": [
+      {
+        "year": 2019,
+        "captain": "Alex Pietrangelo",
+        "path": "assets/legacy/stl-2019.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "TBL": [
+      {
+        "year": 2021,
+        "captain": "Steven Stamkos",
+        "path": "assets/legacy/tbl-2021.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "TOR": [
+      {
+        "year": 1967,
+        "captain": "George Armstrong",
+        "path": "assets/legacy/tor-1967.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "VGK": [
+      {
+        "year": 2023,
+        "captain": "Mark Stone",
+        "path": "assets/legacy/vgk-2023.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
+    ],
+    "WSH": [
+      {
+        "year": 2018,
+        "captain": "Alex Ovechkin",
+        "path": "assets/legacy/wsh-2018.svg",
+        "source": "https://records.nhl.com/awards/stanley-cup/winners",
+        "kind": "vector"
+      }
     ]
   },
   "jerseyArt": {
@@ -1273,6 +1462,48 @@
       "year": 2018,
       "captain": "Alex Ovechkin",
       "source": "https://records.nhl.com/awards/stanley-cup/winners"
+    }
+  },
+  "franchiseArt": {
+    "BUF": {
+      "path": "assets/legacy/buf-heritage.svg",
+      "kind": "vector"
+    },
+    "CBJ": {
+      "path": "assets/legacy/cbj-heritage.svg",
+      "kind": "vector"
+    },
+    "MIN": {
+      "path": "assets/legacy/min-heritage.svg",
+      "kind": "vector"
+    },
+    "NSH": {
+      "path": "assets/legacy/nsh-heritage.svg",
+      "kind": "vector"
+    },
+    "OTT": {
+      "path": "assets/legacy/ott-heritage.svg",
+      "kind": "vector"
+    },
+    "SEA": {
+      "path": "assets/legacy/sea-heritage.svg",
+      "kind": "vector"
+    },
+    "SJS": {
+      "path": "assets/legacy/sjs-heritage.svg",
+      "kind": "vector"
+    },
+    "UTA": {
+      "path": "assets/legacy/uta-heritage.svg",
+      "kind": "vector"
+    },
+    "VAN": {
+      "path": "assets/legacy/van-heritage.svg",
+      "kind": "vector"
+    },
+    "WPG": {
+      "path": "assets/legacy/wpg-heritage.svg",
+      "kind": "vector"
     }
   }
 }

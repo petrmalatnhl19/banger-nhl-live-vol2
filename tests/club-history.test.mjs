@@ -98,7 +98,24 @@ test('Champions Legacy covers every winning club with matching latest title and 
   if(!years.length){assert.equal(out,'');continue}
   const record=h.championCaptains[code];assert.equal(record.year,Math.max(...years));assert.ok(record.captain);
   assert.match(out,/CHAMPIONS LEGACY/);assert.ok(out.includes(record.captain));
-  if(code==='DAL'){assert.match(out,/dal-1999.webp/);assert.match(out,/AI ilustrace/)}else assert.match(out,/Symbolická klubová grafika/);
+  if(code==='DAL'){assert.match(out,/dal-1999.webp/);assert.match(out,/AI ilustrace/)}else assert.match(out,/Vektorová ilustrace/);
  }
  assert.match(render('CGY',h,h.cups.CGY),/Spolukapitáni/);
+});
+
+test('all legacy vector artwork exists, is local and has the expected club assignment',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const h=JSON.parse(await readFile(new URL('../data/club-history.json',import.meta.url),'utf8'));
+ let count=0;
+ for(const [code,years] of Object.entries(h.cups)){
+  const art=years.length?h.championsArt?.[code]?.[0]:h.franchiseArt?.[code];
+  assert.ok(art,code);assert.ok(art.path.startsWith('assets/legacy/'+code.toLowerCase()+'-'));
+  if(code==='DAL')continue;
+  assert.equal(art.kind,'vector');assert.ok(art.path.endsWith('.svg'));
+  const svg=await readFile(new URL('../'+art.path,import.meta.url),'utf8');
+  assert.ok(svg.startsWith('<svg '));assert.ok(svg.includes('viewBox="0 0 900 507"'));assert.ok(svg.endsWith('</svg>'));
+  assert.ok(!svg.includes('<script'));assert.ok(!svg.includes('href='));
+  count++;
+ }
+ assert.equal(count,31);
 });

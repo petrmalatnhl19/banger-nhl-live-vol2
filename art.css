@@ -901,3 +901,32 @@ body{
 @media(min-width:700px){.club-arena-page .section{padding:14px}.club-arena-page .club-hero>.mini-logo{width:160px;height:160px}.club-arena-page .arena-metrics{grid-template-columns:repeat(5,minmax(0,1fr))}.club-arena-page .arena-player-grid .stat-podium-face{height:130px}.club-arena-page .arena-player-grid .stat-podium strong{font-size:15px}}
 @media(max-width:350px){.club-arena-page .club-hero>.mini-logo{width:100px;height:100px}.club-arena-page .arena-player-grid .stat-podium-face{height:68px}.club-arena-page .arena-player-grid .stat-podium strong{font-size:10px}}
 @media(forced-colors:active){.club-arena-page .club-hero,.club-arena-page .arena-metric,.club-arena-page .arena-actions button,.club-arena-page .arena-cup,.club-arena-page .arena-cup-years span,.club-arena-page .arena-award,.club-arena-page .arena-record-links .arena-history-link{background:Canvas;color:CanvasText;border:1px solid CanvasText;box-shadow:none}.club-arena-page .arena-metric strong,.club-arena-page .arena-cup strong,.club-arena-page .arena-cup span,.club-arena-page .arena-award-year{color:CanvasText}}
+
+/* ART 38R1 — centered club identity and compact independent arena views. */
+.club-arena-page .club-hero{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:12px 9px 10px;gap:4px;min-height:0;background:linear-gradient(180deg,color-mix(in srgb,var(--club) 28%,#071523),#071523b8 45%,#071523 98%),url('stadium-ice.webp') center/cover;overflow:hidden}
+.club-arena-page .club-hero>.mini-logo{width:135px;height:135px;max-width:65%;margin:0 auto;align-self:center;object-fit:contain;filter:none}
+.club-arena-page .club-hero h1,.club-arena-page .club-hero p,.club-arena-page .club-hero-overline{width:100%;text-align:center;align-self:center}
+.club-arena-page .club-hero-summary{align-self:stretch;width:100%;grid-template-columns:repeat(3,minmax(0,1fr))}
+.club-arena-page .arena-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.club-arena-page .arena-metric{min-height:48px}
+.club-arena-page .arena-metric[data-tone="win"] strong{color:#9fe4c3}
+.club-arena-page .arena-metric[data-tone="loss"] strong{color:#f4a8ae}
+.club-arena-page .arena-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border:1px solid #416e84;border-radius:10px;background:#0b2132;margin:8px 0 12px}
+.club-arena-page .arena-switch button{min-width:0;min-height:40px;padding:6px 3px;border:1px solid #416e84;border-radius:7px;background:#10293b;color:#b9dbe8;font-size:12px;font-weight:800;box-shadow:none}
+.club-arena-page .arena-switch button.active{border-color:#8ad0e2;background:linear-gradient(145deg,#24576b,#102f41);color:#f3fbff}
+.club-arena-page .arena-switch button:focus-visible{outline:2px solid #a6efff;outline-offset:1px}
+.club-arena-page .arena-cup-art{width:64px;height:98px;display:block}
+.club-arena-page .arena-cup-years{padding:9px 0 0;border-top:1px solid #927743}
+.club-arena-page .arena-cup-years span{position:relative}
+.club-arena-page .arena-cup-years span::before{content:'';position:absolute;top:-11px;left:50%;height:8px;width:1px;background:#927743}
+.club-arena-page .arena-record-holder{border:1px solid #568399;border-radius:10px;padding:9px;background:#10293b}
+.club-arena-page .arena-record-holder>strong{display:block;font-size:16px;color:#f4e0a6}
+.club-arena-page .arena-record-holder>small{display:block;font-size:10px;color:#b7d5e4;margin:3px 0 7px}
+.club-arena-page .arena-record-grid,.club-arena-page .arena-retired-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.club-arena-page .arena-record-grid>div,.club-arena-page .arena-retired{display:grid;justify-items:center;gap:3px;padding:7px 4px;background:#0a2031;border:1px solid #496f83;border-radius:8px;text-align:center}
+.club-arena-page .arena-record-grid b,.club-arena-page .arena-retired b{font-size:21px;color:#f5dc97;font-weight:900;font-variant-numeric:tabular-nums}
+.club-arena-page .arena-record-grid small,.club-arena-page .arena-retired span{font-size:11px;color:#d7eaf3;overflow-wrap:anywhere}
+.club-arena-page .arena-retired-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:700px){.club-arena-page .club-hero>.mini-logo{width:180px;height:180px}.club-arena-page .arena-metrics{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:350px){.club-arena-page .club-hero>.mini-logo{width:110px;height:110px}.club-arena-page .arena-metric small{font-size:9px}}
+@media(forced-colors:active){.club-arena-page .club-hero,.club-arena-page .arena-switch,.club-arena-page .arena-switch button,.club-arena-page .arena-record-holder,.club-arena-page .arena-record-grid>div,.club-arena-page .arena-retired{background:Canvas;color:CanvasText;border-color:CanvasText}.club-arena-page .arena-switch button.active{border-color:Highlight;color:Highlight}.club-arena-page .arena-metric[data-tone] strong,.club-arena-page .arena-record-grid b,.club-arena-page .arena-retired b{color:CanvasText}}

@@ -9,3 +9,5 @@ test('ID join and metrics',()=>{const d=make();assert.equal(d.skaters[0].hits,4)
 test('missing metrics rejected',()=>assert.throws(()=>make({...rt,blockedShots:null})));
 test('missing country rejected',()=>assert.throws(()=>make(rt,{playerId:1})));
 test('mismatched player IDs rejected',()=>assert.throws(()=>make({...rt,playerId:3})));
+
+test('official positions preserved and unknown remains null',()=>{assert.equal(normalize([{...a,positionCode:'D'}],[rt],[bio],[g],[gb],20262027).skaters[0].position,'D');assert.equal(make().skaters[0].position,null)});

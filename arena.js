@@ -109,29 +109,70 @@ async function seasonData(force=false){
  try{return await seasonPending}finally{seasonPending=null}
 }
 function statValue(v,k){if(!Number.isFinite(v))return '–';if(k==='timeOnIcePerGame'){const s=Math.round(v);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}return format(v,k)}
-function rankStats(rows,key,term='',cz=false){const q=term.toLocaleLowerCase('cs');return rows.filter(p=>(!cz||['CZE','CZ','CSK'].includes(p.country))&&Number.isFinite(p[key])&&(!q||(p.name+' '+p.team).toLocaleLowerCase('cs').includes(q))).sort((a,b)=>(key==='goalsAgainstAverage'?a[key]-b[key]:b[key]-a[key])||a.name.localeCompare(b.name,'cs'))}
+// ART 36R2: ID-based display names, official positions, league alignment fallback.
+const czechNames={8476292:'Ondřej Palát',8476881:'Tomáš Hertl',8477956:'David Pastrňák',8480039:'Martin Nečas',8482877:'Jaroslav Chmelař',8483460:'David Jiříček',8483468:'Jiří Kulich',8484790:'Adam Jiříček',8478435:'Dan Vladař',8480843:'Lukáš Dostál',8482487:'Jakub Dobeš'};
+const statName=p=>['CZE','CZ','CSK'].includes(p.country)&&Object.hasOwn(czechNames,p.id)?czechNames[p.id]:p.name;
+const foldStat=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('cs');
+let statPosition='all',teamGroup='league',rankDirection=null;
+const defaultDirection=k=>k==='goalsAgainstAverage'?'asc':'desc';
+const sortDirection=k=>rankDirection||defaultDirection(k);
+function rosterPositions(r){
+ const map=new Map();
+ for(const club of Object.values(r?.teams||{}))for(const [group,code] of [['forwards','F'],['defense','D']])for(const name of club[group]||[]){
+  const id=club.playerIds?.[name];if(Number.isInteger(id)){const prev=map.get(id);map.set(id,prev&&prev!==code?'?':code)}
+ }
+ return map;
+}
+function statPositionOf(p,positions){
+ if(p.position==='D')return 'D';
+ if(['C','L','R','LW','RW','F'].includes(p.position))return 'F';
+ return positions.get(p.id)||'?';
+}
+function rankStats(rows,key,term='',cz=false,position='all',positions=new Map(),direction=defaultDirection(key)){
+ const q=foldStat(term);
+ return rows.filter(p=>(!cz||['CZE','CZ','CSK'].includes(p.country))&&Number.isFinite(p[key])&&(position==='all'||statPositionOf(p,positions)===position)&&(!q||foldStat(statName(p)+' '+p.name+' '+p.team).includes(q))).sort((a,b)=>(direction==='asc'?a[key]-b[key]:b[key]-a[key])||statName(a).localeCompare(statName(b),'cs'));
+}
+// Verified league alignment for 2026/27: https://www.nhl.com/info/teams/
+// Prefer published NHL conference/division metadata when present.
+const leagueDivisions={Atlantic:['BOS','BUF','DET','FLA','MTL','OTT','TBL','TOR'],Metropolitan:['CAR','CBJ','NJD','NYI','NYR','PHI','PIT','WSH'],Central:['CHI','COL','DAL','MIN','NSH','STL','UTA','WPG'],Pacific:['ANA','CGY','EDM','LAK','SJS','SEA','VAN','VGK']};
+const divisionOf=t=>Object.hasOwn(leagueDivisions,t.division)?t.division:(currentSeason()===20262027?Object.keys(leagueDivisions).find(k=>leagueDivisions[k].includes(t.teamAbbrev)):null);
+const conferenceOf=t=>['Eastern','Western'].includes(t.conference)?t.conference:['Atlantic','Metropolitan'].includes(divisionOf(t))?'Eastern':['Central','Pacific'].includes(divisionOf(t))?'Western':null;
+function standingGroups(rows,group){
+ if(group==='league')return [['Celá NHL',rows]];
+ const groups=group==='conference'?[['Východní konference','Eastern'],['Západní konference','Western']]:[['Atlantická divize','Atlantic'],['Metropolitní divize','Metropolitan'],['Centrální divize','Central'],['Pacifická divize','Pacific']];
+ const key=group==='conference'?conferenceOf:divisionOf;
+ const result=groups.map(([label,code])=>[label,rows.filter(t=>key(t)===code).sort((a,b)=>{const k=group==='conference'?'conferenceRank':'divisionRank';return Number.isFinite(a[k])&&Number.isFinite(b[k])?a[k]-b[k]:0})]);
+ const unknown=rows.filter(t=>!groups.some(([,code])=>key(t)===code));if(unknown.length)result.push(['Nezařazené kluby',unknown]);return result;
+}
 function statPortrait(p,r){const team=String(p.team||'');if(Number.isInteger(p.id)&&/^[A-Z]{3}$/.test(team))return '<img class="stat-face" alt="" loading="lazy" decoding="async" src="https://assets.nhle.com/mugs/nhl/'+currentSeason()+'/'+esc(team)+'/'+p.id+'.png">';return headshot(p,r)}
 function stats(d,full=seasonStats,r=rosters){
  const modes=[['Hráči','players'],['Brankáři','goalies'],['Týmy / tabulka','standings'],['🇨🇿 Češi','czech']];
  const cz=stat==='czech'||stat==='czech-goalies',isGoalie=stat==='goalies'||stat==='czech-goalies',isTeams=stat==='standings';
  const keys=isTeams?[]:isGoalie?goalieKeys:skaterKeys;
- if(keys.length&&!keys.some(([k])=>k===rankBy))rankBy=keys[0][0];
- const active=keys.find(([k])=>k===rankBy),label=active?.[1]||'';
+ const positions=rosterPositions(r);
+ const positionFilter=isGoalie||isTeams?'all':statPosition;
+ const rankKeys=keys.length?[['gamesPlayed','Zápasy'],...keys]:[];
+ if(rankKeys.length&&!rankKeys.some(([k])=>k===rankBy)){rankBy=keys[0][0];rankDirection=null}
+ const active=rankKeys.find(([k])=>k===rankBy),label=active?.[1]||'';
  const controls='<div class="table-controls stats-modes">'+modes.map(([l,k])=>chip(l,'data-stat="'+k+'"',k===stat||k==='czech'&&cz)).join('')+'</div>'+
  (cz?'<div class="filters stats-country">'+chip('Hráči v poli','data-stat="czech"',!isGoalie)+chip('Brankáři','data-stat="czech-goalies"',isGoalie)+'</div>':'')+
- '<div class="control-line stats-controls">'+(keys.length?'<select id="rank-by" aria-label="Řadit">'+keys.map(([k,l])=>'<option value="'+k+'" '+(rankBy===k?'selected':'')+'>'+esc(l)+'</option>').join('')+'</select>':'')+'<input id="search" aria-label="Hledat hráče nebo tým" placeholder="Hledat…" value="'+esc(term)+'"><button data-search>Hledat</button></div>';
+ (!isGoalie&&!isTeams?'<div class="filters stats-position">'+[['Všichni','all'],['Útočníci','F'],['Obránci','D']].map(([l,k])=>chip(l,'data-stat-position="'+k+'"',statPosition===k)).join('')+'</div>':'')+
+ (isTeams?'<div class="filters stats-position">'+[['Liga','league'],['Konference','conference'],['Divize','division']].map(([l,k])=>chip(l,'data-team-group="'+k+'"',teamGroup===k)).join('')+'</div>':'')+
+ '<div class="control-line stats-controls">'+(keys.length?'<select id="rank-by" aria-label="Řadit">'+rankKeys.map(([k,l])=>'<option value="'+k+'" '+(rankBy===k?'selected':'')+'>'+esc(l)+'</option>').join('')+'</select>':'')+'<input id="search" aria-label="Hledat hráče nebo tým" placeholder="Hledat…" value="'+esc(term)+'"><button data-search>Hledat</button></div>';
  if(isTeams){
-  const rows=d.standings.filter(t=>!term||t.teamName.toLowerCase().includes(term.toLowerCase()));
-  return '<div class="stats-page">'+section('Statistiky NHL',controls+'<p class="section-sub">Tabulka NHL</p>')+table(['#','Klub','Z','V','P','PP','B','VG','IG'],rows.map((t,i)=>[i+1,t.teamName,t.gamesPlayed,t.wins,t.losses,t.otLosses,t.points,t.goalFor,t.goalAgainst]),rows.map(t=>t.teamAbbrev))+'</div>';
+  const groups=standingGroups(d.standings,teamGroup);
+  return '<div class="stats-page stats-teams">'+section('Statistiky NHL',controls+'<p class="section-sub">Tabulka NHL · '+(teamGroup==='league'?'liga':teamGroup==='conference'?'konference':'divize')+'</p>')+groups.map(([label,list])=>{const rows=list.map((t,i)=>({t,rank:i+1})).filter(({t})=>!term||foldStat(t.teamName+' '+t.teamAbbrev).includes(foldStat(term)));return section(label,rows.length?table(['#','Klub','Z','V','P','PP','B','VG','IG'],rows.map(({t,rank})=>[rank,t.teamName,t.gamesPlayed,t.wins,t.losses,t.otLosses,t.points,t.goalFor,t.goalAgainst]),rows.map(({t})=>t.teamAbbrev)):empty('Žádný klub v tomto výběru.'))}).join('')+'</div>';
  }
  const source=full?(isGoalie?full.goalies:full.skaters):cz?[]:leaderMap(isGoalie?d.goalies:d.skaters);
- const ranked=rankStats(source,rankBy,term,cz);
+ const ranked=rankStats(source,rankBy,term,cz,positionFilter,positions,sortDirection(rankBy));
+ const unknownPositions=!isGoalie&&source.filter(p=>(!cz||['CZE','CZ','CSK'].includes(p.country))&&statPositionOf(p,positions)==='?').length;
  const info=full?'Sezóna '+String(full.season).slice(0,4)+'/'+String(full.season).slice(4)+' · aktualizace '+new Date(full.updatedAt).toLocaleString('cs-CZ',{timeZone:'Europe/Prague'})+(cz?' · hráči narození v Česku dle NHL':''):'Rozšířený import zatím není dostupný · původní žebříčky';
- const podium=ranked.slice(0,3).map((p,i)=>'<article class="stat-podium" data-place="'+(i+1)+'" style="--club:'+color(p.team)+'"><div class="stat-podium-top"><b>'+(i+1)+'</b>'+(/^[A-Z]{3}$/.test(p.team)?logo(p.team):'')+'</div><div class="stat-podium-face">'+statPortrait(p,r)+'</div><strong>'+esc(p.name)+'</strong><span class="stat-podium-value">'+esc(statValue(p[rankBy],rankBy))+'</span><small>'+esc(label)+'</small></article>').join('');
+ const podium=ranked.slice(0,3).map((p,i)=>'<article class="stat-podium" data-place="'+(i+1)+'" style="--club:'+color(p.team)+'"><div class="stat-podium-top"><b>'+(i+1)+'</b>'+(/^[A-Z]{3}$/.test(p.team)?logo(p.team):'')+'</div><div class="stat-podium-face">'+statPortrait(p,r)+'</div><strong>'+esc(statName(p))+'</strong><span class="stat-podium-value">'+esc(statValue(p[rankBy],rankBy))+'</span><small>'+esc(label)+'</small></article>').join('');
  const shortLabels={points:'B',goals:'G',assists:'A',timeOnIcePerGame:'Čas/záp.',shots:'Střely',hits:'Hity',blockedShots:'Bloky',plusMinus:'+/-',wins:'V',savePctg:'Úsp. %',goalsAgainstAverage:'GAA',shutouts:'SO'};
- const cols=[['gamesPlayed','Z'],...keys.filter(([k])=>k===rankBy),...keys.filter(([k])=>k!==rankBy)];
- const tableHtml='<div class="table-wrap stat-results" tabindex="0" role="region" aria-label="Posuvná tabulka statistik"><table class="stats-table"><thead><tr><th scope="col">#</th><th scope="col">Hráč</th><th scope="col">Tým</th>'+cols.map(([k,l])=>'<th scope="col" title="'+esc(l)+'" '+(k===rankBy?'class="stat-active" aria-sort="'+(k==='goalsAgainstAverage'?'ascending':'descending')+'"':'')+'>'+esc(shortLabels[k]||l)+(k===rankBy?' ↓':'')+'</th>').join('')+'</tr></thead><tbody>'+ranked.slice(0,statsLimit).map((p,i)=>'<tr><td>'+(i+1)+'</td><td><span class="stat-person">'+statPortrait(p,r)+'<span>'+esc(p.name)+'</span></span></td><td><span class="stats-club">'+(/^[A-Z]{3}$/.test(p.team)?logo(p.team):'')+esc(p.team)+'</span></td>'+cols.map(([k])=>'<td'+(k===rankBy?' class="stat-active"':'')+'>'+esc(statValue(p[k],k))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
- return '<div class="stats-page'+(cz?' stats-czech':'')+'">'+section('Statistiky NHL',controls+'<p class="section-sub">'+esc(info)+'</p>')+(podium?'<div class="stat-podium-grid">'+podium+'</div>':'')+section('Pořadí · '+label,ranked.length?'<p class="stats-scroll-hint">Další sloupce posunem do strany ↔</p>'+tableHtml+(ranked.length>statsLimit?'<button class="stats-more" data-stats-more>Další hráči ('+Math.min(statsLimit,ranked.length)+' / '+ranked.length+')</button>':''):empty(full?'Žádní hráči v tomto výběru.':'Tato kategorie čeká na rozšířený import NHL.'))+'</div>';
+ const cols=rankBy==='gamesPlayed'?[['gamesPlayed','Z'],...keys]:[['gamesPlayed','Z'],...keys.filter(([k])=>k===rankBy),...keys.filter(([k])=>k!==rankBy)];
+ const header=([k,l])=>'<th scope="col" title="'+esc(l)+'" '+(k===rankBy?'class="stat-active" aria-sort="'+(sortDirection(k)==='asc'?'ascending':'descending')+'"':'')+'><button type="button" class="stat-sort" data-rank-sort="'+k+'" aria-label="Řadit: '+esc(l)+'">'+esc(shortLabels[k]||l)+(k===rankBy?(sortDirection(k)==='asc'?' ↑':' ↓'):'')+'</button></th>';
+ const tableHtml='<div class="table-wrap stat-results" tabindex="0" role="region" aria-label="Posuvná tabulka statistik"><table class="stats-table"><thead><tr><th scope="col">#</th><th scope="col">Hráč</th><th scope="col">Tým</th>'+cols.map(header).join('')+'</tr></thead><tbody>'+ranked.slice(0,statsLimit).map((p,i)=>'<tr style="--club:'+color(p.team)+'"><td>'+(i+1)+'</td><td><span class="stat-person">'+statPortrait(p,r)+'<span>'+esc(statName(p))+'</span></span></td><td><span class="stats-club">'+(/^[A-Z]{3}$/.test(p.team)?logo(p.team):'')+esc(p.team)+'</span></td>'+cols.map(([k])=>'<td'+(k===rankBy?' class="stat-active"':'')+'>'+esc(statValue(p[k],k))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+ return '<div class="stats-page'+(cz?' stats-czech':'')+'">'+section('Statistiky NHL',controls+'<p class="section-sub">'+esc(info)+(unknownPositions?' · pozice neznámá: '+unknownPositions:'')+'</p>')+(podium?'<div class="stat-podium-grid">'+podium+'</div>':'')+section('Pořadí · '+label,ranked.length?'<p class="stats-scroll-hint">Další sloupce posunem do strany ↔</p>'+tableHtml+(ranked.length>statsLimit?'<button class="stats-more" data-stats-more>Další hráči ('+Math.min(statsLimit,ranked.length)+' / '+ranked.length+')</button>':''):empty(full?'Žádní hráči v tomto výběru.':'Tato kategorie čeká na rozšířený import NHL.'))+'</div>';
 }
 
 async function arena(d){const r=await rosterData(),t=d.standings.find(t=>t.teamAbbrev===selected),all=Object.values(d.scores).flat().filter(g=>g.awayTeam.abbrev===selected||g.homeTeam.abbrev===selected),lastGame=all.filter(settled).sort((a,b)=>b.startTimeUTC.localeCompare(a.startTimeUTC))[0],next=all.filter(g=>!settled(g)).sort((a,b)=>a.startTimeUTC.localeCompare(b.startTimeUTC))[0],club=Object.values(r.teams||{}).find(t=>t.abbrev===selected);return `<div class="control-line"><label for="club">Klub</label><select id="club">${d.standings.slice().sort((a,b)=>a.teamName.localeCompare(b.teamName)).map(t=>`<option value="${esc(t.teamAbbrev)}" ${t.teamAbbrev===selected?'selected':''}>${esc(t.teamName)}</option>`).join('')}</select></div><div class="arena-hero" style="--club:${color(selected)}">${logo(selected)}<p>FAN ARENA · MŮJ TÝM</p><h1>${esc(t?.teamName||selected)}</h1><p>Klubová identita · NHL</p></div>${section('Poslední zápas',lastGame?fullGame(lastGame):empty('V uloženém období není poslední výsledek.'))}${section('Další zápas',next?fullGame(next):empty('V uloženém období není další zápas.'))}${section('Klubová tabulka',t?standing(t,d.standings.indexOf(t)):empty())}${section('Soupiska',club?rosterGroups(club):empty())}`}
@@ -231,8 +272,8 @@ function installSwipeNavigation(){
   },{passive:false});
 }
 installSwipeNavigation();
-document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-tab]');if(!b)return;const d=b.dataset;if(d.tab){e.preventDefault();nav(d.tab)}else if(d.refresh!==undefined)show(true);else if(d.gameDay){date=d.gameDay;filter='all';nav('games')}else if(d.date){date=d.date;filter='all';show()}else if(d.step){date=shift(date,Number(d.step));filter='all';show()}else if(d.filter){filter=d.filter;show()}else if(d.stat){stat=d.stat;term='';statsLimit=30;show()}else if(d.statsMore!==undefined){statsLimit+=30;show()}else if(d.search!==undefined){term=$('#search')?.value||'';statsLimit=30;show()}else if(d.lang){lang=d.lang;show()}});
-document.addEventListener('change',e=>{const t=e.target;if(t.id==='date'){date=t.value;filter='all';show()}else if(t.id==='rank-by'){rankBy=t.value;statsLimit=30;show()}else if(t.id==='club'){selected=t.value;try{localStorage.setItem('banger-vol2-team',selected)}catch{}setLogo();show()}});
+document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-tab]');if(!b)return;const d=b.dataset;if(d.tab){e.preventDefault();nav(d.tab)}else if(d.refresh!==undefined)show(true);else if(d.gameDay){date=d.gameDay;filter='all';nav('games')}else if(d.date){date=d.date;filter='all';show()}else if(d.step){date=shift(date,Number(d.step));filter='all';show()}else if(d.filter){filter=d.filter;show()}else if(d.stat){stat=d.stat;term='';statPosition='all';rankDirection=null;statsLimit=30;show()}else if(d.statPosition){statPosition=d.statPosition;statsLimit=30;show()}else if(d.teamGroup){teamGroup=d.teamGroup;show()}else if(d.rankSort){const k=d.rankSort;rankDirection=rankBy===k?(sortDirection(k)==='asc'?'desc':'asc'):defaultDirection(k);rankBy=k;statsLimit=30;show()}else if(d.statsMore!==undefined){statsLimit+=30;show()}else if(d.search!==undefined){term=$('#search')?.value||'';statsLimit=30;show()}else if(d.lang){lang=d.lang;show()}});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='date'){date=t.value;filter='all';show()}else if(t.id==='rank-by'){rankBy=t.value;rankDirection=null;statsLimit=30;show()}else if(t.id==='club'){selected=t.value;try{localStorage.setItem('banger-vol2-team',selected)}catch{}setLogo();show()}});
 document.addEventListener('load',e=>{if(e.target instanceof HTMLImageElement&&e.target.classList.contains('news-photo')&&e.target.naturalWidth>0)e.target.classList.add('news-photo-ready')},true);
 document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement&&e.target.classList.contains('news-photo'))e.target.remove()},true);
-document.addEventListener('keydown',e=>{if(e.target.id==='search'&&e.key==='Enter'){term=e.target.value;show()}});show();
+document.addEventListener('keydown',e=>{if(e.target.id==='search'&&e.key==='Enter'){term=e.target.value;statsLimit=30;show()}});show();

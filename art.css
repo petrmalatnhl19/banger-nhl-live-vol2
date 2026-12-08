@@ -719,3 +719,17 @@ body{
 @media(min-width:700px){.stat-podium-face{height:150px}.stat-podium-top .mini-logo{width:42px;height:42px}.stat-podium strong{font-size:16px}.stat-podium-value{font-size:30px}.stats-page .stats-table{font-size:13px}.stats-page .stat-person{min-width:145px;max-width:180px;font-size:13px}.stats-page .stat-results .stats-table :is(th,td):nth-child(2){min-width:155px;width:155px}}
 @media(max-width:350px){.stat-podium-face{height:82px}.stat-podium-top .mini-logo{width:26px;height:26px}.stat-podium strong{font-size:11px}.stat-podium-value{font-size:21px}.stats-page .stat-person{min-width:90px;max-width:98px;font-size:10px}.stats-page .stat-person img{width:27px;height:27px}.stats-page .stat-results .stats-table :is(th,td):nth-child(2){min-width:100px;width:100px}}
 @media(forced-colors:active){.stat-podium,.stat-podium-top b,.stats-page .stats-table :is(th,td),.stats-page .stats-table .stat-active{background:Canvas;color:CanvasText;border-color:CanvasText;box-shadow:none}.stat-podium-value{color:CanvasText}}
+
+/* ART 36R2 — statistics finishing pass. Opaque sticky cells, readable club tint,
+   continuous selected column and compact native controls. No extra animation. */
+.stats-page .stats-position{display:flex;gap:4px;margin:6px 0}
+.stats-page .stats-position button{flex:1;min-width:0;min-height:30px;padding:4px 3px;border-radius:7px;font-size:11px;background:#10293b;box-shadow:none}
+.stats-page .stats-position button.active{background:#1b485b;border-color:#8ad0e2}
+.stats-page .stat-results .stats-table tbody tr td:nth-child(2){background:linear-gradient(100deg,color-mix(in srgb,var(--club,#18424f) 24%,#0d2435),#0d2435 92%)}
+.stats-page .stat-results .stats-table tbody tr:nth-child(even) td:nth-child(2){background:linear-gradient(100deg,color-mix(in srgb,var(--club,#18424f) 24%,#132d40),#132d40 92%)}
+.stats-page .stats-table thead th.stat-active,.stats-page .stats-table tbody tr td.stat-active{background:#173e50;color:#8ce5f6;font-weight:900}
+.stats-page .stats-table .stat-sort{display:block;min-width:100%;border:0;border-radius:0;padding:5px 2px;background:none;color:inherit;font:inherit;font-weight:800;box-shadow:none;white-space:nowrap;cursor:pointer}
+.stats-page .stats-table .stat-sort:focus-visible{outline:2px solid #a6efff;outline-offset:-2px}
+.stats-page .stats-teams,.stats-page.stats-teams .section{min-width:0}
+.stats-page.stats-teams .section{padding:9px}
+@media(forced-colors:active){.stats-page .stat-results .stats-table tbody tr td:nth-child(2),.stats-page .stats-table thead th.stat-active,.stats-page .stats-table tbody tr td.stat-active{background:Canvas;color:CanvasText}.stats-page .stats-position button.active{border:2px solid Highlight}}

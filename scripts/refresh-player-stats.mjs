@@ -14,7 +14,7 @@ export function normalize(summary,realtime,bios,goalies,goalieBios,season,now=ne
  const real=index(realtime),bio=index(bios),gb=index(goalieBios);
  const skaters=summary.map(p=>{
   const q=real.get(p.playerId),b=bio.get(p.playerId);
-  return {id:p.playerId,name:p.skaterFullName,team:team(p),country:country(b),gamesPlayed:num(p.gamesPlayed),points:num(p.points),goals:num(p.goals),assists:num(p.assists),timeOnIcePerGame:num(p.timeOnIcePerGame),shots:num(p.shots),hits:num(q?.hits),blockedShots:num(q?.blockedShots),plusMinus:num(p.plusMinus)};
+  return {id:p.playerId,name:p.skaterFullName,team:team(p),country:country(b),position:['C','L','R','D','LW','RW','F'].includes(p.positionCode)?p.positionCode:null,gamesPlayed:num(p.gamesPlayed),points:num(p.points),goals:num(p.goals),assists:num(p.assists),timeOnIcePerGame:num(p.timeOnIcePerGame),shots:num(p.shots),hits:num(q?.hits),blockedShots:num(q?.blockedShots),plusMinus:num(p.plusMinus)};
  });
  const g=goalies.map(p=>({id:p.playerId,name:p.goalieFullName,team:team(p),country:country(gb.get(p.playerId)),gamesPlayed:num(p.gamesPlayed),wins:num(p.wins),savePctg:num(p.savePct),goalsAgainstAverage:num(p.goalsAgainstAverage),shutouts:num(p.shutouts)}));
  if([...skaters,...g].some(p=>!p.name||!p.team||!p.country||!Number.isFinite(p.gamesPlayed)))throw Error('Incomplete name/team/birth country/games data');

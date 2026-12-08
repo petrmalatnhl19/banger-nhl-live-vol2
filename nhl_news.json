@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:58:12.869320+00:00",
+  "updatedAt": "2026-12-08T06:42:57.974542+00:00",
   "articles": [
     {
       "title": "Faksa bez operace, ale přijde asi o dva měsíce Český útočník nemá přeříznutou šlachu, ale zásah od brusle se bude dlouho hojit 07. pro 2026",
@@ -266,18 +266,29 @@
       "imageCheckedAt": "2026-12-07T22:45:27.777310+00:00"
     },
     {
-      "title": "Greaves stops 35, Jackets top Lightning in shootout Johnson scores in shootout for Columbus after Mikheyev ties it with two goals in third for Tampa Bay Dec 08, 2026",
+      "title": "Greaves stops 35, Jackets top Lightning in shootout Johnson scores decider for Columbus after Mikheyev ties it with two goals in third for Tampa Bay Dec 08, 2026",
       "url": "https://www.nhl.com/news/columbus-blue-jackets-tampa-bay-lightning-game-recap-december-7-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "Greaves makes 35 saves, Blue Jackets recover for shootout win against Lightning",
+      "description": "Johnson scores in shootout for Columbus after Mikheyev ties it with two goals in third for Tampa Bay",
       "publishedAt": "2026-12-08T04:42:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796699239/prd/oiumm9j0aidcbfehwrgs",
-      "description": "Johnson scores in shootout for Columbus after Mikheyev ties it with two goals in third for Tampa Bay",
       "imageCheckedAt": "2026-12-08T04:58:12.534090+00:00"
     },
     {
-      "title": "Avs top Isles in shootout, push win streak to 8 Nabokov makes 27 saves to win NHL debut; New York drops fourth in row at home Dec 07, 2026",
+      "title": "Hutson scores again in Capitals win against Canucks Leonard has goal, assist for Washington; Vancouver has lost eight straight Dec 08, 2026",
+      "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-recap-december-7-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Hutson scores again in Capitals win against Canucks",
+      "description": "Leonard has goal, assist for Washington; Vancouver has lost eight straight",
+      "publishedAt": "2026-12-08T04:58:05.834000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796705805/prd/mgmkgjqjpcyvqygp1xkg",
+      "imageCheckedAt": "2026-12-08T04:58:12.867203+00:00"
+    },
+    {
+      "title": "Avs top Isles in shootout, push win streak to 8 Dec 07, 2026",
       "url": "https://www.nhl.com/news/colorado-avalanche-new-york-islanders-game-recap-december-7-2026",
       "language": "en",
       "source": "NHL.com",
@@ -288,37 +299,15 @@
       "imageCheckedAt": "2026-12-07T22:45:28.216287+00:00"
     },
     {
-      "title": "Status Report: Hedman back for Lightning tonight Dec 08, 2026",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-7-2026",
+      "title": "Kantserov's switch to center paying off for Hawks Dec 08, 2026",
+      "url": "https://www.nhl.com/news/roman-kantserov-switch-to-center-adding-up-to-big-numbers-for-chicago-blackhawks",
       "language": "en",
       "source": "NHL.com",
-      "headline": "NHL Status Report: Hedman back for Lightning against Blue Jackets",
-      "description": "Tarasenko to make season debut with Rangers, Sandin with Capitals",
-      "publishedAt": "2026-12-07T20:33:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796661830/prd/yzgv98bzpmcqtf9rmc8s",
-      "imageCheckedAt": "2026-12-07T22:45:28.182049+00:00"
-    },
-    {
-      "title": "Montour, J. Hughes, C. Hutson named 3 Stars of Week Dec 07, 2026",
-      "url": "https://www.nhl.com/news/topic/3-stars/montour-j-hughes-hutson-named-nhl-3-stars-of-week-december-7-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Montour leads 3 Stars of the Week, scored five goals in four games",
-      "description": "Kraken defenseman, Devils center Hughes, Capitals defenseman Hutson earn honors",
-      "publishedAt": "2026-12-07T18:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796660640/prd/xxc4s6tblu33kb8fehe4",
-      "imageCheckedAt": "2026-12-07T22:45:28.109002+00:00"
-    },
-    {
-      "title": "DuPont, Zhilkin headline Canada's roster for 2027 WJC Dec 07, 2026",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/canada-2027-world-junior-championship-roster",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "DuPont, Zhilkin headline Canada's roster for 2027 World Junior Championship",
-      "description": "Michigan defenseman, Saginaw forward are among top prospects for 2027 NHL Draft",
-      "publishedAt": "2026-12-07T16:15:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796620923/prd/ply6joaiarzvemh2ayyb",
-      "imageCheckedAt": "2026-12-07T22:45:28.057300+00:00"
+      "headline": "Kantserov's switch to center adding up to big numbers for Blackhawks",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/otdf7zjesy8k4hm1ceoq",
+      "description": "Becomes top rookie goal-scorer in NHL after Bedard injury created opportunity",
+      "imageCheckedAt": "2026-12-08T06:42:57.838125+00:00"
     },
     {
       "title": "Blues’ Holloway talks life on road, time with McDavid Dec 07, 2026",
@@ -332,6 +321,28 @@
       "imageCheckedAt": "2026-12-07T22:45:28.050649+00:00"
     },
     {
+      "title": "DuPont, Zhilkin headline Canada's roster for 2027 WJC Dec 07, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/canada-2027-world-junior-championship-roster",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "DuPont, Zhilkin headline Canada's roster for 2027 World Junior Championship",
+      "description": "Michigan defenseman, Saginaw forward are among top prospects for 2027 NHL Draft",
+      "publishedAt": "2026-12-07T16:15:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796620923/prd/ply6joaiarzvemh2ayyb",
+      "imageCheckedAt": "2026-12-07T22:45:28.057300+00:00"
+    },
+    {
+      "title": "Status Report: Hedman returns in Lightning loss Dec 08, 2026",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-7-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL Status Report: Hedman back for Lightning against Blue Jackets",
+      "description": "Tarasenko to make season debut with Rangers, Sandin with Capitals",
+      "publishedAt": "2026-12-07T20:33:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796661830/prd/yzgv98bzpmcqtf9rmc8s",
+      "imageCheckedAt": "2026-12-07T22:45:28.182049+00:00"
+    },
+    {
       "title": "McKenna Watch: No. 1 pick questionable against Stars Dec 07, 2026",
       "url": "https://www.nhl.com/news/gavin-mckenna-watch-1st-pick-questionable-when-toronto-maple-leafs-visit-dallas-stars",
       "language": "en",
@@ -343,36 +354,25 @@
       "imageCheckedAt": "2026-12-07T22:45:28.278643+00:00"
     },
     {
-      "title": "NHL nationally televised games for this week Dec 07, 2026",
-      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-december-7-2026",
+      "title": "‘Road to Winter Classic’ premieres Wednesday Dec 07, 2026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/road-to-the-winter-classic-premieres-wednesday-on-tnt-sn1",
       "language": "en",
       "source": "NHL.com",
-      "headline": "NHL nationally televised games for week of Dec. 7",
-      "description": "Avalanche-Islanders on 'Monday Night Hockey' in Europe, Maple Leafs-Stars on Prime among highlights",
-      "publishedAt": "2026-12-07T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796596963/prd/pqsx32z9cvlctiuc8xjr",
-      "imageCheckedAt": "2026-12-07T22:45:28.246103+00:00"
+      "headline": "‘Road to the Winter Classic’ to premiere Wednesday on TNT, Sportsnet One",
+      "publishedAt": "2026-12-07T18:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796667569/prd/sgmm8dvv3dftfcso23tt",
+      "description": "Docuseries also streamed on HBO MAX, goes behind scenes ahead of outdoor game between Avalanche, Mammoth",
+      "imageCheckedAt": "2026-12-08T06:42:57.968902+00:00"
     },
     {
-      "title": "Hutson scores again in Capitals win against Canucks Dec 08, 2026",
-      "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-recap-december-7-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Hutson scores again in Capitals win against Canucks",
-      "publishedAt": "2026-12-08T04:58:05.834000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796705805/prd/mgmkgjqjpcyvqygp1xkg",
-      "description": "Leonard has goal, assist for Washington; Vancouver has lost eight straight",
-      "imageCheckedAt": "2026-12-08T04:58:12.867203+00:00"
-    },
-    {
-      "title": "Devils erupt for 6 goals in 2nd, defeat Rangers to run winning streak to 8 Dec 08, 2026",
+      "title": "Devils erupt for six goals in second, defeat Rangers to run winning streak to eight Dec 08, 2026",
       "url": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-7-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "Devils erupt for 6 goals in 2nd, defeat Rangers to run winning streak to 8",
+      "description": "Evangelista gets career-high six points, Hischier has five for New Jersey",
       "publishedAt": "2026-12-08T04:36:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796695100/prd/okvglm24wbx7cmlb9zwb",
-      "description": "Evangelista gets career-high six points, Hischier has five for New Jersey",
       "imageCheckedAt": "2026-12-08T04:58:12.494372+00:00"
     },
     {
@@ -409,28 +409,6 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 07, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 07, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
-    },
-    {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 07, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
@@ -451,6 +429,28 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 07, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 07, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy hockey top 10 waiver wire pickups Dec 07, 2026",

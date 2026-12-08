@@ -144,6 +144,34 @@ function standingGroups(rows,group){
  const result=groups.map(([label,code])=>[label,rows.filter(t=>key(t)===code).sort((a,b)=>{const k=group==='conference'?'conferenceRank':'divisionRank';return Number.isFinite(a[k])&&Number.isFinite(b[k])?a[k]-b[k]:0})]);
  const unknown=rows.filter(t=>!groups.some(([,code])=>key(t)===code));if(unknown.length)result.push(['Nezařazené kluby',unknown]);return result;
 }
+// ART 36R3: standings positions only, not a forecast or a clinch indicator.
+// Use complete official NHL conference/division ranks; omit markers if incomplete.
+function playoffPositions(rows){
+ const result=new Map();
+ if(!Array.isArray(rows)||rows.length!==32||new Set(rows.map(t=>t.teamAbbrev)).size!==32)return result;
+ const divisions=Object.keys(leagueDivisions),conferences=['Eastern','Western'];
+ const validRanks=(list,key,n)=>list.length===n&&list.map(t=>t[key]).sort((a,b)=>a-b).every((v,i)=>v===i+1);
+ if(!rows.every(t=>divisions.includes(t.division)&&conferences.includes(t.conference)&&(['Atlantic','Metropolitan'].includes(t.division)?'Eastern':'Western')===t.conference))return result;
+ for(const division of divisions)if(!validRanks(rows.filter(t=>t.division===division),'divisionRank',8))return result;
+ for(const conference of conferences)if(!validRanks(rows.filter(t=>t.conference===conference),'conferenceRank',16))return result;
+ for(const t of rows)if(t.divisionRank<=3)result.set(t.teamAbbrev,{kind:'division',label:'D'+t.divisionRank,title:'Aktuálně '+t.divisionRank+'. místo v divizi'});
+ for(const conference of conferences){
+  const wild=rows.filter(t=>t.conference===conference&&!result.has(t.teamAbbrev)).sort((a,b)=>a.conferenceRank-b.conferenceRank).slice(0,2);
+  wild.forEach((t,i)=>result.set(t.teamAbbrev,{kind:'wild',label:'WC'+(i+1),title:'Aktuální wild card '+(i+1)}));
+ }
+ return result;
+}
+const standingsColumns=[['gamesPlayed','Z','Zápasy'],['points','B','Body'],['wins','V','Výhry'],['losses','P','Prohry'],['otLosses','PP','Prohry po prodloužení nebo nájezdech'],['goalFor','VG','Vstřelené góly'],['goalAgainst','IG','Inkasované góly']];
+function premiumStandings(rows,positions,favorite){
+ return '<div class="table-wrap standings-results" tabindex="0" role="region" aria-label="Posuvná týmová tabulka"><table class="stats-table premium-standings"><colgroup><col class="stand-rank-col"><col class="stand-team-col">'+standingsColumns.map(([k])=>'<col class="stand-num-col'+(k==='goalFor'||k==='goalAgainst'?' stand-goal-col':'')+'">').join('')+'</colgroup><thead><tr><th scope="col">#</th><th scope="col">Klub</th>'+standingsColumns.map(([k,label,title])=>'<th scope="col" title="'+esc(title)+'"'+(k==='points'?' class="stand-points"':'')+'>'+label+'</th>').join('')+'</tr></thead><tbody>'+rows.map(({t,rank})=>{
+  const code=t.teamAbbrev,slot=positions.get(code),fav=code===favorite;
+  const marker=slot?'<span class="stand-slot" data-slot="'+slot.kind+'" title="'+esc(slot.title)+'" aria-label="'+esc(slot.title)+'">'+slot.label+'</span>':'';
+  return '<tr data-place="'+rank+'" data-favorite="'+fav+'" style="--club:'+color(code)+'"><td><span class="stand-rank">'+rank+'</span></td><td><span class="stand-club" title="'+esc(t.teamName)+'">'+logo(code)+'<span class="stand-club-copy"><span class="stand-name">'+esc(t.teamName)+'</span>'+(slot||fav?'<span class="stand-markers">'+marker+(fav?'<span class="stand-favorite" aria-label="Oblíbený klub" title="Oblíbený klub">★</span>':'')+'</span>':'')+'</span></span></td>'+standingsColumns.map(([k])=>'<td'+(k==='points'?' class="stand-points"':'')+'>'+esc(t[k]??'–')+'</td>').join('')+'</tr>';
+ }).join('')+'</tbody></table></div>';
+}
+function standingsLegend(positions){
+ return (positions.size?'<span class="stand-key"><i class="stand-slot" data-slot="division">D</i> první 3 v divizi</span><span class="stand-key"><i class="stand-slot" data-slot="wild">WC</i> wild card</span>':'<span>Postupová místa nejsou dostupná – neúplné pořadí NHL.</span>')+'<span class="stand-key"><b class="stand-favorite">★</b> oblíbený klub</span>';
+}
 function statPortrait(p,r){const team=String(p.team||'');if(Number.isInteger(p.id)&&/^[A-Z]{3}$/.test(team))return '<img class="stat-face" alt="" loading="lazy" decoding="async" src="https://assets.nhle.com/mugs/nhl/'+currentSeason()+'/'+esc(team)+'/'+p.id+'.png">';return headshot(p,r)}
 function stats(d,full=seasonStats,r=rosters){
  const modes=[['Hráči','players'],['Brankáři','goalies'],['Týmy / tabulka','standings'],['🇨🇿 Češi','czech']];
@@ -160,8 +188,8 @@ function stats(d,full=seasonStats,r=rosters){
  (isTeams?'<div class="filters stats-position">'+[['Liga','league'],['Konference','conference'],['Divize','division']].map(([l,k])=>chip(l,'data-team-group="'+k+'"',teamGroup===k)).join('')+'</div>':'')+
  '<div class="control-line stats-controls">'+(keys.length?'<select id="rank-by" aria-label="Řadit">'+rankKeys.map(([k,l])=>'<option value="'+k+'" '+(rankBy===k?'selected':'')+'>'+esc(l)+'</option>').join('')+'</select>':'')+'<input id="search" aria-label="Hledat hráče nebo tým" placeholder="Hledat…" value="'+esc(term)+'"><button data-search>Hledat</button></div>';
  if(isTeams){
-  const groups=standingGroups(d.standings,teamGroup);
-  return '<div class="stats-page stats-teams">'+section('Statistiky NHL',controls+'<p class="section-sub">Tabulka NHL · '+(teamGroup==='league'?'liga':teamGroup==='conference'?'konference':'divize')+'</p>')+groups.map(([label,list])=>{const rows=list.map((t,i)=>({t,rank:i+1})).filter(({t})=>!term||foldStat(t.teamName+' '+t.teamAbbrev).includes(foldStat(term)));return section(label,rows.length?table(['#','Klub','Z','V','P','PP','B','VG','IG'],rows.map(({t,rank})=>[rank,t.teamName,t.gamesPlayed,t.wins,t.losses,t.otLosses,t.points,t.goalFor,t.goalAgainst]),rows.map(({t})=>t.teamAbbrev)):empty('Žádný klub v tomto výběru.'))}).join('')+'</div>';
+  const groups=standingGroups(d.standings,teamGroup),positions=playoffPositions(d.standings);
+  return '<div class="stats-page stats-teams">'+section('Statistiky NHL',controls+'<p class="section-sub">Tabulka NHL · '+(teamGroup==='league'?'liga':teamGroup==='conference'?'konference':'divize')+'</p><div class="stand-legend">'+standingsLegend(positions)+'</div><p class="stand-note">Průběžné postupové pozice, nikoliv jistota postupu.</p>')+groups.map(([label,list])=>{const rows=list.map((t,i)=>({t,rank:i+1})).filter(({t})=>!term||foldStat(t.teamName+' '+t.teamAbbrev).includes(foldStat(term)));return section(label,rows.length?premiumStandings(rows,positions,selected):empty('Žádný klub v tomto výběru.'))}).join('')+'</div>';
  }
  const source=full?(isGoalie?full.goalies:full.skaters):cz?[]:leaderMap(isGoalie?d.goalies:d.skaters);
  const ranked=rankStats(source,rankBy,term,cz,positionFilter,positions,sortDirection(rankBy));

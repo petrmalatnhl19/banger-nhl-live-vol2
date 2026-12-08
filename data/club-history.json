@@ -1117,5 +1117,50 @@
       }
     ]
   },
-  "milestoneSource": "https://records.nhl.com/history"
+  "milestoneSource": "https://records.nhl.com/history",
+  "championsArt": {
+    "DAL": [
+      {
+        "year": 1999,
+        "captain": "Derian Hatcher",
+        "path": "assets/legacy/dal-1999.webp",
+        "source": "https://records.nhl.com/playoff-summary/stanley-cup-winner?season=19981999"
+      }
+    ]
+  },
+  "jerseyArt": {
+    "DAL": [
+      {
+        "number": 7,
+        "name": "Neal Broten",
+        "path": "assets/legacy/dal-7-broten.webp"
+      },
+      {
+        "number": 8,
+        "name": "Bill Goldsworthy",
+        "path": "assets/legacy/dal-8-goldsworthy.webp"
+      },
+      {
+        "number": 9,
+        "name": "Mike Modano",
+        "path": "assets/legacy/dal-9-modano.webp"
+      },
+      {
+        "number": 19,
+        "name": "Bill Masterton",
+        "path": "assets/legacy/dal-19-masterton.webp"
+      },
+      {
+        "number": 26,
+        "name": "Jere Lehtinen",
+        "path": "assets/legacy/dal-26-lehtinen.webp"
+      },
+      {
+        "number": 56,
+        "name": "Sergei Zubov",
+        "path": "assets/legacy/dal-56-zubov.webp"
+      }
+    ]
+  },
+  "trophyArt": "assets/legacy/banger-cup.webp"
 }

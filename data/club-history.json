@@ -577,12 +577,38 @@
     "Ed Belfour": 8445386,
     "Wayne Gretzky": 8447400,
     "Jari Kurri": 8448569,
-    "Mark Messier": 8449573
+    "Mark Messier": 8449573,
+    "Mike Modano": 8449645,
+    "Joe Nieuwendyk": 8449893
   },
   "cupPhoto": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Stanley_Cup_no_background.png/250px-Stanley_Cup_no_background.png",
     "source": "https://commons.wikimedia.org/wiki/File:Stanley_Cup_no_background.png",
     "credit": "Alexey Chernyadyev / J.delanoy (odstraněné pozadí); Liandrei",
     "license": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "selectedRecords": {
+    "EDM": {
+      "holder": "Wayne Gretzky",
+      "records": [
+        [
+          "Body",
+          1669
+        ],
+        [
+          "Góly",
+          583
+        ],
+        [
+          "Asistence",
+          1086
+        ],
+        [
+          "Zápasy",
+          696
+        ]
+      ],
+      "source": "https://records.nhl.com/edm/records/skater-records/points/most-points-career"
+    }
   }
 }

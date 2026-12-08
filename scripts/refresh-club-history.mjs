@@ -5,13 +5,14 @@ export const skaterMetrics=['points','goals','assists','gamesPlayed'];
 export const goalieMetrics=['wins','shutouts','gamesPlayed'];
 const name=p=>[p.firstName,p.lastName].filter(x=>typeof x==='string'&&x.trim()).join(' ').trim()||p.skaterFullName||p.goalieFullName||'';
 const val=(p,k)=>p[k]??(k==='gamesPlayed'?p.games:undefined);
-const decode=s=>s.replace(/&(?:nbsp|ndash|mdash|amp|apos|quot|lt|gt|#39|#160|#8211|#8212);/gi,m=>({'&nbsp;':' ','&ndash;':'–','&mdash;':'—','&amp;':'&','&apos;':"'",'&quot;':'"','&lt;':'<','&gt;':'>','&#39;':"'",'&#160;':' ','&#8211;':'–','&#8212;':'—'}[m.toLowerCase()]||m)).replace(/\s+/g,' ').trim();
+const decode=s=>s.replace(/&(?:nbsp|ndash|mdash|amp|apos|quot|lt|gt|rsquo|lsquo|#39|#160|#8211|#8212);/gi,m=>({'&nbsp;':' ','&ndash;':'–','&mdash;':'—','&amp;':'&','&apos;':"'",'&rsquo;':'’','&lsquo;':'‘','&quot;':'"','&lt;':'<','&gt;':'>','&#39;':"'",'&#160;':' ','&#8211;':'–','&#8212;':'—'}[m.toLowerCase()]||m)).replace(/\s+/g,' ').trim();
 export function retiredNumbers(html){
  if(typeof html!=='string'||!html.trim())throw Error('Missing retired numbers');
- const entries=[...html.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map(m=>decode(m[1].replace(/<[^>]+>/g,'')));
+ const first=html.split(/<p\b[^>]*>\s*<strong>\s*Honored Numbers\s*<\/strong>/i)[0];
+ const entries=[...first.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map(m=>decode(m[1].replace(/<[^>]+>/g,''))).filter(x=>!/^\*\s*(Includes time with WHA|Played for original Ottawa Senators)/i.test(x));
  if(entries.length===1&&/^none\.?$/i.test(entries[0]))return [];
  if(!entries.length)throw Error('Unexpected retired-number format');
- return entries.map(x=>{const m=x.match(/^(\d{1,2})\s*[-–—:]\s*(.+)$/);if(!m||m[2].length>180)throw Error('Unparsed retired-number entry');return {number:Number(m[1]),name:m[2].replace(/\s*\([^)]*\)\s*$/,'').trim(),detail:m[2]};});
+ return entries.map(x=>{const m=x.match(/^(\d{1,2})\s*[-–—:]\s*(.+)$/);if(!m||m[2].length>180)throw Error('Unparsed retired-number entry');return {number:Number(m[1]),name:m[2].replace(/\s*\([^)]*\)\s*\*?\s*$/,'').trim(),detail:m[2]};});
 }
 export function normalizeRows(rows,franchiseId,metrics){
  if(!Array.isArray(rows)||!rows.length)throw Error('Empty career report');
@@ -27,12 +28,14 @@ export function normalizeRows(rows,franchiseId,metrics){
  });
  return Object.fromEntries(metrics.map(k=>[k,normalized.slice().sort((a,b)=>b[k]-a[k]||a.id-b.id).slice(0,10).map(p=>({id:p.id,name:p.name,value:p[k]}))]));
 }
-export async function collect(seed,previous={},fetcher=fetch,now=new Date()){
- const codes=Object.keys(seed.cups),clubs={...previous.clubs},errors=[];
+export async function collect(seed,previous={},fetcher=fetch,now=new Date(),pause=ms=>new Promise(resolve=>setTimeout(resolve,ms))){
+ const codes=Object.keys(seed.cups),clubs={...previous.clubs},errors=[];let limited=false,careerRequests=0,goalieRejected=false;
  async function page(resource,params={}){
   const q=new URLSearchParams(Object.entries(params).map(([k,v])=>[k,String(v)]));
+  if(limited)throw Error('Deferred: upstream HTTP 429');
+  if(resource.includes('career')){if(careerRequests>=20)throw Error('Deferred: historical request budget');careerRequests++;await pause(1200)}
   const response=await fetcher(BASE+resource+(q.size?'?'+q:''),{signal:AbortSignal.timeout(25000),headers:{Accept:'application/json'}});
-  if(!response.ok)throw Error(resource+' HTTP '+response.status);
+  if(!response.ok){if(response.status===429)limited=true;if(resource==='goalie-career-totals-by-franchise'&&response.status===400)goalieRejected=true;throw Error(resource+' HTTP '+response.status)}
   const p=await response.json();if(!Array.isArray(p.data)||!Number.isInteger(p.total)||p.total<0)throw Error('Invalid '+resource+' payload');return p;
  }
  const [franchises,details]=await Promise.all([page('franchise'),page('franchise-detail')]);
@@ -52,17 +55,17 @@ export async function collect(seed,previous={},fetcher=fetch,now=new Date()){
  }
  const stamp=now.toISOString();
  // Each category retains its previous validated value on an independent source failure.
- for(let i=0;i<active.length;i+=4)await Promise.all(active.slice(i,i+4).map(async f=>{
+ const recent=(c,key)=>c?.[key]!==undefined&&Number.isFinite(Date.parse(c[key+'UpdatedAt']))&&now-Date.parse(c[key+'UpdatedAt'])<30*86400000;
+ active.sort((a,b)=>Number(recent(clubs[a.teamAbbrev],'skaters'))-Number(recent(clubs[b.teamAbbrev],'skaters'))||a.id-b.id);
+ for(const f of active){
   const code=f.teamAbbrev,id=f.id,prior=clubs[code];
   const c=prior?.franchiseId===id?{...prior}:{franchiseId:id};
   async function save(key,task){try{c[key]=await task();c[key+'UpdatedAt']=stamp}catch(e){errors.push(code+' '+key+': '+e.message)}}
-  await Promise.all([
-   save('retired',async()=>{const d=details.data.find(x=>x.id===id&&x.teamAbbrev===code&&x.active===true);if(!d)throw Error('Missing active franchise detail');return retiredNumbers(d.retiredNumbersSummary)}),
-   save('skaters',async()=>normalizeRows(await career('skater-career-scoring-regular-season',id),id,skaterMetrics)),
-   save('goalies',async()=>normalizeRows(await career('goalie-career-totals-by-franchise',id),id,goalieMetrics))
-  ]);
+  await save('retired',async()=>{const d=details.data.find(x=>x.id===id&&x.teamAbbrev===code&&x.active===true);if(!d)throw Error('Missing active franchise detail');return retiredNumbers(d.retiredNumbersSummary)});
+  if(!recent(c,'skaters'))await save('skaters',async()=>normalizeRows(await career('skater-career-scoring-regular-season',id),id,skaterMetrics));
+  if(!recent(c,'goalies')){if(goalieRejected)errors.push(code+' goalies: deferred after upstream HTTP 400');else await save('goalies',async()=>normalizeRows(await career('goalie-career-totals-by-franchise',id),id,goalieMetrics))}
   clubs[code]=c;
- }));
+ }
  return {schema:1,checkedAt:stamp,source:BASE,clubs:Object.fromEntries(codes.map(code=>[code,clubs[code]])),errors};
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){

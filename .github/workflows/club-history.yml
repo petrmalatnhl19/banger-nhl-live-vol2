@@ -2,7 +2,7 @@ name: Refresh club historical records
 on:
   workflow_dispatch:
   schedule:
-    - cron: '24 5 1 * *'
+    - cron: '24 5 * * *'
   push:
     branches: [main]
     paths: ['scripts/refresh-club-history.mjs','tests/club-history.test.mjs','.github/workflows/club-history.yml','data/club-history.json']

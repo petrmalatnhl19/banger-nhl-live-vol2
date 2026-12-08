@@ -98,7 +98,7 @@ test('Champions Legacy covers every winning club with matching latest title and 
   if(!years.length){assert.equal(out,'');continue}
   const record=h.championCaptains[code];assert.equal(record.year,Math.max(...years));assert.ok(record.captain);
   assert.match(out,/CHAMPIONS LEGACY/);assert.ok(out.includes(record.captain));
-  if(code==='DAL'){assert.match(out,/dal-1999.webp/);assert.match(out,/AI ilustrace/)}else assert.match(out,/Vektorová ilustrace/);
+  assert.match(out,/arena-legacy-picture/);if(code==='DAL'){assert.match(out,/dal-1999.webp/);assert.match(out,/AI ilustrace/);assert.match(out,/arena-champion-premium/)}else {assert.match(out,/Vektorová ilustrace/);assert.match(out,/arena-champion-vector/);}
  }
  assert.match(render('CGY',h,h.cups.CGY),/Spolukapitáni/);
 });
@@ -124,7 +124,7 @@ test('portrait jersey renderer covers all imported retired entries and preserves
  const {readFile}=await import('node:fs/promises');const {runInNewContext}=await import('node:vm');
  const [source,raw,records]=await Promise.all([readFile(new URL('../arena.js',import.meta.url),'utf8'),readFile(new URL('../data/club-history.json',import.meta.url),'utf8'),readFile(new URL('../data/club-records.json',import.meta.url),'utf8')]);
  const h=JSON.parse(raw),clubs=JSON.parse(records).clubs;
- const start=source.indexOf('const jerseyPalettes='),end=source.indexOf('function arenaRecordSummary(',start);
+ const start=source.indexOf('const jerseyPalettes='),end=source.indexOf('function arenaHallOfFame(',start);
  const pstart=source.indexOf('function legacyArtPath('),pend=source.indexOf('function arenaChampionArt(',pstart);
  assert.ok(start>=0&&end>start&&pstart>=0&&pend>pstart);
  const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');

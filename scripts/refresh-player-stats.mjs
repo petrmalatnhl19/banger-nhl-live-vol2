@@ -21,13 +21,26 @@ export function normalize(summary,realtime,bios,goalies,goalieBios,season,now=ne
  if(skaters.some(p=>['points','goals','assists','shots','timeOnIcePerGame','hits','blockedShots'].some(k=>p[k]===null)))throw Error('Incomplete skater statistics');
  return {season,updatedAt:now.toISOString(),countryDefinition:'birthCountry',skaters,goalies:g};
 }
+// Respect upstream throttling; bound retries and wait time.
+export async function fetchReportPage(fetcher,url,sleep=ms=>new Promise(r=>setTimeout(r,ms))){
+ for(let attempt=0;attempt<3;attempt++){
+  const response=await fetcher(url,{signal:AbortSignal.timeout(20000),headers:{Accept:'application/json'}});
+  if(![429,502,503,504].includes(response.status)||attempt===2)return response;
+  const raw=response.headers.get('retry-after');
+  const seconds=raw===null?NaN:Number(raw);
+  const delay=raw===null?1000*2**attempt:Number.isFinite(seconds)?Math.max(0,seconds*1000):Math.max(0,Date.parse(raw)-Date.now());
+  if(!Number.isFinite(delay)||delay>30000)return response;
+  await response.body?.cancel();
+  await sleep(delay);
+ }
+}
 export async function collect(fetcher=fetch,now=new Date()){
  const season=seasonId(now);
  async function report(path){
   const all=[];let total=null;
   for(let start=0;start<3000;){
    const q=new URLSearchParams({isAggregate:'false',isGame:'false',start:String(start),limit:'200',sort:JSON.stringify([{property:'playerId',direction:'ASC'}]),cayenneExp:'seasonId='+season+' and gameTypeId=2',factCayenneExp:'gamesPlayed>=1'});
-   const response=await fetcher(BASE+path+'?'+q,{signal:AbortSignal.timeout(20000),headers:{Accept:'application/json'}});
+   const response=await fetchReportPage(fetcher,BASE+path+'?'+q);
    if(!response.ok)throw Error(path+' HTTP '+response.status);
    const p=await response.json();
    if(!Array.isArray(p.data)||!Number.isInteger(p.total)||p.total<=0||p.total>3000||total!==null&&p.total!==total)throw Error('Invalid page '+path);
@@ -37,7 +50,8 @@ export async function collect(fetcher=fetch,now=new Date()){
   }
   throw Error('Pagination limit '+path);
  }
- const rows=await Promise.all(['skater/summary','skater/realtime','skater/bios','goalie/summary','goalie/bios'].map(report));
+ const rows=[];
+ for(const path of ['skater/summary','skater/realtime','skater/bios','goalie/summary','goalie/bios'])rows.push(await report(path));
  return normalize(...rows,season,now);
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){

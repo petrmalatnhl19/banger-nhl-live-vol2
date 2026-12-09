@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:44:18.687147+00:00",
+  "updatedAt": "2026-12-09T07:57:38.807330+00:00",
   "articles": [
     {
       "title": "Tak vypadá široký kádr. Skvělí Oilers vyhráli šlágr McDavid dosáhl na 70 bodů, Edmonton se po velké bitvě v konferenčním čele dotáhl na Minnesotu 09. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Tak vypadá široký kádr. Skvělí Oilers vyhráli šlágr",
+      "description": "McDavid dosáhl na 70 bodů, Edmonton se po velké bitvě v konferenčním čele dotáhl na Minnesotu",
       "publishedAt": "2026-12-09T07:22:53.299000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/iu8efnmwxtzdpmiulmiq",
-      "description": "McDavid dosáhl na 70 bodů, Edmonton se po velké bitvě v konferenčním čele dotáhl na Minnesotu",
       "imageCheckedAt": "2026-12-09T07:44:17.708517+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Vladař bude mimo hru dva až čtyři týdny",
+      "description": "Český brankář, jehož Flyers zapsali na listinu zraněných hráčů, má potíže ve spodní části těla",
       "publishedAt": "2026-12-09T06:48:39.596000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ij2mnunnuhnmrqa1bie0",
-      "description": "Český brankář, jehož Flyers zapsali na listinu zraněných hráčů, má potíže ve spodní části těla",
       "imageCheckedAt": "2026-12-09T07:44:17.740717+00:00"
     },
     {
@@ -77,6 +77,17 @@
       "publishedAt": "2026-11-26T17:01:42.363000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v0s6hbm0dxooedokca4h",
       "imageCheckedAt": "2026-12-07T22:45:26.409684+00:00"
+    },
+    {
+      "title": "Chvála pro Nemce, táhne Flames 09. pro 2026",
+      "url": "https://www.nhl.com/cs/news/nemec-tahne-flames",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Chvála pro Nemce, táhne Flames",
+      "publishedAt": "2026-12-09T07:47:08.829000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/kc9hmahxxxyjuiir3o5d",
+      "description": "Slovenský obránce přispěl gólem k výhře nad Predators, dokázal skvěle nahradit zraněného parťáka",
+      "imageCheckedAt": "2026-12-09T07:57:38.679665+00:00"
     },
     {
       "title": "Nabokov při premiéře vychytal výhru 08. pro 2026",
@@ -255,25 +266,14 @@
       "imageCheckedAt": "2026-12-07T22:45:27.157000+00:00"
     },
     {
-      "title": "Canadiens uspěli po šesti porážkách 06. pro 2026",
-      "url": "https://www.nhl.com/cs/news/canadiens-znovu-uspeli-proti-panthers",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Canadiens uspěli po šesti porážkách",
-      "description": "Montreal porazil Floridu 4:2, oblíbeného soupeře porazil už podeváté za sebou",
-      "publishedAt": "2026-12-06T07:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tvuj63misct8mi0maqse",
-      "imageCheckedAt": "2026-12-07T22:45:27.584201+00:00"
-    },
-    {
       "title": "Snuggerud, Blues end Avalanche's winning streak at 8 Thomas has three assists, Hofer makes 43 saves for St. Louis Dec 09, 2026",
       "url": "https://www.nhl.com/news/colorado-avalanche-st-louis-blues-game-recap-december-8-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "Snuggerud scores twice, Blues end Avalanche's winning streak at eight",
+      "description": "Thomas has three assists, Hofer makes 43 saves for St. Louis",
       "publishedAt": "2026-12-09T05:40:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796785282/prd/eq3amzolbsxyl1rni1wv",
-      "description": "Thomas has three assists, Hofer makes 43 saves for St. Louis",
       "imageCheckedAt": "2026-12-09T07:44:17.922910+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
+      "description": "Forward scores to reach 70 points; Dach, Joseph each has two points for Edmonton",
       "publishedAt": "2026-12-09T05:32:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dp7svdeiv4grbw3ykihn",
-      "description": "Forward scores to reach 70 points; Dach, Joseph each has two points for Edmonton",
       "imageCheckedAt": "2026-12-09T07:44:17.939902+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Senators score five straight, pull away from Ducks for third win in row",
+      "description": "Stutzle, Amadio each has goal, assist; Dostal pulled for Anaheim",
       "publishedAt": "2026-12-09T04:29:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796791038/prd/m3nfllr8yquzgabr4nio",
-      "description": "Stutzle, Amadio each has goal, assist; Dostal pulled for Anaheim",
       "imageCheckedAt": "2026-12-09T07:44:17.966307+00:00"
     },
     {
@@ -304,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Red Wings looking for normalcy following Larkin, Edvinsson drama",
+      "description": "Enter national game at Devils after 'a lot to handle off the ice'",
       "publishedAt": "2026-12-09T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796740921/prd/gxskw3qwhgwnuk5p0j11",
-      "description": "Enter national game at Devils after 'a lot to handle off the ice'",
       "imageCheckedAt": "2026-12-09T07:44:17.953173+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Smith's OT goal caps Sharks rally past Kraken",
+      "description": "Forward wins it at 3:53 after Wennberg, Stenberg tie it with goals 1:53 apart in third",
       "publishedAt": "2026-12-09T07:03:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796795974/prd/n751zjrpkikqoelc2p70",
-      "description": "Forward wins it at 3:53 after Wennberg, Stenberg tie it with goals 1:53 apart in third",
       "imageCheckedAt": "2026-12-09T07:44:17.883188+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Daws makes 37 saves, Jets edge Flyers to snap five-game skid",
+      "description": "Scheifele, Koepke each has goal, assist for Winnipeg; Philadelphia has lost five straight games",
       "publishedAt": "2026-12-09T04:49:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/y1lccoyeg1rdrandsfkr",
-      "description": "Scheifele, Koepke each has goal, assist for Winnipeg; Philadelphia has lost five straight games",
       "imageCheckedAt": "2026-12-09T07:44:17.862365+00:00"
     },
     {
@@ -337,9 +337,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Top seasons by NHL players after turning 40, according to Dan Rosen",
+      "description": "National Hockey List includes Howe, Hasek; Malkin making case this season",
       "publishedAt": "2026-12-09T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sbqt1gv2agzui2oxf2hv",
-      "description": "National Hockey List includes Howe, Hasek; Malkin making case this season",
       "imageCheckedAt": "2026-12-09T07:44:18.000752+00:00"
     },
     {
@@ -348,9 +348,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Calvert scores first two NHL goals, Penguins recover to defeat Blackhawks",
+      "description": "Lizotte gets game-winner late in third; Chicago drops fourth in row",
       "publishedAt": "2026-12-09T04:40:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/f3ngx5ymdrngcn6ltwww",
-      "description": "Lizotte gets game-winner late in third; Chicago drops fourth in row",
       "imageCheckedAt": "2026-12-09T07:44:17.981599+00:00"
     },
     {
@@ -359,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Coronato breaks tie in third, Flames win high-scoring game with Predators",
+      "description": "Backlund has three points for Calgary; Nashville has lost three straight",
       "publishedAt": "2026-12-09T05:39:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796789737/prd/jsxcqj1boxqp3ubpzkc4",
-      "description": "Backlund has three points for Calgary; Nashville has lost three straight",
       "imageCheckedAt": "2026-12-09T07:44:18.028549+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Aho has three points, Hurricanes shut out Rangers",
+      "description": "Forward gets goal, two assists for Carolina; New York loses third straight",
       "publishedAt": "2026-12-09T04:50:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796784628/prd/ck2akypznd0ammujwode",
-      "description": "Forward gets goal, two assists for Carolina; New York loses third straight",
       "imageCheckedAt": "2026-12-09T07:44:18.040963+00:00"
     },
     {
@@ -502,9 +502,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats: Gauthier joins ‘Rocket’ Richard Trophy race during goal surge",
+      "description": "Ducks forward’s League-record four hat tricks this month powered by shot speed, mid-range prowess",
       "publishedAt": "2026-11-29T15:34:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1794248039/prd/eqjkmwbg75uvpawfg33o",
-      "description": "Ducks forward’s League-record four hat tricks this month powered by shot speed, mid-range prowess",
       "imageCheckedAt": "2026-12-09T07:44:18.684590+00:00"
     },
     {
@@ -513,9 +513,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats behind McDavid’s historic start for Oilers",
+      "description": "Edmonton captain leads League in goals off rush, skating speed categories, on pace to exceed 200 points",
       "publishedAt": "2026-11-28T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1793639236/prd/qcvofwph2sguargrvyhk",
-      "description": "Edmonton captain leads League in goals off rush, skating speed categories, on pace to exceed 200 points",
       "imageCheckedAt": "2026-12-09T07:44:18.099527+00:00"
     },
     {
@@ -524,9 +524,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats: Ullmark emerges as Vezina Trophy contender",
+      "description": "Senators goalie, past winner of award, leads League in 5-on-5 save percentage, has team atop Atlantic Division",
       "publishedAt": "2026-12-07T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796146077/prd/j8ydnibakthkjfyfr21m",
-      "description": "Senators goalie, past winner of award, leads League in 5-on-5 save percentage, has team atop Atlantic Division",
       "imageCheckedAt": "2026-12-09T07:44:18.113323+00:00"
     }
   ]

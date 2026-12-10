@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:30:38.217958+00:00",
+  "updatedAt": "2026-12-10T14:20:01.020195+00:00",
   "articles": [
     {
       "title": "Oettinger vychytal další nulu Brankář Dallasu uhájil čisté konto už pošesté v sezoně, tentokrát zdeptal Maple Leafs 10. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Oettinger vychytal další nulu",
+      "description": "Brankář Dallasu uhájil čisté konto už pošesté v sezoně, tentokrát zdeptal Maple Leafs",
       "publishedAt": "2026-12-10T07:26:59.560000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ywocwjyqd0m9xzdjnlks",
-      "description": "Brankář Dallasu uhájil čisté konto už pošesté v sezoně, tentokrát zdeptal Maple Leafs",
       "imageCheckedAt": "2026-12-10T11:30:37.533705+00:00"
     },
     {
@@ -95,9 +95,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Výhra číslo devět. Devils přesto hledají, jak být lepší",
+      "description": "Klub z Newarku pokračuje ve vítězných a gólových manévrech. V oblacích však Hischier a spol. nelétají",
       "publishedAt": "2026-12-10T06:54:39.275000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/x7nind8yxyrzvtvdjkvg",
-      "description": "Klub z Newarku pokračuje ve vítězných a gólových manévrech. V oblacích však Hischier a spol. nelétají",
       "imageCheckedAt": "2026-12-10T11:30:37.445872+00:00"
     },
     {
@@ -271,9 +271,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Oettinger stops 30 for NHL-leading sixth shutout, Stars blank Maple Leafs",
+      "description": "Goalie sets new career high; Toronto drops third straight",
       "publishedAt": "2026-12-10T05:19:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796872214/prd/or5csbfc1w7knvzmx7ie",
-      "description": "Goalie sets new career high; Toronto drops third straight",
       "imageCheckedAt": "2026-12-10T11:30:37.827216+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Edvinsson looks sharp in return despite Red Wings loss",
+      "description": "Defenseman plays 20:34, gets three shots, two blocks in season debut",
       "publishedAt": "2026-12-10T05:04:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796878407/prd/hoa82f5nqoqwhv4ocoq3",
-      "description": "Defenseman plays 20:34, gets three shots, two blocks in season debut",
       "imageCheckedAt": "2026-12-10T11:30:37.990154+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Protas brothers living childhood dream as Capitals teammates",
+      "description": "Ilya, Aliaksei enjoying 'pretty special' experience in first full NHL season together",
       "publishedAt": "2026-12-10T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796747719/prd/hux2nmzrgekqoy1hoviz",
-      "description": "Ilya, Aliaksei enjoying 'pretty special' experience in first full NHL season together",
       "imageCheckedAt": "2026-12-10T11:30:38.060129+00:00"
     },
     {
@@ -304,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Bowness progressing from health issue, won’t coach Blue Jackets",
+      "description": "Will miss fifth straight for Columbus, which hosts Wild after sweeping four-game road trip",
       "publishedAt": "2026-12-09T20:05:40.229000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796846700/prd/u0ks7atvebpq7gnrf322",
-      "description": "Will miss fifth straight for Columbus, which hosts Wild after sweeping four-game road trip",
       "imageCheckedAt": "2026-12-10T11:30:38.019753+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Top seasons by NHL players after turning 40, according to Dan Rosen",
+      "description": "National Hockey List includes Howe, Hasek; Malkin making case this season",
       "publishedAt": "2026-12-09T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sbqt1gv2agzui2oxf2hv",
-      "description": "National Hockey List includes Howe, Hasek; Malkin making case this season",
       "imageCheckedAt": "2026-12-10T11:30:38.005129+00:00"
     },
     {
@@ -359,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "AHL notebook: Cootes, Desnoyers set to represent Canada at World Juniors",
+      "description": "19-year-old forwards chosen in first round of 2025 Draft; Kings defenseman prospect Brzustewicz invited to U.S. camp",
       "publishedAt": "2026-12-10T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/z3uts3rs6kxwhyrhrzd1",
-      "description": "19-year-old forwards chosen in first round of 2025 Draft; Kings defenseman prospect Brzustewicz invited to U.S. camp",
       "imageCheckedAt": "2026-12-10T11:30:37.997367+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Byfield, Laferriere each scores twice in Kings win against Sharks",
+      "description": "Panarin has goal, assist for Los Angeles, which is 6-1-0 in past seven",
       "publishedAt": "2026-12-10T07:01:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796880741/prd/vuifpiii562tumn3fcrb",
-      "description": "Panarin has goal, assist for Los Angeles, which is 6-1-0 in past seven",
       "imageCheckedAt": "2026-12-10T11:30:38.026190+00:00"
     },
     {
@@ -381,9 +381,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Hischier has hat trick, Devils cruise past Red Wings for ninth straight win",
+      "description": "Gritsyuk scores twice, Luke Hughes gets three points in victory; Detroit drops fifth in row",
       "publishedAt": "2026-12-10T04:26:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796870764/prd/y4l12fwnuhy9jbtcyn4w",
-      "description": "Gritsyuk scores twice, Luke Hughes gets three points in victory; Detroit drops fifth in row",
       "imageCheckedAt": "2026-12-10T11:30:38.215836+00:00"
     },
     {
@@ -486,17 +486,6 @@
       "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     },
     {
-      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 07, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
-      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
-    },
-    {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 07, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
       "language": "en",
@@ -506,6 +495,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
       "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 07, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
+      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
     },
     {
       "title": "Fantasy hockey top 10 waiver wire pickups Dec 07, 2026",

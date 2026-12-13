@@ -1,19 +1,41 @@
 {
-  "updatedAt": "2026-12-12T16:49:40.594323+00:00",
+  "updatedAt": "2026-12-13T03:12:39.868808+00:00",
   "articles": [
     {
-      "title": "SuperCole válí. Hutson ničí soupeře ohromujícími příděly Nováčci: Nejproduktivnějším zelenáčem soutěže je bek, jehož bratr je hvězdou Montrealu 12. pro 2026",
+      "title": "MacKinnon opět trénuje. S rehabilitací je napřed, těší klub Hvězda Colorada měla původně chybět do února, teď je možné, že se vrátí do hry dřív 12. pro 2026",
+      "url": "https://www.nhl.com/cs/news/mackinnonova-rekonvalescence-jde-nad-plan",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "MacKinnon opět trénuje. S rehabilitací je napřed, těší klub",
+      "publishedAt": "2026-12-12T20:32:33.931000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xmsxjqcep7ag6gnu52ar",
+      "description": "Hvězda Colorada měla původně chybět do února, teď je možné, že se vrátí do hry dřív",
+      "imageCheckedAt": "2026-12-13T03:12:39.422642+00:00"
+    },
+    {
+      "title": "Kaprizov je na marodce se zraněním v dolní části těla Elitní útočník Minnesoty byl zapsán na seznam zraněných, v bodování NHL je třetí 12. pro 2026",
+      "url": "https://www.nhl.com/cs/news/kaprizov-je-na-seznamu-zranenych",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Kaprizov je na marodce se zraněním v dolní části těla",
+      "publishedAt": "2026-12-12T19:58:11.640000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/upmkj9akgoriskwdbuxt",
+      "description": "Elitní útočník Minnesoty byl zapsán na seznam zraněných, v bodování NHL je třetí",
+      "imageCheckedAt": "2026-12-13T03:12:39.636289+00:00"
+    },
+    {
+      "title": "SuperCole válí. Hutson ničí soupeře ohromujícími příděly 12. pro 2026",
       "url": "https://www.nhl.com/cs/news/hutson-nici-soupere-ohromujicimi-pridely",
       "language": "cs",
       "source": "NHL.com",
       "headline": "SuperCole válí. Hutson ničí soupeře ohromujícími příděly",
+      "description": "Nováčci: Nejproduktivnějším zelenáčem soutěže je bek, jehož bratr je hvězdou Montrealu",
       "publishedAt": "2026-12-12T13:51:02.750000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cp56ezdlguuuirz915mc",
-      "description": "Nováčci: Nejproduktivnějším zelenáčem soutěže je bek, jehož bratr je hvězdou Montrealu",
       "imageCheckedAt": "2026-12-12T16:49:39.725231+00:00"
     },
     {
-      "title": "Woll nulou zastoupil Vladaře. Flyers se nadechli Gólman Flyers při absenci českého reprezentanta převzal odpovědnost, proti Flames zazářil 33 zákroky 12. pro 2026",
+      "title": "Woll nulou zastoupil Vladaře. Flyers se nadechli 12. pro 2026",
       "url": "https://www.nhl.com/cs/news/woll-pomohl-nulou-flyers-ukoncit-serii-proher",
       "language": "cs",
       "source": "NHL.com",
@@ -24,18 +46,7 @@
       "imageCheckedAt": "2026-12-12T11:25:44.687600+00:00"
     },
     {
-      "title": "Bod naděje. Detroit věří v lepší zítřky Red Wings doma stáhli z 0:4 na 4:4, ale stejně prohráli. Pořád nejsme tam, kde chceme být, říká Compher 12. pro 2026",
-      "url": "https://www.nhl.com/cs/news/detroit-prohral-poseste-za-sebou",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Bod naděje. Detroit věří v lepší zítřky",
-      "description": "Red Wings doma stáhli z 0:4 na 4:4, ale stejně prohráli. Pořád nejsme tam, kde chceme být, říká Compher",
-      "publishedAt": "2026-12-12T07:40:02.813000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qqzy5xn0md3oqdu858ex",
-      "imageCheckedAt": "2026-12-12T11:25:44.692672+00:00"
-    },
-    {
-      "title": "900? Přiznávám, že myslím na tisícovku, píše Hertl Centr Vegas v blogu pro NHL.com/cs o kariérním milníku, proměně San Jose i o tom, jak omezil sladkosti 11. pro 2026",
+      "title": "900? Přiznávám, že myslím na tisícovku, píše Hertl 11. pro 2026",
       "url": "https://www.nhl.com/cs/news/blog-tomas-hertla-dil-druhy",
       "language": "cs",
       "source": "NHL.com",
@@ -46,59 +57,26 @@
       "imageCheckedAt": "2026-12-11T21:29:31.544558+00:00"
     },
     {
+      "title": "Bod naděje. Detroit věří v lepší zítřky 12. pro 2026",
+      "url": "https://www.nhl.com/cs/news/detroit-prohral-poseste-za-sebou",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Bod naděje. Detroit věří v lepší zítřky",
+      "description": "Red Wings doma stáhli z 0:4 na 4:4, ale stejně prohráli. Pořád nejsme tam, kde chceme být, říká Compher",
+      "publishedAt": "2026-12-12T07:40:02.813000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qqzy5xn0md3oqdu858ex",
+      "imageCheckedAt": "2026-12-12T11:25:44.692672+00:00"
+    },
+    {
       "title": "NHL vytvořila Výbor pro mezinárodní rozvoj 12. pro 2026",
       "url": "https://www.nhl.com/cs/news/nhl-vytvorila-vybor-pro-mezinarodni-rozvoj",
       "language": "cs",
       "source": "NHL.com",
       "headline": "NHL vytvořila Výbor pro mezinárodní rozvoj",
+      "description": "Nová skupina Rady guvernérů povede podporu dalšího růstu hokeje na evropských trzích",
       "publishedAt": "2026-12-12T14:31:35.731000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797021940/prd/ofxecbl06a0rqopmftsj",
-      "description": "Nová skupina Rady guvernérů povede podporu dalšího růstu hokeje na evropských trzích",
       "imageCheckedAt": "2026-12-12T16:49:39.709265+00:00"
-    },
-    {
-      "title": "Rada guvernérů se těší na nové výzvy i plány růstu NHL 11. pro 2026",
-      "url": "https://www.nhl.com/cs/news/rada-guverneru-se-tesi-na-vyzvy",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Rada guvernérů se těší na nové výzvy i plány růstu NHL",
-      "description": "Setkání pomohlo zástupcům klubových majitelů sladit noty směrem k budoucnosti",
-      "publishedAt": "2026-12-11T22:25:34.707000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797021843/prd/ynv53jaza4i2yactaeim",
-      "imageCheckedAt": "2026-12-12T01:27:20.803346+00:00"
-    },
-    {
-      "title": "Téma týdne: Pastrňák opět na marodce a šestibodový kazatel 11. pro 2026",
-      "url": "https://www.nhl.com/cs/news/pastrnak-znovu-na-marodce-a-new-jersey-vali",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Téma týdne: Pastrňák opět na marodce a šestibodový kazatel",
-      "description": "Devils natahují vítěznou šňůru, Tkachuk nasázel třetí hattrick sezony a McDavid upaluje za osobákem",
-      "publishedAt": "2026-12-11T14:41:34.370000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/eho6doajgua6siadmvje",
-      "imageCheckedAt": "2026-12-11T21:29:31.820234+00:00"
-    },
-    {
-      "title": "McKenna by se mohl vrátit do hry v sobotu proti Vegas 11. pro 2026",
-      "url": "https://www.nhl.com/cs/news/mckenna-se-blizi-k-navratu",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "McKenna by se mohl vrátit do hry v sobotu proti Vegas",
-      "description": "Jednička letošního draftu vynechala dva zápasy se zraněním v horní části těla",
-      "publishedAt": "2026-12-11T20:45:31.878000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vx0hzjoxukvu5vgunze3",
-      "imageCheckedAt": "2026-12-11T21:29:31.559984+00:00"
-    },
-    {
-      "title": "Chytá skvěle. Spoluhráči po výhře smekali před Vejmelkou 11. pro 2026",
-      "url": "https://www.nhl.com/cs/news/karel-vejmelka-mel-dalsi-povedeny-zapas",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Chytá skvěle. Spoluhráči po výhře smekali před Vejmelkou",
-      "description": "Český brankář Utahu vyhrál pátý duel z posledních šesti startů, tentokrát to odnesli Blues",
-      "publishedAt": "2026-12-11T12:21:26.722000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/hz2qih2vflp5pfcun4p3",
-      "imageCheckedAt": "2026-12-11T21:29:31.229755+00:00"
     },
     {
       "title": "FORČEK: Bergeron připomněl Krejčího genialitu díl podcastu NHL.com/cs a Livesportu rozebírá i situaci českých gólmanů v AHL a Dvorského přesun na farmu 10. pro 2026",
@@ -132,6 +110,50 @@
       "publishedAt": "2026-11-26T17:01:42.363000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v0s6hbm0dxooedokca4h",
       "imageCheckedAt": "2026-12-07T22:45:26.409684+00:00"
+    },
+    {
+      "title": "Rada guvernérů se těší na nové výzvy i plány růstu NHL 11. pro 2026",
+      "url": "https://www.nhl.com/cs/news/rada-guverneru-se-tesi-na-vyzvy",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Rada guvernérů se těší na nové výzvy i plány růstu NHL",
+      "description": "Setkání pomohlo zástupcům klubových majitelů sladit noty směrem k budoucnosti",
+      "publishedAt": "2026-12-11T22:25:34.707000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797021843/prd/ynv53jaza4i2yactaeim",
+      "imageCheckedAt": "2026-12-12T01:27:20.803346+00:00"
+    },
+    {
+      "title": "McKenna by se mohl vrátit do hry v sobotu proti Vegas 11. pro 2026",
+      "url": "https://www.nhl.com/cs/news/mckenna-se-blizi-k-navratu",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "McKenna by se mohl vrátit do hry v sobotu proti Vegas",
+      "description": "Jednička letošního draftu vynechala dva zápasy se zraněním v horní části těla",
+      "publishedAt": "2026-12-11T20:45:31.878000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vx0hzjoxukvu5vgunze3",
+      "imageCheckedAt": "2026-12-11T21:29:31.559984+00:00"
+    },
+    {
+      "title": "Téma týdne: Pastrňák opět na marodce a šestibodový kazatel 11. pro 2026",
+      "url": "https://www.nhl.com/cs/news/pastrnak-znovu-na-marodce-a-new-jersey-vali",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Téma týdne: Pastrňák opět na marodce a šestibodový kazatel",
+      "description": "Devils natahují vítěznou šňůru, Tkachuk nasázel třetí hattrick sezony a McDavid upaluje za osobákem",
+      "publishedAt": "2026-12-11T14:41:34.370000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/eho6doajgua6siadmvje",
+      "imageCheckedAt": "2026-12-11T21:29:31.820234+00:00"
+    },
+    {
+      "title": "Chytá skvěle. Spoluhráči po výhře smekali před Vejmelkou 11. pro 2026",
+      "url": "https://www.nhl.com/cs/news/karel-vejmelka-mel-dalsi-povedeny-zapas",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Chytá skvěle. Spoluhráči po výhře smekali před Vejmelkou",
+      "description": "Český brankář Utahu vyhrál pátý duel z posledních šesti startů, tentokrát to odnesli Blues",
+      "publishedAt": "2026-12-11T12:21:26.722000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/hz2qih2vflp5pfcun4p3",
+      "imageCheckedAt": "2026-12-11T21:29:31.229755+00:00"
     },
     {
       "title": "NHL dál prověřuje možnosti rozšíření, ale bez záruk 11. pro 2026",
@@ -244,95 +266,62 @@
       "imageCheckedAt": "2026-12-09T23:23:43.076702+00:00"
     },
     {
-      "title": "Slafkovský věří, že Montreal už konečně procitne 09. pro 2026",
-      "url": "https://www.nhl.com/cs/news/slafkovsky-veri-v-obrat",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Slafkovský věří, že Montreal už konečně procitne",
-      "description": "Canadiens prohráli osm z posledních devíti zápasů, jejich produktivita spadla na dno NHL. Slovenský útočník ale o týmu nepochybuje",
-      "publishedAt": "2026-12-09T19:37:06.398000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vqgvpc5e5azc4jy6ybcb",
-      "imageCheckedAt": "2026-12-09T23:23:43.099206+00:00"
-    },
-    {
-      "title": "Číslo 68 do akce! V Devils patří nováčkovi 09. pro 2026",
-      "url": "https://www.nhl.com/cs/news/steeves-s-cislem-68",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Číslo 68 do akce! V Devils patří nováčkovi",
-      "description": "Útočník Steeves si odbude premiéru v NHL s cifrou, kterou nejen v New Jersey proslavil Jaromír Jágr",
-      "publishedAt": "2026-12-09T18:05:56.251000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rnr9ginzgj9d4qca0omy",
-      "imageCheckedAt": "2026-12-09T23:23:43.176693+00:00"
-    },
-    {
-      "title": "Status Report: Zadorov out at least 2 months for Bruins Kucherov, Hagel expected to remain out for Lightning; Mantha, Lombardi back for Devils Dec 12, 2026",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-12-2026",
+      "title": "Power scores in OT, lifts Sabres past Ducks Wins it at 48 seconds, has assist; Thompson gets two points for Buffalo Dec 13, 2026",
+      "url": "https://www.nhl.com/news/anaheim-ducks-buffalo-sabres-game-recap-december-12-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "NHL Status Report: Zadorov out at least two months for Bruins after surgery",
-      "publishedAt": "2026-12-12T15:30:33.855000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797089197/prd/hjswj1knyre9qvdup3wn",
-      "description": "Kucherov, Hagel expected to remain out for Lightning; Mantha, Lombardi back for Devils",
-      "imageCheckedAt": "2026-12-12T16:49:39.924509+00:00"
+      "headline": "Power scores in OT, lifts Sabres past Ducks",
+      "publishedAt": "2026-12-13T02:51:26.361000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797129980/prd/vuzxdejojzwacfwb1mhe",
+      "description": "Wins it at 48 seconds, has assist; Thompson gets two points for Buffalo",
+      "imageCheckedAt": "2026-12-13T03:12:39.760323+00:00"
     },
     {
-      "title": "Aho scores in OT to lift Hurricanes past Islanders Forward ends it at 56 seconds for Carolina, which has points in 13 of 14; New York drops fourth in row Dec 12, 2026",
-      "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026",
+      "title": "Utah scores 3 short-handed goals, cruises to win Crouse gets two goals for Utah; Chicago drops sixth in row heading into Global Series Dec 13, 2026",
+      "url": "https://www.nhl.com/news/utah-mammoth-chicago-blackhawks-game-recap-december-12-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Aho scores in OT, lifts Hurricanes past Islanders for third straight win",
-      "description": "Forward ends it at 56 seconds for Carolina, which has points in 13 of 14; New York drops fourth in row",
-      "publishedAt": "2026-12-12T05:01:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/iwwixjoavhyjwi7ldmmd",
-      "imageCheckedAt": "2026-12-12T11:25:44.997069+00:00"
+      "headline": "Mammoth score three short-handed goals, ease past Blackhawks",
+      "publishedAt": "2026-12-13T02:55:42.390000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797129826/prd/kvjcrlakkzbbcwdvb7qt",
+      "description": "Crouse gets two goals for Utah; Chicago drops sixth in row heading into Global Series",
+      "imageCheckedAt": "2026-12-13T03:12:39.787926+00:00"
     },
     {
-      "title": "Foerster gets natural hat trick, Flyers end 5-game skid Dec 12, 2026",
-      "url": "https://www.nhl.com/news/calgary-flames-philadelphia-flyers-game-recap-december-11-2026",
+      "title": "Larkin, Hutson help Habs top Jackets to end skid Dec 12, 2026",
+      "url": "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-game-recap-december-12-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Foerster gets natural hat trick, Flyers blank Flames to end five-game skid",
-      "description": "Woll makes 33 saves for first shutout with Philadelphia; Cooley stops 29 for Calgary",
-      "publishedAt": "2026-12-12T04:35:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/w4onyf6bcxgj1f0xwh9g",
-      "imageCheckedAt": "2026-12-12T11:25:44.957894+00:00"
+      "headline": "Larkin, Hutson help Canadiens top Blue Jackets to end three-game skid",
+      "publishedAt": "2026-12-12T22:07:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797108339/prd/em51t5il8s3evskbhjao",
+      "description": "Forward scores in third straight, defenseman has three assists; Columbus had won five in row",
+      "imageCheckedAt": "2026-12-13T03:12:39.794776+00:00"
     },
     {
-      "title": "Cuylle scores 2nd in OT, Rangers recover to top Wings Dec 12, 2026",
-      "url": "https://www.nhl.com/news/new-york-rangers-detroit-red-wings-game-recap-december-11-2026",
+      "title": "Crosby, Pens edge slumping Bolts in shootout Dec 13, 2026",
+      "url": "https://www.nhl.com/news/pittsburgh-penguins-tampa-bay-lightning-game-recap-december-12-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Cuylle scores second goal in OT, Rangers recover to top Red Wings",
-      "description": "Forward wins it at 1:25 after Faulk ties game with 39 seconds left in third for Detroit",
-      "publishedAt": "2026-12-12T04:35:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797044553/prd/mogdatccghg5znakqwcz",
-      "imageCheckedAt": "2026-12-12T11:25:44.943992+00:00"
+      "headline": "Crosby lifts Penguins past slumping Lightning in shootout",
+      "publishedAt": "2026-12-13T01:24:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v1ksggu43v9igqbjfpoa",
+      "description": "Forward scores in regulation, then gets deciding goal; Tampa Bay drops fourth straight",
+      "imageCheckedAt": "2026-12-13T03:12:39.768467+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 12, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "title": "Kaprizov on IR, expected to miss 7-14 days for Wild Dec 12, 2026",
+      "url": "https://www.nhl.com/news/minnesota-wild-place-forward-kirill-kaprizov-on-injured-reserve",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
+      "headline": "Kaprizov placed on injured reserve by Wild, expected to miss 7-14 days",
+      "publishedAt": "2026-12-12T23:45:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/kaetr4vjhka0tkqcu29n",
+      "description": "Forward scored in loss to Blue Jackets on Thursday, is third in NHL with 52 points",
+      "imageCheckedAt": "2026-12-13T03:12:39.781535+00:00"
     },
     {
-      "title": "MacKinnon returns to practice with Avalanche Dec 11, 2026",
-      "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-december-11-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "MacKinnon returns to practice with Avalanche",
-      "description": "Center on ice four weeks into 12-week timeline",
-      "publishedAt": "2026-12-11T22:02:51.930000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rdvrtupmgevfiyyvbjtu",
-      "imageCheckedAt": "2026-12-12T01:27:21.141226+00:00"
-    },
-    {
-      "title": "McKenna expected to return for Maple Leafs tonight Dec 12, 2026",
+      "title": "McKenna returns to lineup for Maple Leafs Dec 13, 2026",
       "url": "https://www.nhl.com/news/maple-leafs-gavin-mckenna-could-return-against-golden-knights",
       "language": "en",
       "source": "NHL.com",
@@ -343,59 +332,81 @@
       "imageCheckedAt": "2026-12-11T21:29:32.183653+00:00"
     },
     {
-      "title": "BOG excited for challenges ahead, plans for growth Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nhl-board-of-governors-excited-for-challenges-ahead-growth-of-league",
+      "title": "Status Report: Zadorov out at least 2 months for Bruins Dec 13, 2026",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-12-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "BOG excited for challenges ahead, plans for growth of League",
-      "description": "Meetings provide opportunities for governors to align in quest to face future",
-      "publishedAt": "2026-12-11T21:35:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797021843/prd/ynv53jaza4i2yactaeim",
-      "imageCheckedAt": "2026-12-12T01:27:21.225113+00:00"
+      "headline": "NHL Status Report: Zadorov out at least two months for Bruins after surgery",
+      "description": "Kucherov, Hagel expected to remain out for Lightning; Mantha, Lombardi back for Devils",
+      "publishedAt": "2026-12-12T15:30:33.855000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797089197/prd/hjswj1knyre9qvdup3wn",
+      "imageCheckedAt": "2026-12-12T16:49:39.924509+00:00"
     },
     {
-      "title": "NHL to keep exploring expansion with no guarantees Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nhl-to-continue-exploring-potential-expansion-with-no-guarantees",
+      "title": "MacKinnon returns to practice with Avalanche Dec 12, 2026",
+      "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-december-11-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "NHL to continue exploring potential expansion with no guarantees",
-      "description": "Commissioner says questions must be resolved as to whether adding 33rd franchise makes sense",
-      "publishedAt": "2026-12-11T01:36:54.403000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/weyudpne31ouyqthls8x",
-      "imageCheckedAt": "2026-12-11T04:39:12.481896+00:00"
+      "headline": "MacKinnon returns to practice with Avalanche",
+      "description": "Center on ice four weeks into 12-week timeline",
+      "publishedAt": "2026-12-11T22:02:51.930000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rdvrtupmgevfiyyvbjtu",
+      "imageCheckedAt": "2026-12-12T01:27:21.141226+00:00"
     },
     {
-      "title": "Celebrini, Stenberg each extends point streak to nine, Sharks defeat Kings Dec 12, 2026",
-      "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026",
+      "title": "Youth tournament honors legacy of Jessi Pierce Dec 11, 2026",
+      "url": "https://www.nhl.com/news/inaugural-jessi-pierce-community-cup-youth-hockey-tournament-to-be-held-this-weekend-in-minnesota",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Celebrini, Stenberg each extends point streak to nine, Sharks defeat Kings",
-      "description": "San Jose captain has three assists, forward gets two points; Kuemper stops 33 for Los Angeles",
-      "publishedAt": "2026-12-12T07:22:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797055124/prd/jlc1osptw0gtycceeryg",
-      "imageCheckedAt": "2026-12-12T11:25:44.990979+00:00"
+      "headline": "Youth tournament honors legacy of NHL.com’s Jessi Pierce",
+      "publishedAt": "2026-12-11T14:13:11.247000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/nttosxbh7vz2yoskhj4b",
+      "description": "U12 girls’ games this weekend to raise money for scholarship to honor community icon",
+      "imageCheckedAt": "2026-12-13T03:12:39.866562+00:00"
     },
     {
-      "title": "Jenner, Hutson each scores twice, Capitals cruise past Kraken Dec 11, 2026",
-      "url": "https://www.nhl.com/news/washington-capitals-seattle-kraken-game-recap-december-10-2026",
+      "title": "Nugent-Hopkins scores lone goal in OT, Oilers blank Senators Dec 13, 2026",
+      "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Jenner, Hutson each scores twice, Capitals cruise past Kraken",
-      "description": "Forward also has assist, defenseman extends point streak to eight",
-      "publishedAt": "2026-12-11T06:42:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/r7lfmfaxzvcjcjgo6w5t",
-      "imageCheckedAt": "2026-12-11T07:35:33.305532+00:00"
+      "headline": "Nugent-Hopkins scores lone goal in OT, Oilers blank Senators",
+      "publishedAt": "2026-12-13T03:05:32.901000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/jtsxbzfc4trx1fa5amf5",
+      "description": "Forward wins it at 1:07, Levi makes 24 saves for Edmonton's seventh straight win",
+      "imageCheckedAt": "2026-12-13T03:12:39.826047+00:00"
     },
     {
-      "title": "O'Reilly has three points, Predators defeat skidding Canucks Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nashville-predators-vancouver-canucks-game-recap-december-10-2026",
+      "title": "Wild score three unanswered goals, rally to defeat Jets Dec 13, 2026",
+      "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-12-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "O'Reilly has three points, Predators defeat skidding Canucks",
-      "description": "Josi scores twice for Nashville; Vancouver drops ninth in row",
-      "publishedAt": "2026-12-11T06:28:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796963744/prd/znmakg5uwi0j0gztrab3",
-      "imageCheckedAt": "2026-12-11T07:35:33.299461+00:00"
+      "headline": "Wild score three unanswered goals, rally to defeat Jets",
+      "publishedAt": "2026-12-13T01:02:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797118651/prd/lxqff2w4zrvfsnf6hsus",
+      "description": "Wallstedt makes 20 saves for Minnesota; Scheifele extends point streak to five for Winnipeg",
+      "imageCheckedAt": "2026-12-13T03:12:39.859232+00:00"
+    },
+    {
+      "title": "Meier, Devils top Bruins, extend win streak to 10 Dec 12, 2026",
+      "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Meier, Devils top Bruins, extend win streak to 10",
+      "publishedAt": "2026-12-12T22:21:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797108526/prd/spuhmdgitqbatlmz0f76",
+      "description": "Gets two goals for New Jersey, which scores at least five for sixth straight game",
+      "imageCheckedAt": "2026-12-13T03:12:39.849903+00:00"
+    },
+    {
+      "title": "Projected lineups, starting goalies for today Dec 13, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 12, 2026",
@@ -409,7 +420,7 @@
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
     },
     {
-      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 11, 2026",
+      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 12, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
       "language": "en",
       "source": "NHL.com",
@@ -517,17 +528,6 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796656689/prd/fnpasm81fpoogxgmxenp",
       "imageCheckedAt": "2026-12-12T11:25:45.041678+00:00"
-    },
-    {
-      "title": "NHL EDGE stats: Edvinsson’s upside after Red Wings matched offer sheet Dec 04, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-simon-edvinsson-detroit-red-wings-offer-sheet-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats: Edvinsson’s upside after Red Wings matched offer sheet",
-      "publishedAt": "2026-12-04T16:48:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796402362/prd/pzrdhqfzmtoexeuljydh",
-      "description": "Defenseman excels from high-danger zones, brings goal-scoring, size, physicality",
-      "imageCheckedAt": "2026-12-12T16:49:40.592483+00:00"
     }
   ]
 }

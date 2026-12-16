@@ -1,30 +1,63 @@
 {
-  "updatedAt": "2026-12-16T15:55:28.001730+00:00",
+  "updatedAt": "2026-12-16T21:20:38.938149+00:00",
   "articles": [
+    {
+      "title": "Postava jde po nule ihned znovu do akce Poté, co zazářil proti Kings, dostane nováček v brance Detroitu šanci i ve Washingtonu 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/postava-opet-bude-chytat",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Postava jde po nule ihned znovu do akce",
+      "publishedAt": "2026-12-16T20:53:14.376000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/o22ritqave94pk9mvk98",
+      "description": "Poté, co zazářil proti Kings, dostane nováček v brance Detroitu šanci i ve Washingtonu",
+      "imageCheckedAt": "2026-12-16T21:20:38.175045+00:00"
+    },
+    {
+      "title": "Hokejová pošta: Úspěšnost 89 procent je dnes průměr Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Flyers s Canadiens po šance San Jose 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/hokejova-posta-o-golmanech-flyers-i-canadiens",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Hokejová pošta: Úspěšnost 89 procent je dnes průměr",
+      "publishedAt": "2026-12-16T16:52:26.178000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e9zt5miahrhfq5waehdq",
+      "description": "Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Flyers s Canadiens po šance San Jose",
+      "imageCheckedAt": "2026-12-16T21:20:38.749338+00:00"
+    },
+    {
+      "title": "Kane připravuje německý comeback. Proto jsem tady, říká Velezkušený útočník se chystá už na svůj čtvrtý zápas NHL v Evropě. Pro strádající Chicago je to živá voda 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/patrick-kane-se-snazi-o-navrat-pri-na-global-series",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Kane připravuje německý comeback. Proto jsem tady, říká",
+      "publishedAt": "2026-12-16T16:14:12.715000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/slxgayfxdz3rtdggoc8b",
+      "description": "Velezkušený útočník se chystá už na svůj čtvrtý zápas NHL v Evropě. Pro strádající Chicago je to živá voda",
+      "imageCheckedAt": "2026-12-16T21:20:38.500478+00:00"
+    },
     {
       "title": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas Ve výběru, který se 5. a 6. února ukáže na Utkání hvězd v UBS Areně, by mohli být také německá a švýcarská esa 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/na-odhadovane-soupisce-tymu-sveta-je-pastrnak-i-necas",
       "language": "cs",
       "source": "NHL.com",
       "headline": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas",
+      "description": "Ve výběru, který se 5. a 6. února ukáže na Utkání hvězd v UBS Areně, by mohli být také německá a švýcarská esa",
       "publishedAt": "2026-12-16T15:27:37.311000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxjnhlr1pvdg12mn8bgz",
-      "description": "Ve výběru, který se 5. a 6. února ukáže na Utkání hvězd v UBS Areně, by mohli být také německá a švýcarská esa",
       "imageCheckedAt": "2026-12-16T15:55:27.877091+00:00"
     },
     {
-      "title": "Jede nad plán. MacKinnon cílí na Winter Classic Hvězdný centr doufá, že navzdory lékařským prognózám stihne na Silvestra slavnostní duel pod širákem 16. pro 2026",
+      "title": "Jede nad plán. MacKinnon cílí na Winter Classic 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/mackinnon-veri-ve-start-ve-winter-classic",
       "language": "cs",
       "source": "NHL.com",
       "headline": "Jede nad plán. MacKinnon cílí na Winter Classic",
+      "description": "Hvězdný centr doufá, že navzdory lékařským prognózám stihne na Silvestra slavnostní duel pod širákem",
       "publishedAt": "2026-12-16T14:34:01.013000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tvjfoc0mp1nstjnrflwa",
-      "description": "Hvězdný centr doufá, že navzdory lékařským prognózám stihne na Silvestra slavnostní duel pod širákem",
       "imageCheckedAt": "2026-12-16T15:55:27.864514+00:00"
     },
     {
-      "title": "Bláznivý gól. Karlsson ožil, Penguins mají naději U hvězdného beka se čile spekuluje o přestupu, Pittsburgh nicméně v prosinci začal kupit výhry 16. pro 2026",
+      "title": "Bláznivý gól. Karlsson ožil, Penguins mají naději 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/karlssonuv-kuriozni-gol-dal-penguins-nadeji",
       "language": "cs",
       "source": "NHL.com",
@@ -35,7 +68,7 @@
       "imageCheckedAt": "2026-12-16T12:28:44.687556+00:00"
     },
     {
-      "title": "Výkon snů. Postava má první nulu v NHL Český brankář 30 zákroky vychytal Los Angeles. Je velkou součástí naší budoucnosti, řekl kouč Detroitu 16. pro 2026",
+      "title": "Výkon snů. Postava má první nulu v NHL 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/postava-slavi-prvni-ciste-konto-v-nhl",
       "language": "cs",
       "source": "NHL.com",
@@ -66,39 +99,6 @@
       "publishedAt": "2026-12-15T14:59:04.408000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/elmynpzxiydqzl3e6znx",
       "imageCheckedAt": "2026-12-16T01:16:45.026581+00:00"
-    },
-    {
-      "title": "Nemít Němce může být výhoda, zní z Blackhawks 15. pro 2026",
-      "url": "https://www.nhl.com/cs/news/chicago-se-bez-sveho-nemce-soustredi-jen-na-hokej",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Nemít Němce může být výhoda, zní z Blackhawks",
-      "description": "Duely Global Series v Düsseldorfu se točí kolem ottawského Stützleho, Chicago žádného domácího hráče nepřivezlo",
-      "publishedAt": "2026-12-15T18:39:55.631000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797359612/prd/iywsnizoryz00hcqz6cm",
-      "imageCheckedAt": "2026-12-16T01:16:44.610631+00:00"
-    },
-    {
-      "title": "Bez Bedarda. Kane a Byram ale do Německa letí 15. pro 2026",
-      "url": "https://www.nhl.com/cs/news/chicago-do-nemecka-bez-bedarda-a-s-kanem-i-byramem",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Bez Bedarda. Kane a Byram ale do Německa letí",
-      "description": "Chřadnoucí Blackhawks čekají v Düsseldorfu utkání Global Series proti Ottawě, možná nasadí i uzdravené",
-      "publishedAt": "2026-12-15T09:37:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/crcsd0yjxnufeicvykcf",
-      "imageCheckedAt": "2026-12-16T01:16:45.068451+00:00"
-    },
-    {
-      "title": "Šance pro Postavu. Proti Kings si připíše druhý start 15. pro 2026",
-      "url": "https://www.nhl.com/cs/news/postava-pujde-proti-kings-do-akce",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Šance pro Postavu. Proti Kings si připíše druhý start",
-      "description": "Český gólman Detroitu nastoupí v NHL od první minuty poprvé od 27. října, trenér McLellan mu věří",
-      "publishedAt": "2026-12-15T17:53:22.273000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/d2lqicz1fykjjepzfu2f",
-      "imageCheckedAt": "2026-12-16T01:16:44.662775+00:00"
     },
     {
       "title": "FORČEK: Bergeron připomněl Krejčího genialitu díl podcastu NHL.com/cs a Livesportu rozebírá i situaci českých gólmanů v AHL a Dvorského přesun na farmu 10. pro 2026",
@@ -145,6 +145,28 @@
       "imageCheckedAt": "2026-12-16T01:16:44.920755+00:00"
     },
     {
+      "title": "Nemít Němce může být výhoda, zní z Blackhawks 15. pro 2026",
+      "url": "https://www.nhl.com/cs/news/chicago-se-bez-sveho-nemce-soustredi-jen-na-hokej",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Nemít Němce může být výhoda, zní z Blackhawks",
+      "description": "Duely Global Series v Düsseldorfu se točí kolem ottawského Stützleho, Chicago žádného domácího hráče nepřivezlo",
+      "publishedAt": "2026-12-15T18:39:55.631000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797359612/prd/iywsnizoryz00hcqz6cm",
+      "imageCheckedAt": "2026-12-16T01:16:44.610631+00:00"
+    },
+    {
+      "title": "Šance pro Postavu. Proti Kings si připíše druhý start 15. pro 2026",
+      "url": "https://www.nhl.com/cs/news/postava-pujde-proti-kings-do-akce",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Šance pro Postavu. Proti Kings si připíše druhý start",
+      "description": "Český gólman Detroitu nastoupí v NHL od první minuty poprvé od 27. října, trenér McLellan mu věří",
+      "publishedAt": "2026-12-15T17:53:22.273000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/d2lqicz1fykjjepzfu2f",
+      "imageCheckedAt": "2026-12-16T01:16:44.662775+00:00"
+    },
+    {
       "title": "Dvě zlatá vejce. Utah nechává své klenoty dozrát 15. pro 2026",
       "url": "https://www.nhl.com/cs/news/desnoyers-a-iginla-rostou-v-tucsonu",
       "language": "cs",
@@ -154,6 +176,17 @@
       "publishedAt": "2026-12-15T15:06:01.536000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tboa5ay8gv5eexszahpy",
       "imageCheckedAt": "2026-12-16T01:16:44.883062+00:00"
+    },
+    {
+      "title": "Bez Bedarda. Kane a Byram ale do Německa letí 15. pro 2026",
+      "url": "https://www.nhl.com/cs/news/chicago-do-nemecka-bez-bedarda-a-s-kanem-i-byramem",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Bez Bedarda. Kane a Byram ale do Německa letí",
+      "description": "Chřadnoucí Blackhawks čekají v Düsseldorfu utkání Global Series proti Ottawě, možná nasadí i uzdravené",
+      "publishedAt": "2026-12-15T09:37:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/crcsd0yjxnufeicvykcf",
+      "imageCheckedAt": "2026-12-16T01:16:45.068451+00:00"
     },
     {
       "title": "Vejmelka předčil Nečase, Utah vyhrál 15. pro 2026",
@@ -233,51 +266,29 @@
       "imageCheckedAt": "2026-12-13T17:52:59.648842+00:00"
     },
     {
-      "title": "Milníky na dohled: Malkina čeká 1300. zápas 13. pro 2026",
-      "url": "https://www.nhl.com/cs/news/slafkovsky-dohani-hossu",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Milníky na dohled: Malkina čeká 1300. zápas",
-      "description": "Slafkovský může předehnat Hossu v počtu asistencí za kalendářní rok, Carolina píše historii",
-      "publishedAt": "2026-12-13T15:03:15.410000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v1telwzeb69m491xkwef",
-      "imageCheckedAt": "2026-12-13T17:52:59.632834+00:00"
-    },
-    {
-      "title": "Byl skvělý. Spoluhráči chválí brankáře Postavu 13. pro 2026",
-      "url": "https://www.nhl.com/cs/news/povolany-postava-se-blysknul-proti-floride",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Byl skvělý. Spoluhráči chválí brankáře Postavu",
-      "description": "Český gólman dorazil z AHL až těsně před zápasem, proti Floridě však potom zazářil",
-      "publishedAt": "2026-12-13T11:44:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tcf463h7l87esdmof54h",
-      "imageCheckedAt": "2026-12-13T17:52:59.570547+00:00"
-    },
-    {
-      "title": "Konečně. Výtečný Dobeš ukončil trápení Montrealu 13. pro 2026",
-      "url": "https://www.nhl.com/cs/news/dobes-pomohl-montrealu-ke-klicove-vyhre",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Konečně. Výtečný Dobeš ukončil trápení Montrealu",
-      "description": "Český gólman se raduje z první výhry od 19. listopadu. Canadiens pomohlo, že si hráči před zápasem krizi vyříkali",
-      "publishedAt": "2026-12-13T07:07:23.913000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797145422/prd/m1vtlrpp6tkjysrljqvv",
-      "imageCheckedAt": "2026-12-13T17:53:00.011503+00:00"
-    },
-    {
-      "title": "Hartman’s 2nd goal ties it late, Wild top Leafs in OT Coleman wins it with 41.4 seconds left; Stolarz stops 41 for Toronto, which has lost six of eight Dec 16, 2026",
-      "url": "https://www.nhl.com/news/toronto-maple-leafs-minnesota-wild-game-recap-december-15-2026",
+      "title": "Projected lineups, starting goalies for tonight Latest line combinations, defense pairs, injury news from NHL.com writers Dec 16, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Hartman’s second goal ties it late, Wild edge Maple Leafs in OT",
-      "description": "Coleman wins it with 41.4 seconds left; Stolarz stops 41 for Toronto, which has lost six of eight",
-      "publishedAt": "2026-12-16T04:10:15.697000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxo6pwviwwsopoubxifw",
-      "imageCheckedAt": "2026-12-16T04:16:54.354103+00:00"
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "MacKinnon could be back for Avs by Winter Classic Star center had 12-week timeline for lower-body injury sustained Nov. 12; outdoor game in Utah is Dec. 31 Dec 15, 2026",
+      "title": "On Tap: Celebrini, Stenberg visit Vegas with Sharks Ducks' Gauthier can be first 30-goal scorer this season; Rangers in Philadelphia after big win Dec 16, 2026",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-16-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL On Tap: Celebrini, Stenberg seek milestone for Sharks at Golden Knights",
+      "publishedAt": "2026-12-16T15:29:21.595000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797434748/prd/usrlu8ov5uyvhkjwrb2k",
+      "description": "Ducks' Gauthier can be first 30-goal scorer this season; Rangers in Philadelphia after big win",
+      "imageCheckedAt": "2026-12-16T21:20:38.894470+00:00"
+    },
+    {
+      "title": "MacKinnon could be back for Avs by Winter Classic Dec 15, 2026",
       "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-december-15-2026",
       "language": "en",
       "source": "NHL.com",
@@ -288,81 +299,59 @@
       "imageCheckedAt": "2026-12-16T01:16:45.345440+00:00"
     },
     {
-      "title": "Blake pushes point streak to 11, Canes win 5th in row Dec 16, 2026",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-columbus-blue-jackets-game-recap-december-15-2026",
+      "title": "Kane hopes to return for Hawks at Global Series Dec 16, 2026",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-patrick-kane-hopes-to-return-from-injury-at-nhl-global-series-germany",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Blake extends point streak to 11, Hurricanes defeat Blue Jackets",
-      "description": "Stankoven has goal, three assists for Carolina; Columbus drops third in row",
-      "publishedAt": "2026-12-16T03:00:12.086000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797389960/prd/jjkknoo3nex0j64f9b9o",
-      "imageCheckedAt": "2026-12-16T04:16:54.346020+00:00"
+      "headline": "Kane hopes to return from injury for Blackhawks at Global Series Germany",
+      "publishedAt": "2026-12-16T16:11:55.982000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797437668/prd/sudwo0dfluiw2gh4p7rv",
+      "description": "Forward has missed past nine games for Chicago, which has lost six straight",
+      "imageCheckedAt": "2026-12-16T21:20:38.886365+00:00"
     },
     {
-      "title": "Penguins defeat Lightning for 2nd time in 4 days Dec 16, 2026",
-      "url": "https://www.nhl.com/news/tampa-bay-lightning-pittsburgh-penguins-game-recap-december-15-2026",
+      "title": "World projected roster for 2027 NHL All-Star Game Dec 16, 2026",
+      "url": "https://www.nhl.com/news/nhl-all-star-game-2027-world-projected-roster-december-16-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Penguins build early lead, defeat Lightning for second time in four days",
-      "description": "Crosby, Malkin each has two assists for Pittsburgh; Vasilevskiy exits after first period for Tampa Bay",
-      "publishedAt": "2026-12-16T03:59:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/bevnw8xyxpbyly9kf6me",
-      "imageCheckedAt": "2026-12-16T04:16:54.269301+00:00"
+      "headline": "Draisaitl, Sorokin among projected for World for 2027 All-Star Game",
+      "publishedAt": "2026-12-16T15:19:15.082000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797434469/prd/xel9gnoscctdjrrwaiv5",
+      "description": "Could join Pastrnak, Kucherov at UBS Arena on Feb. 5-6; fan vote begins Thursday",
+      "imageCheckedAt": "2026-12-16T21:20:38.914221+00:00"
     },
     {
-      "title": "Horvat scores 2nd goal in OT, Isles end 4-game skid Dec 16, 2026",
-      "url": "https://www.nhl.com/news/new-york-islanders-utah-mammoth-game-recap-december-15-2026",
+      "title": "Status Report: Huberdeau injured again for Flames Dec 16, 2026",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-16-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Horvat wins it with second goal in OT, Islanders defeat Mammoth to end four-game skid",
-      "description": "Forward scores at 3:05 for New York; Lee scores against former team for Utah, which had won three straight",
-      "publishedAt": "2026-12-16T06:16:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797397898/prd/yybq67rchso1zil0xgvl",
-      "imageCheckedAt": "2026-12-16T12:28:44.875452+00:00"
+      "headline": "NHL Status Report: Huberdeau injured in season debut for Flames",
+      "publishedAt": "2026-12-16T20:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797434700/prd/mu5y5nuw7dn6mia5lkjy",
+      "description": "Howden week to week for Golden Knights; Vasilevskiy leaves Lightning loss",
+      "imageCheckedAt": "2026-12-16T21:20:38.935762+00:00"
     },
     {
-      "title": "Skinner makes 34 saves, Jets edge Blues in shootout Dec 16, 2026",
-      "url": "https://www.nhl.com/news/winnipeg-jets-st-louis-blues-game-recap-december-15-2026",
+      "title": "Byram likely to return for Hawks in Global Series opener Dec 16, 2026",
+      "url": "https://www.nhl.com/news/topic/global-series/bowen-byram-likely-to-return-for-chicago-blackhawks-in-nhl-global-series-opener",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Skinner makes 34 saves, Jets edge Blues in shootout",
-      "description": "Bjork scores in shootout for Winnipeg; St. Louis loses fourth straight",
-      "publishedAt": "2026-12-16T03:55:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797393044/prd/p8dlmjbdbysehhm6ez41",
-      "imageCheckedAt": "2026-12-16T04:16:54.360851+00:00"
+      "headline": "Byram likely to return for Blackhawks in NHL Global Series opener",
+      "publishedAt": "2026-12-16T14:28:13.998000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797431249/prd/msps3ijkvtwub8xhnice",
+      "description": "Defenseman, out since Oct. 13, hopes to revive Chicago's struggling power play",
+      "imageCheckedAt": "2026-12-16T21:20:38.900470+00:00"
     },
     {
-      "title": "Beniers gets career-high 4 points, Kraken cruise Dec 16, 2026",
-      "url": "https://www.nhl.com/news/seattle-kraken-nashville-predators-game-recap-december-15-2026",
+      "title": "EDGE stats behind Stenberg’s 10-game point streak Dec 16, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-ivar-stenberg-san-jose-sharks-2026-27",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Beniers gets career-high four points, Kraken cruise past Predators",
-      "description": "Eberle also has two goals, two assists for Seattle; Saros pulled for Nashville",
-      "publishedAt": "2026-12-16T04:01:46.681000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797391999/prd/anh9e0iyoijcwrekdh4p",
-      "imageCheckedAt": "2026-12-16T04:16:54.318682+00:00"
-    },
-    {
-      "title": "Sabres pull out OT win after Flames tie it at buzzer Dec 16, 2026",
-      "url": "https://www.nhl.com/news/calgary-flames-buffalo-sabres-game-recap-december-15-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Sabres pull out OT win after Flames tie it in final seconds of third",
-      "description": "Thompson ends it on breakaway at 3:04 following goal from Suniev at 19:56",
-      "publishedAt": "2026-12-16T03:10:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797390121/prd/tvfhnqdhzsqwkjqbsvt2",
-      "imageCheckedAt": "2026-12-16T04:16:54.262038+00:00"
-    },
-    {
-      "title": "Postava gets 1st NHL shutout, Red Wings top Kings Dec 16, 2026",
-      "url": "https://www.nhl.com/news/los-angeles-kings-detroit-red-wings-game-recap-december-15-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Postava makes 30 saves for first career shutout, Red Wings top Kings",
-      "description": "Rookie in second NHL start for Detroit, Arvidsson has goal, assist",
-      "publishedAt": "2026-12-16T03:35:08.898000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ogv1d9khb1dt5nl0e6kh",
-      "imageCheckedAt": "2026-12-16T04:16:54.333071+00:00"
+      "headline": "NHL EDGE stats behind Stenberg’s early impact with Sharks",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797442306/prd/csth0q2pccvlcwfiiyuu",
+      "description": "Rookie has 10-game point streak on line with Celebrini, among high-danger goal leaders",
+      "imageCheckedAt": "2026-12-16T21:20:38.922556+00:00"
     },
     {
       "title": "Ovechkin breaks tie, helps Capitals defeat Stars for fifth win in row Dec 16, 2026",
@@ -376,18 +365,62 @@
       "imageCheckedAt": "2026-12-16T12:28:45.012700+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 15, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "title": "Horvat wins it with second goal in OT, Islanders defeat Mammoth to end four-game skid Dec 16, 2026",
+      "url": "https://www.nhl.com/news/new-york-islanders-utah-mammoth-game-recap-december-15-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
+      "headline": "Horvat wins it with second goal in OT, Islanders defeat Mammoth to end four-game skid",
+      "description": "Forward scores at 3:05 for New York; Lee scores against former team for Utah, which had won three straight",
+      "publishedAt": "2026-12-16T06:16:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797397898/prd/yybq67rchso1zil0xgvl",
+      "imageCheckedAt": "2026-12-16T12:28:44.875452+00:00"
     },
     {
-      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 15, 2026",
+      "title": "Hartman’s second goal ties it late, Wild edge Maple Leafs in OT Dec 16, 2026",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-minnesota-wild-game-recap-december-15-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Hartman’s second goal ties it late, Wild edge Maple Leafs in OT",
+      "description": "Coleman wins it with 41.4 seconds left; Stolarz stops 41 for Toronto, which has lost six of eight",
+      "publishedAt": "2026-12-16T04:10:15.697000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxo6pwviwwsopoubxifw",
+      "imageCheckedAt": "2026-12-16T04:16:54.354103+00:00"
+    },
+    {
+      "title": "Beniers gets career-high four points, Kraken cruise past Predators Dec 16, 2026",
+      "url": "https://www.nhl.com/news/seattle-kraken-nashville-predators-game-recap-december-15-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Beniers gets career-high four points, Kraken cruise past Predators",
+      "description": "Eberle also has two goals, two assists for Seattle; Saros pulled for Nashville",
+      "publishedAt": "2026-12-16T04:01:46.681000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797391999/prd/anh9e0iyoijcwrekdh4p",
+      "imageCheckedAt": "2026-12-16T04:16:54.318682+00:00"
+    },
+    {
+      "title": "Skinner makes 34 saves, Jets edge Blues in shootout Dec 16, 2026",
+      "url": "https://www.nhl.com/news/winnipeg-jets-st-louis-blues-game-recap-december-15-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Skinner makes 34 saves, Jets edge Blues in shootout",
+      "description": "Bjork scores in shootout for Winnipeg; St. Louis loses fourth straight",
+      "publishedAt": "2026-12-16T03:55:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797393044/prd/p8dlmjbdbysehhm6ez41",
+      "imageCheckedAt": "2026-12-16T04:16:54.360851+00:00"
+    },
+    {
+      "title": "Postava makes 30 saves for first career shutout, Red Wings top Kings Dec 16, 2026",
+      "url": "https://www.nhl.com/news/los-angeles-kings-detroit-red-wings-game-recap-december-15-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Postava makes 30 saves for first career shutout, Red Wings top Kings",
+      "description": "Rookie in second NHL start for Detroit, Arvidsson has goal, assist",
+      "publishedAt": "2026-12-16T03:35:08.898000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ogv1d9khb1dt5nl0e6kh",
+      "imageCheckedAt": "2026-12-16T04:16:54.333071+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 16, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
       "source": "NHL.com",
@@ -396,6 +429,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
+    },
+    {
+      "title": "NHL EDGE stats for 'Wednesday Night Hockey' Dec 16, 2026",
+      "url": "https://www.nhl.com/news/nhl-edge-stats-wednesday-night-hockey-amazon-prime-2026-27",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats for 'Wednesday Night Hockey'",
+      "description": "Maple Leafs’ Matthews high-danger standout; Stars' Oettinger among best at saves from distance",
+      "publishedAt": "2026-12-09T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796835963/prd/f6dfoijyuh08hj7k6lz0",
+      "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
       "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 15, 2026",
@@ -484,50 +528,6 @@
       "publishedAt": "2026-12-07T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
       "imageCheckedAt": "2026-12-07T22:45:29.095001+00:00"
-    },
-    {
-      "title": "NHL EDGE: Stamkos reaches fastest skating speed of season Dec 09, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-leaders-for-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE: Stamkos reaches fastest skating speed of season",
-      "description": "Predators forward had 24.51-mph burst, averaging more than point per game at age 36",
-      "publishedAt": "2026-12-09T18:15:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796840379/prd/zwh7n2qxi1a107l66v3d",
-      "imageCheckedAt": "2026-12-16T04:16:54.894918+00:00"
-    },
-    {
-      "title": "NHL EDGE stats for 'Wednesday Night Hockey' Dec 09, 2026",
-      "url": "https://www.nhl.com/news/nhl-edge-stats-wednesday-night-hockey-amazon-prime-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats for 'Wednesday Night Hockey'",
-      "description": "Maple Leafs’ Matthews high-danger standout; Stars' Oettinger among best at saves from distance",
-      "publishedAt": "2026-12-09T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796835963/prd/f6dfoijyuh08hj7k6lz0",
-      "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
-    },
-    {
-      "title": "NHL EDGE stats: Edvinsson’s upside after Red Wings matched offer sheet Dec 04, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-simon-edvinsson-detroit-red-wings-offer-sheet-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats: Edvinsson’s upside after Red Wings matched offer sheet",
-      "description": "Defenseman excels from high-danger zones, brings goal-scoring, size, physicality",
-      "publishedAt": "2026-12-04T16:48:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796402362/prd/pzrdhqfzmtoexeuljydh",
-      "imageCheckedAt": "2026-12-16T12:28:45.420850+00:00"
-    },
-    {
-      "title": "NHL EDGE stats for 2026 NHL Global Series Germany Dec 15, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-global-series-germany-ottawa-senators-chicago-blackhawks-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
-      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
-      "publishedAt": "2026-12-15T20:06:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
-      "imageCheckedAt": "2026-12-16T01:16:45.352321+00:00"
     }
   ]
 }

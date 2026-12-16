@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:20:38.938149+00:00",
+  "updatedAt": "2026-12-16T23:00:45.369792+00:00",
   "articles": [
     {
       "title": "Postava jde po nule ihned znovu do akce Poté, co zazářil proti Kings, dostane nováček v brance Detroitu šanci i ve Washingtonu 16. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Postava jde po nule ihned znovu do akce",
+      "description": "Poté, co zazářil proti Kings, dostane nováček v brance Detroitu šanci i ve Washingtonu",
       "publishedAt": "2026-12-16T20:53:14.376000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/o22ritqave94pk9mvk98",
-      "description": "Poté, co zazářil proti Kings, dostane nováček v brance Detroitu šanci i ve Washingtonu",
       "imageCheckedAt": "2026-12-16T21:20:38.175045+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Hokejová pošta: Úspěšnost 89 procent je dnes průměr",
+      "description": "Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Flyers s Canadiens po šance San Jose",
       "publishedAt": "2026-12-16T16:52:26.178000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e9zt5miahrhfq5waehdq",
-      "description": "Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Flyers s Canadiens po šance San Jose",
       "imageCheckedAt": "2026-12-16T21:20:38.749338+00:00"
     },
     {
@@ -29,13 +29,13 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Kane připravuje německý comeback. Proto jsem tady, říká",
+      "description": "Velezkušený útočník se chystá už na svůj čtvrtý zápas NHL v Evropě. Pro strádající Chicago je to živá voda",
       "publishedAt": "2026-12-16T16:14:12.715000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/slxgayfxdz3rtdggoc8b",
-      "description": "Velezkušený útočník se chystá už na svůj čtvrtý zápas NHL v Evropě. Pro strádající Chicago je to živá voda",
       "imageCheckedAt": "2026-12-16T21:20:38.500478+00:00"
     },
     {
-      "title": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas Ve výběru, který se 5. a 6. února ukáže na Utkání hvězd v UBS Areně, by mohli být také německá a švýcarská esa 16. pro 2026",
+      "title": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/na-odhadovane-soupisce-tymu-sveta-je-pastrnak-i-necas",
       "language": "cs",
       "source": "NHL.com",
@@ -88,17 +88,6 @@
       "publishedAt": "2026-12-16T06:42:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/koeaaaevepyuofko3pjj",
       "imageCheckedAt": "2026-12-16T12:28:44.699010+00:00"
-    },
-    {
-      "title": "Dny plné emocí. Stützle se představí doma 15. pro 2026",
-      "url": "https://www.nhl.com/cs/news/topic/nhl-global-series/stuetzle-se-tesi-domu-do-nemecka",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Dny plné emocí. Stützle se představí doma",
-      "description": "Německého útočníka čekají kousek od rodného města dva zápasy Senators, v nichž se chce ukázat fanouškům",
-      "publishedAt": "2026-12-15T14:59:04.408000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/elmynpzxiydqzl3e6znx",
-      "imageCheckedAt": "2026-12-16T01:16:45.026581+00:00"
     },
     {
       "title": "FORČEK: Bergeron připomněl Krejčího genialitu díl podcastu NHL.com/cs a Livesportu rozebírá i situaci českých gólmanů v AHL a Dvorského přesun na farmu 10. pro 2026",
@@ -176,6 +165,17 @@
       "publishedAt": "2026-12-15T15:06:01.536000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tboa5ay8gv5eexszahpy",
       "imageCheckedAt": "2026-12-16T01:16:44.883062+00:00"
+    },
+    {
+      "title": "Dny plné emocí. Stützle se představí doma 15. pro 2026",
+      "url": "https://www.nhl.com/cs/news/topic/nhl-global-series/stuetzle-se-tesi-domu-do-nemecka",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Dny plné emocí. Stützle se představí doma",
+      "description": "Německého útočníka čekají kousek od rodného města dva zápasy Senators, v nichž se chce ukázat fanouškům",
+      "publishedAt": "2026-12-15T14:59:04.408000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/elmynpzxiydqzl3e6znx",
+      "imageCheckedAt": "2026-12-16T01:16:45.026581+00:00"
     },
     {
       "title": "Bez Bedarda. Kane a Byram ale do Německa letí 15. pro 2026",
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL On Tap: Celebrini, Stenberg seek milestone for Sharks at Golden Knights",
+      "description": "Ducks' Gauthier can be first 30-goal scorer this season; Rangers in Philadelphia after big win",
       "publishedAt": "2026-12-16T15:29:21.595000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797434748/prd/usrlu8ov5uyvhkjwrb2k",
-      "description": "Ducks' Gauthier can be first 30-goal scorer this season; Rangers in Philadelphia after big win",
       "imageCheckedAt": "2026-12-16T21:20:38.894470+00:00"
     },
     {
@@ -304,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Kane hopes to return from injury for Blackhawks at Global Series Germany",
+      "description": "Forward has missed past nine games for Chicago, which has lost six straight",
       "publishedAt": "2026-12-16T16:11:55.982000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797437668/prd/sudwo0dfluiw2gh4p7rv",
-      "description": "Forward has missed past nine games for Chicago, which has lost six straight",
       "imageCheckedAt": "2026-12-16T21:20:38.886365+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Draisaitl, Sorokin among projected for World for 2027 All-Star Game",
+      "description": "Could join Pastrnak, Kucherov at UBS Arena on Feb. 5-6; fan vote begins Thursday",
       "publishedAt": "2026-12-16T15:19:15.082000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797434469/prd/xel9gnoscctdjrrwaiv5",
-      "description": "Could join Pastrnak, Kucherov at UBS Arena on Feb. 5-6; fan vote begins Thursday",
       "imageCheckedAt": "2026-12-16T21:20:38.914221+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL Status Report: Huberdeau injured in season debut for Flames",
+      "description": "Howden week to week for Golden Knights; Vasilevskiy leaves Lightning loss",
       "publishedAt": "2026-12-16T20:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797434700/prd/mu5y5nuw7dn6mia5lkjy",
-      "description": "Howden week to week for Golden Knights; Vasilevskiy leaves Lightning loss",
       "imageCheckedAt": "2026-12-16T21:20:38.935762+00:00"
     },
     {
@@ -337,9 +337,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Byram likely to return for Blackhawks in NHL Global Series opener",
+      "description": "Defenseman, out since Oct. 13, hopes to revive Chicago's struggling power play",
       "publishedAt": "2026-12-16T14:28:13.998000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797431249/prd/msps3ijkvtwub8xhnice",
-      "description": "Defenseman, out since Oct. 13, hopes to revive Chicago's struggling power play",
       "imageCheckedAt": "2026-12-16T21:20:38.900470+00:00"
     },
     {
@@ -348,9 +348,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats behind Stenberg’s early impact with Sharks",
+      "description": "Rookie has 10-game point streak on line with Celebrini, among high-danger goal leaders",
       "publishedAt": "2026-12-16T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797442306/prd/csth0q2pccvlcwfiiyuu",
-      "description": "Rookie has 10-game point streak on line with Celebrini, among high-danger goal leaders",
       "imageCheckedAt": "2026-12-16T21:20:38.922556+00:00"
     },
     {

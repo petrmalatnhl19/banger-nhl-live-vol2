@@ -1,16 +1,27 @@
 {
-  "updatedAt": "2026-12-16T12:28:45.423705+00:00",
+  "updatedAt": "2026-12-16T15:55:28.001730+00:00",
   "articles": [
     {
-      "title": "POHÁDKA O POSTAVOVI",
-      "url": "https://www.nhl.com/cs/news/postava-slavi-prvni-ciste-konto-v-nhl",
+      "title": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas Ve výběru, který se 5. a 6. února ukáže na Utkání hvězd v UBS Areně, by mohli být také německá a švýcarská esa 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/na-odhadovane-soupisce-tymu-sveta-je-pastrnak-i-necas",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Výkon snů. Postava má první nulu v NHL",
-      "publishedAt": "2026-12-16T06:40:35.542000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/psnmsfmggwh63lhkelcd",
-      "description": "Český brankář 30 zákroky vychytal Los Angeles. Je velkou součástí naší budoucnosti, řekl kouč Detroitu",
-      "imageCheckedAt": "2026-12-16T12:28:44.675328+00:00"
+      "headline": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas",
+      "publishedAt": "2026-12-16T15:27:37.311000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxjnhlr1pvdg12mn8bgz",
+      "description": "Ve výběru, který se 5. a 6. února ukáže na Utkání hvězd v UBS Areně, by mohli být také německá a švýcarská esa",
+      "imageCheckedAt": "2026-12-16T15:55:27.877091+00:00"
+    },
+    {
+      "title": "Jede nad plán. MacKinnon cílí na Winter Classic Hvězdný centr doufá, že navzdory lékařským prognózám stihne na Silvestra slavnostní duel pod širákem 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/mackinnon-veri-ve-start-ve-winter-classic",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Jede nad plán. MacKinnon cílí na Winter Classic",
+      "publishedAt": "2026-12-16T14:34:01.013000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tvjfoc0mp1nstjnrflwa",
+      "description": "Hvězdný centr doufá, že navzdory lékařským prognózám stihne na Silvestra slavnostní duel pod širákem",
+      "imageCheckedAt": "2026-12-16T15:55:27.864514+00:00"
     },
     {
       "title": "Bláznivý gól. Karlsson ožil, Penguins mají naději U hvězdného beka se čile spekuluje o přestupu, Pittsburgh nicméně v prosinci začal kupit výhry 16. pro 2026",
@@ -18,20 +29,31 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Bláznivý gól. Karlsson ožil, Penguins mají naději",
+      "description": "U hvězdného beka se čile spekuluje o přestupu, Pittsburgh nicméně v prosinci začal kupit výhry",
       "publishedAt": "2026-12-16T10:15:50.626000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/c5wfo0uzbrmwng2hwcuc",
-      "description": "U hvězdného beka se čile spekuluje o přestupu, Pittsburgh nicméně v prosinci začal kupit výhry",
       "imageCheckedAt": "2026-12-16T12:28:44.687556+00:00"
     },
     {
-      "title": "Otočka i bez opor. Peterka řídil vykoupení Bruins Německý reprezentant rozhodl o výhře nad Floridou tři sekundy před koncem prodloužení, Boston se nadechl 16. pro 2026",
+      "title": "Výkon snů. Postava má první nulu v NHL Český brankář 30 zákroky vychytal Los Angeles. Je velkou součástí naší budoucnosti, řekl kouč Detroitu 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/postava-slavi-prvni-ciste-konto-v-nhl",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Výkon snů. Postava má první nulu v NHL",
+      "description": "Český brankář 30 zákroky vychytal Los Angeles. Je velkou součástí naší budoucnosti, řekl kouč Detroitu",
+      "publishedAt": "2026-12-16T06:40:35.542000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/psnmsfmggwh63lhkelcd",
+      "imageCheckedAt": "2026-12-16T12:28:44.675328+00:00"
+    },
+    {
+      "title": "Otočka i bez opor. Peterka řídil vykoupení Bruins 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/peterka-srazil-floridu-na-kolena",
       "language": "cs",
       "source": "NHL.com",
       "headline": "Otočka i bez opor. Peterka řídil vykoupení Bruins",
+      "description": "Německý reprezentant rozhodl o výhře nad Floridou tři sekundy před koncem prodloužení, Boston se nadechl",
       "publishedAt": "2026-12-16T06:42:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/koeaaaevepyuofko3pjj",
-      "description": "Německý reprezentant rozhodl o výhře nad Floridou tři sekundy před koncem prodloužení, Boston se nadechl",
       "imageCheckedAt": "2026-12-16T12:28:44.699010+00:00"
     },
     {
@@ -79,17 +101,6 @@
       "imageCheckedAt": "2026-12-16T01:16:44.662775+00:00"
     },
     {
-      "title": "Huberdeaua čeká první start v sezoně za Flames 15. pro 2026",
-      "url": "https://www.nhl.com/cs/news/jonathan-huberdeau-se-vraci",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Huberdeaua čeká první start v sezoně za Flames",
-      "description": "Útočník Calgary se vrací z marodky, kterou zkomplikovalo další zranění. Hrát má s Pospíšilem",
-      "publishedAt": "2026-12-15T20:28:07.346000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/fwh3py9u26xbxvgkrhgp",
-      "imageCheckedAt": "2026-12-16T01:16:44.920755+00:00"
-    },
-    {
       "title": "FORČEK: Bergeron připomněl Krejčího genialitu díl podcastu NHL.com/cs a Livesportu rozebírá i situaci českých gólmanů v AHL a Dvorského přesun na farmu 10. pro 2026",
       "url": "https://www.nhl.com/cs/news/podcast-forcek-o-krejcim-i-dvorskem",
       "language": "cs",
@@ -121,6 +132,17 @@
       "publishedAt": "2026-11-26T17:01:42.363000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v0s6hbm0dxooedokca4h",
       "imageCheckedAt": "2026-12-07T22:45:26.409684+00:00"
+    },
+    {
+      "title": "Huberdeaua čeká první start v sezoně za Flames 15. pro 2026",
+      "url": "https://www.nhl.com/cs/news/jonathan-huberdeau-se-vraci",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Huberdeaua čeká první start v sezoně za Flames",
+      "description": "Útočník Calgary se vrací z marodky, kterou zkomplikovalo další zranění. Hrát má s Pospíšilem",
+      "publishedAt": "2026-12-15T20:28:07.346000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/fwh3py9u26xbxvgkrhgp",
+      "imageCheckedAt": "2026-12-16T01:16:44.920755+00:00"
     },
     {
       "title": "Dvě zlatá vejce. Utah nechává své klenoty dozrát 15. pro 2026",
@@ -244,28 +266,6 @@
       "imageCheckedAt": "2026-12-13T17:53:00.011503+00:00"
     },
     {
-      "title": "Čtrnáct zápasů tryzny. Nylander se dočkal vysvobození 13. pro 2026",
-      "url": "https://www.nhl.com/cs/news/nylander-ukoncil-golovy-pust-a-slavil-vyhru",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Čtrnáct zápasů tryzny. Nylander se dočkal vysvobození",
-      "description": "Švédský útočník ve službách Toronta se konečně trefil, ukončil nejdelší čekání na gól v kariéře",
-      "publishedAt": "2026-12-13T07:01:37.129000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797144620/prd/pfaldlp9in6x7oruq78m",
-      "imageCheckedAt": "2026-12-13T17:52:59.984511+00:00"
-    },
-    {
-      "title": "MacKinnon opět trénuje. S rehabilitací je napřed, těší klub 12. pro 2026",
-      "url": "https://www.nhl.com/cs/news/mackinnonova-rekonvalescence-jde-nad-plan",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "MacKinnon opět trénuje. S rehabilitací je napřed, těší klub",
-      "description": "Hvězda Colorada měla původně chybět do února, teď je možné, že se vrátí do hry dřív",
-      "publishedAt": "2026-12-12T20:32:33.931000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xmsxjqcep7ag6gnu52ar",
-      "imageCheckedAt": "2026-12-13T03:12:39.422642+00:00"
-    },
-    {
       "title": "Hartman’s 2nd goal ties it late, Wild top Leafs in OT Coleman wins it with 41.4 seconds left; Stolarz stops 41 for Toronto, which has lost six of eight Dec 16, 2026",
       "url": "https://www.nhl.com/news/toronto-maple-leafs-minnesota-wild-game-recap-december-15-2026",
       "language": "en",
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Horvat wins it with second goal in OT, Islanders defeat Mammoth to end four-game skid",
+      "description": "Forward scores at 3:05 for New York; Lee scores against former team for Utah, which had won three straight",
       "publishedAt": "2026-12-16T06:16:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797397898/prd/yybq67rchso1zil0xgvl",
-      "description": "Forward scores at 3:05 for New York; Lee scores against former team for Utah, which had won three straight",
       "imageCheckedAt": "2026-12-16T12:28:44.875452+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Ovechkin breaks tie, helps Capitals defeat Stars for fifth win in row",
+      "description": "Hutson scores to push point streak to 10 for Washington",
       "publishedAt": "2026-12-16T06:59:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797399523/prd/p3hfixyetcypttqwbdg5",
-      "description": "Hutson scores to push point streak to 10 for Washington",
       "imageCheckedAt": "2026-12-16T12:28:45.012700+00:00"
     },
     {
@@ -513,9 +513,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats: Edvinsson’s upside after Red Wings matched offer sheet",
+      "description": "Defenseman excels from high-danger zones, brings goal-scoring, size, physicality",
       "publishedAt": "2026-12-04T16:48:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796402362/prd/pzrdhqfzmtoexeuljydh",
-      "description": "Defenseman excels from high-danger zones, brings goal-scoring, size, physicality",
       "imageCheckedAt": "2026-12-16T12:28:45.420850+00:00"
     },
     {

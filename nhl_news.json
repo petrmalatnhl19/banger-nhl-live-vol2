@@ -1,27 +1,16 @@
 {
-  "updatedAt": "2026-12-17T07:48:50.186237+00:00",
+  "updatedAt": "2026-12-17T10:54:24.807766+00:00",
   "articles": [
     {
-      "title": "CALEHO PĚTISTOVKA",
+      "title": "TROJIČKA ZA 500",
       "url": "https://www.nhl.com/cs/news/makar-v-500-startu-zazaril-tremi-asistencemi",
       "language": "cs",
       "source": "NHL.com",
       "headline": "Makar oslavil jubileum stylově. Avalanche jsou zpět na vlně",
+      "description": "Elitní bek pomohl ve svém 500. startu třemi asistencemi k výhře nad Islanders, Roy má hattrick",
       "publishedAt": "2026-12-17T07:15:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qbc1yfb3sbcifrxgpif0",
-      "description": "Elitní bek pomohl ve svém 500. startu třemi asistencemi k výhře nad Islanders, Roy má hattrick",
       "imageCheckedAt": "2026-12-17T07:48:49.186224+00:00"
-    },
-    {
-      "title": "Postava jde po nule ihned znovu do akce Poté, co zazářil proti Kings, dostane nováček v brance Detroitu šanci i ve Washingtonu 16. pro 2026",
-      "url": "https://www.nhl.com/cs/news/postava-opet-bude-chytat",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Postava jde po nule ihned znovu do akce",
-      "description": "Poté, co zazářil proti Kings, dostane nováček v brance Detroitu šanci i ve Washingtonu",
-      "publishedAt": "2026-12-16T20:53:14.376000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/o22ritqave94pk9mvk98",
-      "imageCheckedAt": "2026-12-16T21:20:38.175045+00:00"
     },
     {
       "title": "Kane připravuje německý comeback. Proto jsem tady, říká Velezkušený útočník se chystá už na svůj čtvrtý zápas NHL v Evropě. Pro strádající Chicago je to živá voda 16. pro 2026",
@@ -35,6 +24,39 @@
       "imageCheckedAt": "2026-12-16T21:20:38.500478+00:00"
     },
     {
+      "title": "Gauthier: další gól! Ducks září v přesilovkách Útočník Anaheimu vstřelil 29. branku v sezoně a v tabulce střelců je první spolu s Draisaitlem 17. pro 2026",
+      "url": "https://www.nhl.com/cs/news/gauthier-dal-zari",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Gauthier: další gól! Ducks září v přesilovkách",
+      "publishedAt": "2026-12-17T07:52:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/felgxgmg0vv211eaxjnj",
+      "description": "Útočník Anaheimu vstřelil 29. branku v sezoně a v tabulce střelců je první spolu s Draisaitlem",
+      "imageCheckedAt": "2026-12-17T10:54:24.731018+00:00"
+    },
+    {
+      "title": "Hokejová pošta: Úspěšnost 89 procent je dnes průměr 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/hokejova-posta-o-golmanech-flyers-i-canadiens",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Hokejová pošta: Úspěšnost 89 procent je dnes průměr",
+      "description": "Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Flyers s Canadiens po šance San Jose",
+      "publishedAt": "2026-12-16T16:52:26.178000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e9zt5miahrhfq5waehdq",
+      "imageCheckedAt": "2026-12-16T21:20:38.749338+00:00"
+    },
+    {
+      "title": "Postava jde po nule ihned znovu do akce 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/postava-opet-bude-chytat",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Postava jde po nule ihned znovu do akce",
+      "description": "Poté, co zazářil proti Kings, dostane nováček v brance Detroitu šanci i ve Washingtonu",
+      "publishedAt": "2026-12-16T20:53:14.376000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/o22ritqave94pk9mvk98",
+      "imageCheckedAt": "2026-12-16T21:20:38.175045+00:00"
+    },
+    {
       "title": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/na-odhadovane-soupisce-tymu-sveta-je-pastrnak-i-necas",
       "language": "cs",
@@ -46,17 +68,6 @@
       "imageCheckedAt": "2026-12-16T15:55:27.877091+00:00"
     },
     {
-      "title": "Jede nad plán. MacKinnon cílí na Winter Classic 16. pro 2026",
-      "url": "https://www.nhl.com/cs/news/mackinnon-veri-ve-start-ve-winter-classic",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Jede nad plán. MacKinnon cílí na Winter Classic",
-      "description": "Hvězdný centr doufá, že navzdory lékařským prognózám stihne na Silvestra slavnostní duel pod širákem",
-      "publishedAt": "2026-12-16T14:34:01.013000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tvjfoc0mp1nstjnrflwa",
-      "imageCheckedAt": "2026-12-16T15:55:27.864514+00:00"
-    },
-    {
       "title": "Bláznivý gól. Karlsson ožil, Penguins mají naději 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/karlssonuv-kuriozni-gol-dal-penguins-nadeji",
       "language": "cs",
@@ -66,28 +77,6 @@
       "publishedAt": "2026-12-16T10:15:50.626000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/c5wfo0uzbrmwng2hwcuc",
       "imageCheckedAt": "2026-12-16T12:28:44.687556+00:00"
-    },
-    {
-      "title": "Výkon snů. Postava má první nulu v NHL 16. pro 2026",
-      "url": "https://www.nhl.com/cs/news/postava-slavi-prvni-ciste-konto-v-nhl",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Výkon snů. Postava má první nulu v NHL",
-      "description": "Český brankář 30 zákroky vychytal Los Angeles. Je velkou součástí naší budoucnosti, řekl kouč Detroitu",
-      "publishedAt": "2026-12-16T06:40:35.542000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/psnmsfmggwh63lhkelcd",
-      "imageCheckedAt": "2026-12-16T12:28:44.675328+00:00"
-    },
-    {
-      "title": "Otočka i bez opor. Peterka řídil vykoupení Bruins 16. pro 2026",
-      "url": "https://www.nhl.com/cs/news/peterka-srazil-floridu-na-kolena",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Otočka i bez opor. Peterka řídil vykoupení Bruins",
-      "description": "Německý reprezentant rozhodl o výhře nad Floridou tři sekundy před koncem prodloužení, Boston se nadechl",
-      "publishedAt": "2026-12-16T06:42:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/koeaaaevepyuofko3pjj",
-      "imageCheckedAt": "2026-12-16T12:28:44.699010+00:00"
     },
     {
       "title": "FORČEK: Bergeron připomněl Krejčího genialitu díl podcastu NHL.com/cs a Livesportu rozebírá i situaci českých gólmanů v AHL a Dvorského přesun na farmu 10. pro 2026",
@@ -123,15 +112,37 @@
       "imageCheckedAt": "2026-12-07T22:45:26.409684+00:00"
     },
     {
-      "title": "Hokejová pošta: Úspěšnost 89 procent je dnes průměr 16. pro 2026",
-      "url": "https://www.nhl.com/cs/news/hokejova-posta-o-golmanech-flyers-i-canadiens",
+      "title": "Jede nad plán. MacKinnon cílí na Winter Classic 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/mackinnon-veri-ve-start-ve-winter-classic",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Hokejová pošta: Úspěšnost 89 procent je dnes průměr",
-      "description": "Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Flyers s Canadiens po šance San Jose",
-      "publishedAt": "2026-12-16T16:52:26.178000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e9zt5miahrhfq5waehdq",
-      "imageCheckedAt": "2026-12-16T21:20:38.749338+00:00"
+      "headline": "Jede nad plán. MacKinnon cílí na Winter Classic",
+      "description": "Hvězdný centr doufá, že navzdory lékařským prognózám stihne na Silvestra slavnostní duel pod širákem",
+      "publishedAt": "2026-12-16T14:34:01.013000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tvjfoc0mp1nstjnrflwa",
+      "imageCheckedAt": "2026-12-16T15:55:27.864514+00:00"
+    },
+    {
+      "title": "Otočka i bez opor. Peterka řídil vykoupení Bruins 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/peterka-srazil-floridu-na-kolena",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Otočka i bez opor. Peterka řídil vykoupení Bruins",
+      "description": "Německý reprezentant rozhodl o výhře nad Floridou tři sekundy před koncem prodloužení, Boston se nadechl",
+      "publishedAt": "2026-12-16T06:42:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/koeaaaevepyuofko3pjj",
+      "imageCheckedAt": "2026-12-16T12:28:44.699010+00:00"
+    },
+    {
+      "title": "Výkon snů. Postava má první nulu v NHL 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/postava-slavi-prvni-ciste-konto-v-nhl",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Výkon snů. Postava má první nulu v NHL",
+      "description": "Český brankář 30 zákroky vychytal Los Angeles. Je velkou součástí naší budoucnosti, řekl kouč Detroitu",
+      "publishedAt": "2026-12-16T06:40:35.542000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/psnmsfmggwh63lhkelcd",
+      "imageCheckedAt": "2026-12-16T12:28:44.675328+00:00"
     },
     {
       "title": "Huberdeaua čeká první start v sezoně za Flames 15. pro 2026",
@@ -255,25 +266,14 @@
       "imageCheckedAt": "2026-12-14T07:59:41.696506+00:00"
     },
     {
-      "title": "Byl jsem jako duch. Kulich promluvil o krevní sraženině 13. pro 2026",
-      "url": "https://www.nhl.com/cs/news/kulich-promluvil-o-krevni-srazenine",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Byl jsem jako duch. Kulich promluvil o krevní sraženině",
-      "description": "Útočník Buffala popsal, jak přišel o většinu minulé sezony. Boj s vážnými zdravotními problémy ho ale posílil",
-      "publishedAt": "2026-12-13T21:22:53.580000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cjgjxtfmhnn2oqkz05zs",
-      "imageCheckedAt": "2026-12-13T22:46:45.458050+00:00"
-    },
-    {
       "title": "Roy scores 1st hat trick, Avs hold off Islanders Makar has three assists in 500th NHL game, Nabokov makes 29 saves for Colorado Dec 17, 2026",
       "url": "https://www.nhl.com/news/new-york-islanders-colorado-avalanche-game-recap-december-16-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "Roy scores first NHL hat trick, Avalanche hold off Islanders",
+      "description": "Makar has three assists in 500th NHL game, Nabokov makes 29 saves for Colorado",
       "publishedAt": "2026-12-17T06:40:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/hklzufxs3spc2gtyiuss",
-      "description": "Makar has three assists in 500th NHL game, Nabokov makes 29 saves for Colorado",
       "imageCheckedAt": "2026-12-17T07:48:49.615216+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Gauthier scores in fourth straight, helps Ducks edge Canucks",
+      "description": "Sennecke has two points for Anaheim, which is 5-1-1 in past seven; Pettersson leaves for Vancouver",
       "publishedAt": "2026-12-17T06:34:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797483887/prd/q8buslzaonfhybvhgnpi",
-      "description": "Sennecke has two points for Anaheim, which is 5-1-1 in past seven; Pettersson leaves for Vancouver",
       "imageCheckedAt": "2026-12-17T07:48:49.594692+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Flyers hold off Rangers to get third straight victory",
+      "description": "Barkey has goal, assist for Philadelphia; Lafreniere scores twice for New York",
       "publishedAt": "2026-12-17T05:16:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vwcpjgikemdmw1g0qmkb",
-      "description": "Barkey has goal, assist for Philadelphia; Lafreniere scores twice for New York",
       "imageCheckedAt": "2026-12-17T07:48:49.543194+00:00"
     },
     {
@@ -304,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Blackhawks, Senators must balance business, pleasure at Global Series Germany",
+      "description": "Teams face challenge of focusing on upcoming games while enjoying time overseas",
       "publishedAt": "2026-12-16T17:20:40.206000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797441425/prd/f5o9m4tni3b17xs97jox",
-      "description": "Teams face challenge of focusing on upcoming games while enjoying time overseas",
       "imageCheckedAt": "2026-12-17T07:48:49.662856+00:00"
     },
     {
@@ -348,9 +348,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Reid resolved to take leading role, help U.S. recapture title in WJC",
+      "description": "Michigan State defenseman driven for crown following fall to fifth place last year",
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1768930036/prd/lgxgynu5wbamagzvovau",
-      "description": "Michigan State defenseman driven for crown following fall to fifth place last year",
       "imageCheckedAt": "2026-12-17T07:48:49.633501+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Celebrini, Stenberg push point streaks to 11, Sharks edge Golden Knights in shootout",
+      "description": "Each scores in shootout after Toffoli ties game in third for San Jose, which is 5-1-1 in past seven",
       "publishedAt": "2026-12-17T07:12:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797492102/prd/waui8mlzsbhrbo7qz3hs",
-      "description": "Each scores in shootout after Toffoli ties game in third for San Jose, which is 5-1-1 in past seven",
       "imageCheckedAt": "2026-12-17T07:48:49.550308+00:00"
     },
     {
@@ -524,9 +524,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
       "imageCheckedAt": "2026-12-17T07:48:50.184302+00:00"
     }
   ]

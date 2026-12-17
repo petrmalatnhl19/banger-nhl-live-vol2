@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:23:49.296669+00:00",
+  "updatedAt": "2026-12-17T21:58:52.441785+00:00",
   "articles": [
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -7,10 +7,21 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "FORČEK: Nečas má nejlepší formu v životě, míní Lener",
+      "description": "Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL",
       "publishedAt": "2026-12-17T17:50:31.764000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/phnc22qbvih5s5evlidj",
-      "description": "Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL",
       "imageCheckedAt": "2026-12-17T19:23:48.682618+00:00"
+    },
+    {
+      "title": "Prvními účastníky All-Stars Skills budou Schaefer a Stützle Dovednostní soutěže hvězd se budou konat 5. února. Půjde o osm disciplín s 12 mladými hráči 17. pro 2026",
+      "url": "https://www.nhl.com/cs/news/schaefer-a-stuetzle-prvnimi-ucastniky-all-stars-skills",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Prvními účastníky All-Stars Skills budou Schaefer a Stützle",
+      "publishedAt": "2026-12-17T19:21:54.784000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/llsh0s40vxdgrdqmsib1",
+      "description": "Dovednostní soutěže hvězd se budou konat 5. února. Půjde o osm disciplín s 12 mladými hráči",
+      "imageCheckedAt": "2026-12-17T21:58:52.213170+00:00"
     },
     {
       "title": "Pastrňák se vrací, může hrát už proti St. Louis Český útočník byl na marodce se zraněním v dolní části těla 17. pro 2026",
@@ -18,13 +29,13 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Pastrňák se vrací, může hrát už proti St. Louis",
+      "description": "Český útočník byl na marodce se zraněním v dolní části těla",
       "publishedAt": "2026-12-17T17:20:29.206000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/mcsopeeimm8jan9fnc7u",
-      "description": "Český útočník byl na marodce se zraněním v dolní části těla",
       "imageCheckedAt": "2026-12-17T19:23:48.677265+00:00"
     },
     {
-      "title": "Zpátky do práce. Ottawa se chystá na Global Series Po dnech volna Senators poprvé trénovali v Düsseldorfu. Už bylo načase, prohlásil 'hostitel' Stützle 17. pro 2026",
+      "title": "Zpátky do práce. Ottawa se chystá na Global Series 17. pro 2026",
       "url": "https://www.nhl.com/cs/news/ottawa-senators-pred-global-series",
       "language": "cs",
       "source": "NHL.com",
@@ -79,17 +90,6 @@
       "imageCheckedAt": "2026-12-17T07:48:49.186224+00:00"
     },
     {
-      "title": "Kane připravuje německý comeback. Proto jsem tady, říká 16. pro 2026",
-      "url": "https://www.nhl.com/cs/news/patrick-kane-se-snazi-o-navrat-pri-na-global-series",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Kane připravuje německý comeback. Proto jsem tady, říká",
-      "description": "Velezkušený útočník se chystá už na svůj čtvrtý zápas NHL v Evropě. Pro strádající Chicago je to živá voda",
-      "publishedAt": "2026-12-16T16:14:12.715000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/slxgayfxdz3rtdggoc8b",
-      "imageCheckedAt": "2026-12-16T21:20:38.500478+00:00"
-    },
-    {
       "title": "FORČEK: Bergeron připomněl Krejčího genialitu díl podcastu NHL.com/cs a Livesportu rozebírá i situaci českých gólmanů v AHL a Dvorského přesun na farmu 10. pro 2026",
       "url": "https://www.nhl.com/cs/news/podcast-forcek-o-krejcim-i-dvorskem",
       "language": "cs",
@@ -132,6 +132,17 @@
       "publishedAt": "2026-12-16T16:52:26.178000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e9zt5miahrhfq5waehdq",
       "imageCheckedAt": "2026-12-16T21:20:38.749338+00:00"
+    },
+    {
+      "title": "Kane připravuje německý comeback. Proto jsem tady, říká 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/patrick-kane-se-snazi-o-navrat-pri-na-global-series",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Kane připravuje německý comeback. Proto jsem tady, říká",
+      "description": "Velezkušený útočník se chystá už na svůj čtvrtý zápas NHL v Evropě. Pro strádající Chicago je to živá voda",
+      "publishedAt": "2026-12-16T16:14:12.715000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/slxgayfxdz3rtdggoc8b",
+      "imageCheckedAt": "2026-12-16T21:20:38.500478+00:00"
     },
     {
       "title": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas 16. pro 2026",
@@ -255,25 +266,14 @@
       "imageCheckedAt": "2026-12-16T01:16:45.068451+00:00"
     },
     {
-      "title": "Vejmelka předčil Nečase, Utah vyhrál 15. pro 2026",
-      "url": "https://www.nhl.com/cs/news/vejmelka-pomohl-k-cenne-vyhre",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Vejmelka předčil Nečase, Utah vyhrál",
-      "description": "Mammoth uspěli na ledě Avalanche 3:2, český brankář si připsal 20 zákroků. Útočník chyboval",
-      "publishedAt": "2026-12-15T07:08:27.086000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qlbmqp0otk59oxkxsvmg",
-      "imageCheckedAt": "2026-12-15T08:34:04.302042+00:00"
-    },
-    {
       "title": "Ovechkin recuses himself from fan ballot for All-Star Game Capitals forward says more deserving players should take part in event at UBS Arena Dec 17, 2026",
       "url": "https://www.nhl.com/news/washington-capitals-alex-ovechkin-asked-not-to-be-included-in-fan-ballot-for-2027-all-star-game",
       "language": "en",
       "source": "NHL.com",
       "headline": "Ovechkin recuses himself from fan ballot for NHL All-Star Game",
+      "description": "Capitals forward says more deserving players should take part in event at UBS Arena",
       "publishedAt": "2026-12-17T18:08:00.683000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797530821/prd/j0tvpypxbtae5agwnenw",
-      "description": "Capitals forward says more deserving players should take part in event at UBS Arena",
       "imageCheckedAt": "2026-12-17T19:23:49.044095+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL Status Report: Kucherov expected back for Lightning against Flames",
+      "description": "Kaprizov won't play for Wild on Friday; Thomas possible to return for Blues",
       "publishedAt": "2026-12-17T19:10:47.649000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v1uzky0ua9lvk0wdvf6b",
-      "description": "Kaprizov won't play for Wild on Friday; Thomas possible to return for Blues",
       "imageCheckedAt": "2026-12-17T19:23:49.037569+00:00"
     },
     {
@@ -310,6 +310,17 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
+      "title": "Flames prospect Reschny named Canada WJC captain Dec 17, 2026",
+      "url": "https://www.nhl.com/news/calgary-flames-prospect-cole-reschny-named-canada-wjc-captain",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Flames prospect Reschny named Canada captain for World Juniors",
+      "publishedAt": "2026-12-17T21:20:09.924000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/b79xgteymlvivirq2szn",
+      "description": "Will lead group looking for first tournament gold medal since 2023",
+      "imageCheckedAt": "2026-12-17T21:58:52.437231+00:00"
+    },
+    {
       "title": "Winter Classic ice truck arrives in Salt Lake City Dec 16, 2026",
       "url": "https://www.nhl.com/news/topic/winter-classic/2027-nhl-winter-classic-ice-truck-arrives-in-salt-lake-city",
       "language": "en",
@@ -321,18 +332,7 @@
       "imageCheckedAt": "2026-12-17T17:11:47.278976+00:00"
     },
     {
-      "title": "Global Series blog: Thomas Chabot Dec 17, 2026",
-      "url": "https://www.nhl.com/news/global-series-germany-blog-ottawa-senators-thomas-chabot-december-17-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Global Series blog: Thomas Chabot",
-      "publishedAt": "2026-12-17T14:51:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797518775/prd/j4bonajwitivazghslom",
-      "description": "Senators captain discusses Stutzle's popularity, German cuisine, preparing for games vs. Blackhawks",
-      "imageCheckedAt": "2026-12-17T19:23:49.294311+00:00"
-    },
-    {
-      "title": "2027 NHL All-Star rosters now in hands of the fans Dec 17, 2026",
+      "title": "NHL.com projects 2027 NHL All-Star rosters Dec 17, 2026",
       "url": "https://www.nhl.com/news/2027-nhl-all-star-rosters-in-hands-of-fans-with-voting-underway",
       "language": "en",
       "source": "NHL.com",
@@ -359,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Senators trade selfie sticks for hockey sticks ahead of Global Series",
+      "description": "Back on ice, 'excited for the games' after lunch at Stutzle's home, seeing sights in Germany",
       "publishedAt": "2026-12-17T14:48:44.076000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797518701/prd/zzjict4usxikv769jxml",
-      "description": "Back on ice, 'excited for the games' after lunch at Stutzle's home, seeing sights in Germany",
       "imageCheckedAt": "2026-12-17T19:23:49.135182+00:00"
     },
     {
@@ -442,17 +442,6 @@
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
     },
     {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 17, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
-    },
-    {
       "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 17, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
       "language": "en",
@@ -462,6 +451,28 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 17, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 17, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "NHL EDGE stats behind Stenberg’s early impact with Sharks Dec 17, 2026",
@@ -497,15 +508,15 @@
       "imageCheckedAt": "2026-12-15T05:15:41.246804+00:00"
     },
     {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 14, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
+      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     },
     {
       "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
@@ -517,17 +528,6 @@
       "publishedAt": "2026-12-08T17:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
       "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
-    },
-    {
-      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
-      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
-      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
-      "publishedAt": "2026-11-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
-      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     }
   ]
 }

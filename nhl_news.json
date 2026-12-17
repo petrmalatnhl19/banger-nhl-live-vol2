@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:58:52.441785+00:00",
+  "updatedAt": "2026-12-17T22:59:27.183905+00:00",
   "articles": [
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Prvními účastníky All-Stars Skills budou Schaefer a Stützle",
+      "description": "Dovednostní soutěže hvězd se budou konat 5. února. Půjde o osm disciplín s 12 mladými hráči",
       "publishedAt": "2026-12-17T19:21:54.784000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/llsh0s40vxdgrdqmsib1",
-      "description": "Dovednostní soutěže hvězd se budou konat 5. února. Půjde o osm disciplín s 12 mladými hráči",
       "imageCheckedAt": "2026-12-17T21:58:52.213170+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Flames prospect Reschny named Canada captain for World Juniors",
+      "description": "Will lead group looking for first tournament gold medal since 2023",
       "publishedAt": "2026-12-17T21:20:09.924000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/b79xgteymlvivirq2szn",
-      "description": "Will lead group looking for first tournament gold medal since 2023",
       "imageCheckedAt": "2026-12-17T21:58:52.437231+00:00"
     },
     {
@@ -431,28 +431,6 @@
       "imageCheckedAt": "2026-12-16T12:28:44.875452+00:00"
     },
     {
-      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 17, 2026",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
-      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
-      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 17, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
-      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
-    },
-    {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 17, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
       "language": "en",
@@ -473,6 +451,28 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
       "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 17, 2026",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
+      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
+      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 17, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
+      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
     },
     {
       "title": "NHL EDGE stats behind Stenberg’s early impact with Sharks Dec 17, 2026",

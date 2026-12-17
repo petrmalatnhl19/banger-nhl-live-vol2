@@ -1,8 +1,52 @@
 {
-  "updatedAt": "2026-12-17T14:39:50.850297+00:00",
+  "updatedAt": "2026-12-17T17:11:47.444149+00:00",
   "articles": [
     {
-      "title": "TROJIČKA ZA 500",
+      "title": "Zpátky do práce. Ottawa se chystá na Global Series Po dnech volna Senators poprvé trénovali v Düsseldorfu. Už bylo načase, prohlásil 'hostitel' Stützle 17. pro 2026",
+      "url": "https://www.nhl.com/cs/news/ottawa-senators-pred-global-series",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Zpátky do práce. Ottawa se chystá na Global Series",
+      "publishedAt": "2026-12-17T16:18:38.085000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/fsbnrs8dc3id4phwe9q0",
+      "description": "Po dnech volna Senators poprvé trénovali v Düsseldorfu. Už bylo načase, prohlásil 'hostitel' Stützle",
+      "imageCheckedAt": "2026-12-17T17:11:46.977935+00:00"
+    },
+    {
+      "title": "Jako Pasta. Ullmark srovnává Stützleho s českou hvězdou Brankář Senators vyzdvihuje na tripu v Düsseldorfu silné stránky německého kanonýra 17. pro 2026",
+      "url": "https://www.nhl.com/cs/news/ullmark-o-pastrnakovi",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Jako Pasta. Ullmark srovnává Stützleho s českou hvězdou",
+      "publishedAt": "2026-12-17T15:06:46.874000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ngcste59cojtqzkhahia",
+      "description": "Brankář Senators vyzdvihuje na tripu v Düsseldorfu silné stránky německého kanonýra",
+      "imageCheckedAt": "2026-12-17T17:11:46.608568+00:00"
+    },
+    {
+      "title": "Champions League uvidí německo-švédské finále Evropský led: Ve hře o trofej z CHL jsou dva německé a dva švédské kluby, pardubické peklo na postup nestačilo 17. pro 2026",
+      "url": "https://www.nhl.com/cs/news/nemci-a-svedove-v-semifinale-chl",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Champions League uvidí německo-švédské finále",
+      "publishedAt": "2026-12-17T14:36:14.464000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cjarmm2bwufantbyysgl",
+      "description": "Evropský led: Ve hře o trofej z CHL jsou dva německé a dva švédské kluby, pardubické peklo na postup nestačilo",
+      "imageCheckedAt": "2026-12-17T17:11:46.645863+00:00"
+    },
+    {
+      "title": "Celebrini a Stenberg předčili Gretzkyho s Kurrim 17. pro 2026",
+      "url": "https://www.nhl.com/cs/news/celebrini-se-stenbergem-protahli-bodovou-serii-na-11-zapasu",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Celebrini a Stenberg předčili Gretzkyho s Kurrim",
+      "publishedAt": "2026-12-17T14:44:20.311000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797434748/prd/usrlu8ov5uyvhkjwrb2k",
+      "description": "Mladé hvězdy San Jose natáhly bodovou sérii v podání spoluhráčů na rekordních 11 zápasů",
+      "imageCheckedAt": "2026-12-17T17:11:46.660228+00:00"
+    },
+    {
+      "title": "Makar oslavil jubileum stylově. Avalanche jsou zpět na vlně 17. pro 2026",
       "url": "https://www.nhl.com/cs/news/makar-v-500-startu-zazaril-tremi-asistencemi",
       "language": "cs",
       "source": "NHL.com",
@@ -13,7 +57,7 @@
       "imageCheckedAt": "2026-12-17T07:48:49.186224+00:00"
     },
     {
-      "title": "Kane připravuje německý comeback. Proto jsem tady, říká Velezkušený útočník se chystá už na svůj čtvrtý zápas NHL v Evropě. Pro strádající Chicago je to živá voda 16. pro 2026",
+      "title": "Kane připravuje německý comeback. Proto jsem tady, říká 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/patrick-kane-se-snazi-o-navrat-pri-na-global-series",
       "language": "cs",
       "source": "NHL.com",
@@ -24,7 +68,7 @@
       "imageCheckedAt": "2026-12-16T21:20:38.500478+00:00"
     },
     {
-      "title": "Gauthier: další gól! Ducks září v přesilovkách Útočník Anaheimu vstřelil 29. branku v sezoně a v tabulce střelců je první spolu s Draisaitlem 17. pro 2026",
+      "title": "Gauthier: další gól! Ducks září v přesilovkách 17. pro 2026",
       "url": "https://www.nhl.com/cs/news/gauthier-dal-zari",
       "language": "cs",
       "source": "NHL.com",
@@ -44,39 +88,6 @@
       "publishedAt": "2026-12-16T16:52:26.178000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e9zt5miahrhfq5waehdq",
       "imageCheckedAt": "2026-12-16T21:20:38.749338+00:00"
-    },
-    {
-      "title": "Postava jde po nule ihned znovu do akce 16. pro 2026",
-      "url": "https://www.nhl.com/cs/news/postava-opet-bude-chytat",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Postava jde po nule ihned znovu do akce",
-      "description": "Poté, co zazářil proti Kings, dostane nováček v brance Detroitu šanci i ve Washingtonu",
-      "publishedAt": "2026-12-16T20:53:14.376000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/o22ritqave94pk9mvk98",
-      "imageCheckedAt": "2026-12-16T21:20:38.175045+00:00"
-    },
-    {
-      "title": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas 16. pro 2026",
-      "url": "https://www.nhl.com/cs/news/na-odhadovane-soupisce-tymu-sveta-je-pastrnak-i-necas",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas",
-      "description": "Ve výběru, který se 5. a 6. února ukáže na Utkání hvězd v UBS Areně, by mohli být také německá a švýcarská esa",
-      "publishedAt": "2026-12-16T15:27:37.311000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxjnhlr1pvdg12mn8bgz",
-      "imageCheckedAt": "2026-12-16T15:55:27.877091+00:00"
-    },
-    {
-      "title": "Bláznivý gól. Karlsson ožil, Penguins mají naději 16. pro 2026",
-      "url": "https://www.nhl.com/cs/news/karlssonuv-kuriozni-gol-dal-penguins-nadeji",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Bláznivý gól. Karlsson ožil, Penguins mají naději",
-      "description": "U hvězdného beka se čile spekuluje o přestupu, Pittsburgh nicméně v prosinci začal kupit výhry",
-      "publishedAt": "2026-12-16T10:15:50.626000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/c5wfo0uzbrmwng2hwcuc",
-      "imageCheckedAt": "2026-12-16T12:28:44.687556+00:00"
     },
     {
       "title": "FORČEK: Bergeron připomněl Krejčího genialitu díl podcastu NHL.com/cs a Livesportu rozebírá i situaci českých gólmanů v AHL a Dvorského přesun na farmu 10. pro 2026",
@@ -112,6 +123,17 @@
       "imageCheckedAt": "2026-12-07T22:45:26.409684+00:00"
     },
     {
+      "title": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/na-odhadovane-soupisce-tymu-sveta-je-pastrnak-i-necas",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Na odhadované soupisce Týmu světa je Pastrňák i Nečas",
+      "description": "Ve výběru, který se 5. a 6. února ukáže na Utkání hvězd v UBS Areně, by mohli být také německá a švýcarská esa",
+      "publishedAt": "2026-12-16T15:27:37.311000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxjnhlr1pvdg12mn8bgz",
+      "imageCheckedAt": "2026-12-16T15:55:27.877091+00:00"
+    },
+    {
       "title": "Jede nad plán. MacKinnon cílí na Winter Classic 16. pro 2026",
       "url": "https://www.nhl.com/cs/news/mackinnon-veri-ve-start-ve-winter-classic",
       "language": "cs",
@@ -121,6 +143,17 @@
       "publishedAt": "2026-12-16T14:34:01.013000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tvjfoc0mp1nstjnrflwa",
       "imageCheckedAt": "2026-12-16T15:55:27.864514+00:00"
+    },
+    {
+      "title": "Bláznivý gól. Karlsson ožil, Penguins mají naději 16. pro 2026",
+      "url": "https://www.nhl.com/cs/news/karlssonuv-kuriozni-gol-dal-penguins-nadeji",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Bláznivý gól. Karlsson ožil, Penguins mají naději",
+      "description": "U hvězdného beka se čile spekuluje o přestupu, Pittsburgh nicméně v prosinci začal kupit výhry",
+      "publishedAt": "2026-12-16T10:15:50.626000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/c5wfo0uzbrmwng2hwcuc",
+      "imageCheckedAt": "2026-12-16T12:28:44.687556+00:00"
     },
     {
       "title": "Otočka i bez opor. Peterka řídil vykoupení Bruins 16. pro 2026",
@@ -233,81 +266,70 @@
       "imageCheckedAt": "2026-12-15T08:34:03.882023+00:00"
     },
     {
-      "title": "Českou hvězdou týdne je Vejmelka 14. pro 2026",
-      "url": "https://www.nhl.com/cs/news/vejmelka-ceskou-hvezdou-11-tydne",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Českou hvězdou týdne je Vejmelka",
-      "description": "Gólman Utahu odchytal dva zápasy s úspěšností 95,6 procenta. Druhou hvězdou je Hronek, třetí Dobeš",
-      "publishedAt": "2026-12-14T15:04:12.006000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/bfaeiemxkr5cprfxjq3p",
-      "imageCheckedAt": "2026-12-15T05:15:40.936406+00:00"
-    },
-    {
-      "title": "Tarasenko oslavil první gól po návratu k Rangers 14. pro 2026",
-      "url": "https://www.nhl.com/cs/news/tarasenko-vstrelil-prvni-gol-od-navratu-k-rangers",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "arasenko oslavil první gól po návratu k Rangers",
-      "description": "Ruský veterán se prosadil ve třetí třetině duelu proti Blue Jackets, jeho zásah nakonec rozhodl",
-      "publishedAt": "2026-12-14T07:39:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/jowvxm49ouefmrg3vhcx",
-      "imageCheckedAt": "2026-12-14T07:59:41.684044+00:00"
-    },
-    {
-      "title": "Drtička z Caroliny. Boston bez Pastrňáka neměl šanci 14. pro 2026",
-      "url": "https://www.nhl.com/cs/news/carolina-dal-drti-konkurenci",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Drtička z Caroliny. Boston bez Pastrňáka neměl šanci",
-      "description": "Vítězové Stanley Cupu vyhráli 13 z posledních 15 zápasů. Jackson Blake dál natahuje bodovou šňůru",
-      "publishedAt": "2026-12-14T06:31:35.205000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/i2odl5g54qdtzc1xv80y",
-      "imageCheckedAt": "2026-12-14T07:59:41.696506+00:00"
-    },
-    {
-      "title": "Roy scores 1st hat trick, Avs hold off Islanders Makar has three assists in 500th NHL game, Nabokov makes 29 saves for Colorado Dec 17, 2026",
-      "url": "https://www.nhl.com/news/new-york-islanders-colorado-avalanche-game-recap-december-16-2026",
+      "title": "2027 NHL All-Star Fan Vote open on NHL.com, NHL App U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6 Dec 17, 2026",
+      "url": "https://www.nhl.com/news/2027-nhl-all-star-fan-vote-open-on-website-mobile-app",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Roy scores first NHL hat trick, Avalanche hold off Islanders",
-      "description": "Makar has three assists in 500th NHL game, Nabokov makes 29 saves for Colorado",
-      "publishedAt": "2026-12-17T06:40:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/hklzufxs3spc2gtyiuss",
-      "imageCheckedAt": "2026-12-17T07:48:49.615216+00:00"
+      "headline": "2027 NHL All-Star Fan Vote now open on NHL.com, NHL App",
+      "publishedAt": "2026-12-17T15:17:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797517839/prd/ciopbcqpw3y0becgovrq",
+      "description": "U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6",
+      "imageCheckedAt": "2026-12-17T17:11:47.432253+00:00"
     },
     {
-      "title": "Gauthier scores in 4th straight, Ducks edge Canucks Sennecke has two points for Anaheim, which is 5-1-1 in past seven; Pettersson leaves for Vancouver Dec 17, 2026",
-      "url": "https://www.nhl.com/news/vancouver-canucks-anaheim-ducks-game-recap-december-16-2026",
+      "title": "Pastrnak expected back for Bruins against Blues Forward has missed six of past eight games because of lower-body injury Dec 17, 2026",
+      "url": "https://www.nhl.com/news/boston-bruins-david-pastrnak-playing-status-update-december-17-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Gauthier scores in fourth straight, helps Ducks edge Canucks",
-      "description": "Sennecke has two points for Anaheim, which is 5-1-1 in past seven; Pettersson leaves for Vancouver",
-      "publishedAt": "2026-12-17T06:34:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797483887/prd/q8buslzaonfhybvhgnpi",
-      "imageCheckedAt": "2026-12-17T07:48:49.594692+00:00"
+      "headline": "Pastrnak expected to return for Bruins against Blues",
+      "publishedAt": "2026-12-17T17:04:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796411588/prd/ba3j3ohrkmx4aaampuga",
+      "description": "Forward has missed six of past eight games because of lower-body injury",
+      "imageCheckedAt": "2026-12-17T17:11:47.332976+00:00"
     },
     {
-      "title": "Flyers hold off Rangers to win third straight Dec 17, 2026",
-      "url": "https://www.nhl.com/news/new-york-rangers-philadelphia-flyers-game-recap-december-16-2026",
+      "title": "Sens cheered by Ottawa fans ahead of Global Series Dec 17, 2026",
+      "url": "https://www.nhl.com/news/senators-cheered-by-fans-at-nhl-global-series-in-germany",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Flyers hold off Rangers to get third straight victory",
-      "description": "Barkey has goal, assist for Philadelphia; Lafreniere scores twice for New York",
-      "publishedAt": "2026-12-17T05:16:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vwcpjgikemdmw1g0qmkb",
-      "imageCheckedAt": "2026-12-17T07:48:49.543194+00:00"
+      "headline": "Senators warmly cheered by fans traveling from Ottawa for Global Series",
+      "publishedAt": "2026-12-17T14:56:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797517338/prd/x4tnxflk0gv3mjgvra6e",
+      "description": "Support at PSD Bank Dome practice 'really exciting,' Stutzle says",
+      "imageCheckedAt": "2026-12-17T17:11:47.412802+00:00"
     },
     {
-      "title": "Hawks, Sens must find balance at Global Series Dec 16, 2026",
-      "url": "https://www.nhl.com/news/chicago-ottawa-must-find-balance-at-nhl-global-series-germany",
+      "title": "Chelios talks Blackhawks, NHL Global Series Germany Dec 17, 2026",
+      "url": "https://www.nhl.com/news/chris-chelios-talks-blackhawks-nhl-global-series-germany",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Blackhawks, Senators must balance business, pleasure at Global Series Germany",
-      "description": "Teams face challenge of focusing on upcoming games while enjoying time overseas",
-      "publishedAt": "2026-12-16T17:20:40.206000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797441425/prd/f5o9m4tni3b17xs97jox",
-      "imageCheckedAt": "2026-12-17T07:48:49.662856+00:00"
+      "headline": "Chelios talks Blackhawks, enjoying Germany at NHL Global Series",
+      "publishedAt": "2026-12-17T14:42:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797518013/prd/othg5pux409z7ifhvdgq",
+      "description": "Chicago ambassador also discusses Stutzle, Senators, Kane's leadership",
+      "imageCheckedAt": "2026-12-17T17:11:47.441729+00:00"
+    },
+    {
+      "title": "Winter Classic ice truck arrives in Salt Lake City Dec 16, 2026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/2027-nhl-winter-classic-ice-truck-arrives-in-salt-lake-city",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Winter Classic ice truck arrives in Salt Lake City, rink build begins",
+      "publishedAt": "2026-12-16T23:30:17.044000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797463629/prd/djtee4jfitgmnyqfseg2",
+      "description": "Mammoth will host Avalanche at Rice-Eccles Stadium on Dec. 31",
+      "imageCheckedAt": "2026-12-17T17:11:47.278976+00:00"
+    },
+    {
+      "title": "2027 NHL All-Star rosters now in hands of the fans Dec 17, 2026",
+      "url": "https://www.nhl.com/news/2027-nhl-all-star-rosters-in-hands-of-fans-with-voting-underway",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "2027 NHL All-Star rosters now in hands of the fans with voting underway",
+      "publishedAt": "2026-12-17T16:37:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797525409/prd/petfjojqkgurk3kvfqk7",
+      "description": "U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6",
+      "imageCheckedAt": "2026-12-17T17:11:47.340677+00:00"
     },
     {
       "title": "MacKinnon could be back for Avs by Winter Classic Dec 15, 2026",
@@ -321,48 +343,15 @@
       "imageCheckedAt": "2026-12-16T01:16:45.345440+00:00"
     },
     {
-      "title": "Byram likely to return for Hawks in Global Series opener Dec 16, 2026",
-      "url": "https://www.nhl.com/news/topic/global-series/bowen-byram-likely-to-return-for-chicago-blackhawks-in-nhl-global-series-opener",
+      "title": "Projected lineups, starting goalies for tonight Dec 17, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Byram likely to return for Blackhawks in NHL Global Series opener",
-      "description": "Defenseman, out since Oct. 13, hopes to revive Chicago's struggling power play",
-      "publishedAt": "2026-12-16T14:28:13.998000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797431249/prd/msps3ijkvtwub8xhnice",
-      "imageCheckedAt": "2026-12-16T21:20:38.900470+00:00"
-    },
-    {
-      "title": "3 things learned Day 2 of USA World Junior camp Dec 17, 2026",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-usa-world-junior-selection-camp-notebook-december-16",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "USA Hockey 2027 World Junior selection camp: 3 things learned on Day 2",
-      "description": "Physical forward Sanderson drawing attention; Michigan rivals unite to chase gold",
-      "publishedAt": "2026-12-17T00:34:51.287000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797467556/prd/vcohzhm20vjwdpydy8lc",
-      "imageCheckedAt": "2026-12-17T01:49:39.414199+00:00"
-    },
-    {
-      "title": "Reid resolved to help U.S. reclaim title in WJC Dec 17, 2026",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/kraken-prospect-chase-reid-ready-to-take-leading-role-for-usa-at-2027-world-juniors",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Reid resolved to take leading role, help U.S. recapture title in WJC",
-      "description": "Michigan State defenseman driven for crown following fall to fifth place last year",
-      "publishedAt": "2026-12-17T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1768930036/prd/lgxgynu5wbamagzvovau",
-      "imageCheckedAt": "2026-12-17T07:48:49.633501+00:00"
-    },
-    {
-      "title": "World projected roster for 2027 NHL All-Star Game Dec 16, 2026",
-      "url": "https://www.nhl.com/news/nhl-all-star-game-2027-world-projected-roster-december-16-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Draisaitl, Sorokin among projected for World for 2027 All-Star Game",
-      "description": "Could join Pastrnak, Kucherov at UBS Arena on Feb. 5-6; fan vote begins Thursday",
-      "publishedAt": "2026-12-16T15:19:15.082000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797434469/prd/xel9gnoscctdjrrwaiv5",
-      "imageCheckedAt": "2026-12-16T21:20:38.914221+00:00"
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
       "title": "Celebrini, Stenberg push point streaks to 11, Sharks edge Golden Knights in shootout Dec 17, 2026",
@@ -374,6 +363,39 @@
       "publishedAt": "2026-12-17T07:12:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797492102/prd/waui8mlzsbhrbo7qz3hs",
       "imageCheckedAt": "2026-12-17T07:48:49.550308+00:00"
+    },
+    {
+      "title": "Roy scores first NHL hat trick, Avalanche hold off Islanders Dec 17, 2026",
+      "url": "https://www.nhl.com/news/new-york-islanders-colorado-avalanche-game-recap-december-16-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Roy scores first NHL hat trick, Avalanche hold off Islanders",
+      "description": "Makar has three assists in 500th NHL game, Nabokov makes 29 saves for Colorado",
+      "publishedAt": "2026-12-17T06:40:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/hklzufxs3spc2gtyiuss",
+      "imageCheckedAt": "2026-12-17T07:48:49.615216+00:00"
+    },
+    {
+      "title": "Gauthier scores in fourth straight, helps Ducks edge Canucks Dec 17, 2026",
+      "url": "https://www.nhl.com/news/vancouver-canucks-anaheim-ducks-game-recap-december-16-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Gauthier scores in fourth straight, helps Ducks edge Canucks",
+      "description": "Sennecke has two points for Anaheim, which is 5-1-1 in past seven; Pettersson leaves for Vancouver",
+      "publishedAt": "2026-12-17T06:34:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797483887/prd/q8buslzaonfhybvhgnpi",
+      "imageCheckedAt": "2026-12-17T07:48:49.594692+00:00"
+    },
+    {
+      "title": "Flyers hold off Rangers to get third straight victory Dec 17, 2026",
+      "url": "https://www.nhl.com/news/new-york-rangers-philadelphia-flyers-game-recap-december-16-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Flyers hold off Rangers to get third straight victory",
+      "description": "Barkey has goal, assist for Philadelphia; Lafreniere scores twice for New York",
+      "publishedAt": "2026-12-17T05:16:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vwcpjgikemdmw1g0qmkb",
+      "imageCheckedAt": "2026-12-17T07:48:49.543194+00:00"
     },
     {
       "title": "Ovechkin breaks tie, helps Capitals defeat Stars for fifth win in row Dec 16, 2026",
@@ -398,18 +420,7 @@
       "imageCheckedAt": "2026-12-16T12:28:44.875452+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 16, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 16, 2026",
+      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 17, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
       "source": "NHL.com",
@@ -420,7 +431,29 @@
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
     },
     {
-      "title": "NHL EDGE stats behind Stenberg’s early impact with Sharks Dec 16, 2026",
+      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 17, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
+      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 17, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
+    },
+    {
+      "title": "NHL EDGE stats behind Stenberg’s early impact with Sharks Dec 17, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-ivar-stenberg-san-jose-sharks-2026-27",
       "language": "en",
       "source": "NHL.com",
@@ -442,17 +475,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 15, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
-      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
-    },
-    {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 14, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
       "language": "en",
@@ -462,17 +484,6 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
       "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 14, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy hockey top 10 waiver wire pickups Dec 14, 2026",
@@ -517,17 +528,6 @@
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
       "imageCheckedAt": "2026-12-11T21:29:32.224386+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "imageCheckedAt": "2026-12-17T07:48:50.184302+00:00"
     }
   ]
 }

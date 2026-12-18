@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:59:27.183905+00:00",
+  "updatedAt": "2026-12-18T01:27:13.826951+00:00",
   "articles": [
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -266,7 +266,7 @@
       "imageCheckedAt": "2026-12-16T01:16:45.068451+00:00"
     },
     {
-      "title": "Ovechkin recuses himself from fan ballot for All-Star Game Capitals forward says more deserving players should take part in event at UBS Arena Dec 17, 2026",
+      "title": "Ovechkin asks to be left off fan ballot for All-Star Game Capitals forward says more deserving players should take part in event at UBS Arena Dec 17, 2026",
       "url": "https://www.nhl.com/news/washington-capitals-alex-ovechkin-asked-not-to-be-included-in-fan-ballot-for-2027-all-star-game",
       "language": "en",
       "source": "NHL.com",
@@ -277,7 +277,18 @@
       "imageCheckedAt": "2026-12-17T19:23:49.044095+00:00"
     },
     {
-      "title": "Pastrnak expected back for Bruins against Blues Forward has missed six of past eight games because of lower-body injury Dec 17, 2026",
+      "title": "Schaefer, Stutzle 1st 2 named to All-Star Skills Winner among 12 participants to earn $1 million in updated format Dec 17, 2026",
+      "url": "https://www.nhl.com/news/matthew-schaefer-tim-stutzle-first-two-named-to-2027-nhl-all-star-skills",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Schaefer, Stutzle first two players named to 2027 NHL All-Star Skills",
+      "publishedAt": "2026-12-17T23:19:18.118000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/osauvelualbrhlcq2kdn",
+      "description": "Winner among 12 participants to earn $1 million in updated format",
+      "imageCheckedAt": "2026-12-18T01:27:13.805207+00:00"
+    },
+    {
+      "title": "Pastrnak returns for Bruins against Blues Dec 18, 2026",
       "url": "https://www.nhl.com/news/boston-bruins-david-pastrnak-playing-status-update-december-17-2026",
       "language": "en",
       "source": "NHL.com",
@@ -288,15 +299,26 @@
       "imageCheckedAt": "2026-12-17T17:11:47.332976+00:00"
     },
     {
-      "title": "Status Report: Kucherov expected back for Lightning Dec 17, 2026",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-17-2026",
+      "title": "Global Series blog: Thomas Chabot Dec 17, 2026",
+      "url": "https://www.nhl.com/news/global-series-germany-blog-ottawa-senators-thomas-chabot-december-17-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "NHL Status Report: Kucherov expected back for Lightning against Flames",
-      "description": "Kaprizov won't play for Wild on Friday; Thomas possible to return for Blues",
-      "publishedAt": "2026-12-17T19:10:47.649000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v1uzky0ua9lvk0wdvf6b",
-      "imageCheckedAt": "2026-12-17T19:23:49.037569+00:00"
+      "headline": "Global Series blog: Thomas Chabot",
+      "publishedAt": "2026-12-17T14:51:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797518775/prd/j4bonajwitivazghslom",
+      "description": "Senators captain discusses Stutzle's popularity, German cuisine, preparing for games vs. Blackhawks",
+      "imageCheckedAt": "2026-12-18T01:27:13.815285+00:00"
+    },
+    {
+      "title": "Flames prospect Reschny named Canada WJC captain Dec 17, 2026",
+      "url": "https://www.nhl.com/news/calgary-flames-prospect-cole-reschny-named-canada-wjc-captain",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Flames prospect Reschny named Canada captain for World Juniors",
+      "description": "Will lead group looking for first tournament gold medal since 2023",
+      "publishedAt": "2026-12-17T21:20:09.924000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/b79xgteymlvivirq2szn",
+      "imageCheckedAt": "2026-12-17T21:58:52.437231+00:00"
     },
     {
       "title": "Projected lineups, starting goalies for tonight Dec 17, 2026",
@@ -310,15 +332,15 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "Flames prospect Reschny named Canada WJC captain Dec 17, 2026",
-      "url": "https://www.nhl.com/news/calgary-flames-prospect-cole-reschny-named-canada-wjc-captain",
+      "title": "Sens cheered by Ottawa fans ahead of Global Series Dec 17, 2026",
+      "url": "https://www.nhl.com/news/senators-cheered-by-fans-at-nhl-global-series-in-germany",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Flames prospect Reschny named Canada captain for World Juniors",
-      "description": "Will lead group looking for first tournament gold medal since 2023",
-      "publishedAt": "2026-12-17T21:20:09.924000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/b79xgteymlvivirq2szn",
-      "imageCheckedAt": "2026-12-17T21:58:52.437231+00:00"
+      "headline": "Senators warmly cheered by fans traveling from Ottawa for Global Series",
+      "publishedAt": "2026-12-17T14:56:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797517338/prd/x4tnxflk0gv3mjgvra6e",
+      "description": "Support at PSD Bank Dome practice 'really exciting,' Stutzle says",
+      "imageCheckedAt": "2026-12-18T01:27:13.825350+00:00"
     },
     {
       "title": "Winter Classic ice truck arrives in Salt Lake City Dec 16, 2026",
@@ -341,28 +363,6 @@
       "publishedAt": "2026-12-17T16:37:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797525409/prd/petfjojqkgurk3kvfqk7",
       "imageCheckedAt": "2026-12-17T17:11:47.340677+00:00"
-    },
-    {
-      "title": "2027 NHL All-Star Fan Vote open on NHL.com, NHL App Dec 17, 2026",
-      "url": "https://www.nhl.com/news/2027-nhl-all-star-fan-vote-open-on-website-mobile-app",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "2027 NHL All-Star Fan Vote now open on NHL.com, NHL App",
-      "description": "U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6",
-      "publishedAt": "2026-12-17T15:17:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797517839/prd/ciopbcqpw3y0becgovrq",
-      "imageCheckedAt": "2026-12-17T17:11:47.432253+00:00"
-    },
-    {
-      "title": "Sens' focus back on Global Series after sightseeing Dec 17, 2026",
-      "url": "https://www.nhl.com/news/ottawa-senators-focus-back-on-nhl-global-series-after-sightseeing-germany",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Senators trade selfie sticks for hockey sticks ahead of Global Series",
-      "description": "Back on ice, 'excited for the games' after lunch at Stutzle's home, seeing sights in Germany",
-      "publishedAt": "2026-12-17T14:48:44.076000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797518701/prd/zzjict4usxikv769jxml",
-      "imageCheckedAt": "2026-12-17T19:23:49.135182+00:00"
     },
     {
       "title": "Celebrini, Stenberg push point streaks to 11, Sharks edge Golden Knights in shootout Dec 17, 2026",
@@ -431,28 +431,6 @@
       "imageCheckedAt": "2026-12-16T12:28:44.875452+00:00"
     },
     {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 17, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 17, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
-    },
-    {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 17, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
@@ -473,6 +451,28 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 17, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 17, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "NHL EDGE stats behind Stenberg’s early impact with Sharks Dec 17, 2026",

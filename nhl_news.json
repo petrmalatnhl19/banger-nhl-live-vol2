@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:37:47.522611+00:00",
+  "updatedAt": "2026-12-18T23:44:10.309597+00:00",
   "articles": [
     {
       "title": "Blackhawks našli ztracenou tvář daleko od domova Chicago bez opor utnulo šestizápasovou sérii porážek, v Düsseldorfu zářil i gólman Commesso 18. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Blackhawks našli ztracenou tvář daleko od domova",
+      "description": "Chicago bez opor utnulo šestizápasovou sérii porážek, v Düsseldorfu zářil i gólman Commesso",
       "publishedAt": "2026-12-18T23:20:00.707000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tzmh0f2gaulof5bqmmcs",
-      "description": "Chicago bez opor utnulo šestizápasovou sérii porážek, v Düsseldorfu zářil i gólman Commesso",
       "imageCheckedAt": "2026-12-18T23:37:47.193466+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "První duel v Německu jasně ovládlo Chicago",
+      "description": "Moore přispěl dvěma góly a Blackhawks porazili v úvodním klání Global Series Ottawu 5:1",
       "publishedAt": "2026-12-18T21:21:48.088000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e9bl3ur5ziid6ezhht9l",
-      "description": "Moore přispěl dvěma góly a Blackhawks porazili v úvodním klání Global Series Ottawu 5:1",
       "imageCheckedAt": "2026-12-18T23:37:47.183160+00:00"
     },
     {
@@ -29,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Klapka jako veterán. Ve 26 je najednou za mazáka",
+      "description": "Český obr ve čtvrté formaci Flames šéfuje mladé dvojici Castagna, Sunijev. Pomáháme si navzájem, říká",
       "publishedAt": "2026-12-18T20:50:57.596000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/njrq4y8t6tcumqdiu2zm",
-      "description": "Český obr ve čtvrté formaci Flames šéfuje mladé dvojici Castagna, Sunijev. Pomáháme si navzájem, říká",
       "imageCheckedAt": "2026-12-18T23:37:47.009968+00:00"
     },
     {
@@ -266,6 +266,17 @@
       "imageCheckedAt": "2026-12-16T21:20:38.749338+00:00"
     },
     {
+      "title": "Hawks top Senators in Global Series Germany opener Moore gets first multigoal NHL game for Chicago; Stutzle kept off score sheet in homecoming Dec 18, 2026",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Blackhawks top Senators in opener of Global Series Germany",
+      "description": "Moore gets first multigoal NHL game for Chicago; Stutzle kept off score sheet in homecoming",
+      "publishedAt": "2026-12-18T22:56:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797627719/prd/hqdyda6mqsmmbqlxkkpw",
+      "imageCheckedAt": "2026-12-18T23:37:47.386308+00:00"
+    },
+    {
       "title": "NHL On Tap: Dahlin, Sabres look to keep rolling Hurricanes, Avalanche square off; Ducks attempt to tame Wild Dec 18, 2026",
       "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-18-2026",
       "language": "en",
@@ -275,17 +286,6 @@
       "publishedAt": "2026-12-18T15:50:43.195000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797608190/prd/owdazhorlak8mkilns2l",
       "imageCheckedAt": "2026-12-18T19:42:40.894362+00:00"
-    },
-    {
-      "title": "Byram, Kane miss Blackhawks win in Global opener Defenseman hasn’t played since Oct. 13, forward out for 10th straight game Dec 18, 2026",
-      "url": "https://www.nhl.com/news/byram-kane-out-for-blackhawks-in-global-opener",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Byram, Kane out for Blackhawks in Global Series Germany opener vs. Senators",
-      "description": "Defenseman hasn’t played since Oct. 13, forward to miss 10th straight game",
-      "publishedAt": "2026-12-18T12:16:40.168000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/g9nrmzbalob0e3sufox5",
-      "imageCheckedAt": "2026-12-18T14:58:19.962902+00:00"
     },
     {
       "title": "Bettman 'thrilled' at NHL's reception in Germany Dec 18, 2026",
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Stutzle’s mother reads Senators starting lineup before Global Series Germany",
+      "description": "Forward’s mom fires up team in locker room",
       "publishedAt": "2026-12-18T22:45:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/r1thnx7lyahtglrcxh4w",
-      "description": "Forward’s mom fires up team in locker room",
       "imageCheckedAt": "2026-12-18T23:37:47.520064+00:00"
     },
     {
@@ -363,17 +363,6 @@
       "publishedAt": "2026-12-07T21:30:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
-    },
-    {
-      "title": "Blackhawks top Senators in opener of Global Series Germany Dec 18, 2026",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Blackhawks top Senators in opener of Global Series Germany",
-      "publishedAt": "2026-12-18T22:56:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797627719/prd/hqdyda6mqsmmbqlxkkpw",
-      "description": "Moore gets first multigoal NHL game for Chicago; Stutzle kept off score sheet in homecoming",
-      "imageCheckedAt": "2026-12-18T23:37:47.386308+00:00"
     },
     {
       "title": "Vejmelka stops 29, Mammoth slow down Hurricanes in shutout Dec 18, 2026",
@@ -528,6 +517,17 @@
       "publishedAt": "2026-12-08T17:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
       "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
+    },
+    {
+      "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey keeper / dynasty rankings",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
+      "imageCheckedAt": "2026-12-18T23:44:10.307779+00:00"
     }
   ]
 }

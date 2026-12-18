@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:05:08.066232+00:00",
+  "updatedAt": "2026-12-18T08:41:05.197058+00:00",
   "articles": [
     {
       "title": "NEPRŮSTŘELNÝ KAREL",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Vejmelka má čtvrtou nulu v sezoně, vychytal šampiony",
+      "description": "Český gólman ve službách Mammoth zařídil díky 29 zákrokům výhru nad Carolinou 1:0",
       "publishedAt": "2026-12-18T07:26:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/n3rsu8y1llbc6fyq80dg",
-      "description": "Český gólman ve službách Mammoth zařídil díky 29 zákrokům výhru nad Carolinou 1:0",
       "imageCheckedAt": "2026-12-18T08:05:06.998356+00:00"
     },
     {
@@ -18,10 +18,21 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Další skvělý výkon. McDavid bodoval potřinácté",
+      "description": "Kapitán Oilers nepolevuje, jeho tým doma porazil silný Dallas 5:1. Hvězda dala dva góly",
       "publishedAt": "2026-12-18T07:09:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dauzej983mfx3d7iezpk",
-      "description": "Kapitán Oilers nepolevuje, jeho tým doma porazil silný Dallas 5:1. Hvězda dala dva góly",
       "imageCheckedAt": "2026-12-18T08:05:07.288036+00:00"
+    },
+    {
+      "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
+      "url": "https://www.nhl.com/cs/news/podcast-forcek-s-lenerem-o-vanocich-v-nhl-i-juniorech",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "FORČEK: Nečas má nejlepší formu v životě, míní Lener",
+      "description": "Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL",
+      "publishedAt": "2026-12-17T17:50:31.764000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/phnc22qbvih5s5evlidj",
+      "imageCheckedAt": "2026-12-17T19:23:48.682618+00:00"
     },
     {
       "title": "Zpátky do práce. Ottawa se chystá na Global Series 17. pro 2026",
@@ -35,17 +46,6 @@
       "imageCheckedAt": "2026-12-17T17:11:46.977935+00:00"
     },
     {
-      "title": "Jako Pasta. Ullmark srovnává Stützleho s českou hvězdou 17. pro 2026",
-      "url": "https://www.nhl.com/cs/news/ullmark-o-pastrnakovi",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Jako Pasta. Ullmark srovnává Stützleho s českou hvězdou",
-      "description": "Brankář Senators vyzdvihuje na tripu v Düsseldorfu silné stránky německého kanonýra",
-      "publishedAt": "2026-12-17T15:06:46.874000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ngcste59cojtqzkhahia",
-      "imageCheckedAt": "2026-12-17T17:11:46.608568+00:00"
-    },
-    {
       "title": "Champions League uvidí německo-švédské finále 17. pro 2026",
       "url": "https://www.nhl.com/cs/news/nemci-a-svedove-v-semifinale-chl",
       "language": "cs",
@@ -57,6 +57,17 @@
       "imageCheckedAt": "2026-12-17T17:11:46.645863+00:00"
     },
     {
+      "title": "Jako Pasta. Ullmark srovnává Stützleho s českou hvězdou 17. pro 2026",
+      "url": "https://www.nhl.com/cs/news/ullmark-o-pastrnakovi",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Jako Pasta. Ullmark srovnává Stützleho s českou hvězdou",
+      "description": "Brankář Senators vyzdvihuje na tripu v Düsseldorfu silné stránky německého kanonýra",
+      "publishedAt": "2026-12-17T15:06:46.874000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ngcste59cojtqzkhahia",
+      "imageCheckedAt": "2026-12-17T17:11:46.608568+00:00"
+    },
+    {
       "title": "Celebrini a Stenberg předčili Gretzkyho s Kurrim 17. pro 2026",
       "url": "https://www.nhl.com/cs/news/celebrini-se-stenbergem-protahli-bodovou-serii-na-11-zapasu",
       "language": "cs",
@@ -66,28 +77,6 @@
       "publishedAt": "2026-12-17T14:44:20.311000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797434748/prd/usrlu8ov5uyvhkjwrb2k",
       "imageCheckedAt": "2026-12-17T17:11:46.660228+00:00"
-    },
-    {
-      "title": "Makar oslavil jubileum stylově. Avalanche jsou zpět na vlně 17. pro 2026",
-      "url": "https://www.nhl.com/cs/news/makar-v-500-startu-zazaril-tremi-asistencemi",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Makar oslavil jubileum stylově. Avalanche jsou zpět na vlně",
-      "description": "Elitní bek pomohl ve svém 500. startu třemi asistencemi k výhře nad Islanders, Roy má hattrick",
-      "publishedAt": "2026-12-17T07:15:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qbc1yfb3sbcifrxgpif0",
-      "imageCheckedAt": "2026-12-17T07:48:49.186224+00:00"
-    },
-    {
-      "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
-      "url": "https://www.nhl.com/cs/news/podcast-forcek-s-lenerem-o-vanocich-v-nhl-i-juniorech",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "FORČEK: Nečas má nejlepší formu v životě, míní Lener",
-      "description": "Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL",
-      "publishedAt": "2026-12-17T17:50:31.764000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/phnc22qbvih5s5evlidj",
-      "imageCheckedAt": "2026-12-17T19:23:48.682618+00:00"
     },
     {
       "title": "FORČEK: Bergeron připomněl Krejčího genialitu díl podcastu NHL.com/cs a Livesportu rozebírá i situaci českých gólmanů v AHL a Dvorského přesun na farmu 10. pro 2026",
@@ -143,6 +132,17 @@
       "publishedAt": "2026-12-17T07:52:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/felgxgmg0vv211eaxjnj",
       "imageCheckedAt": "2026-12-17T10:54:24.731018+00:00"
+    },
+    {
+      "title": "Makar oslavil jubileum stylově. Avalanche jsou zpět na vlně 17. pro 2026",
+      "url": "https://www.nhl.com/cs/news/makar-v-500-startu-zazaril-tremi-asistencemi",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Makar oslavil jubileum stylově. Avalanche jsou zpět na vlně",
+      "description": "Elitní bek pomohl ve svém 500. startu třemi asistencemi k výhře nad Islanders, Roy má hattrick",
+      "publishedAt": "2026-12-17T07:15:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qbc1yfb3sbcifrxgpif0",
+      "imageCheckedAt": "2026-12-17T07:48:49.186224+00:00"
     },
     {
       "title": "Hokejová pošta: Úspěšnost 89 procent je dnes průměr 16. pro 2026",
@@ -271,9 +271,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Devils bounce back with win against Maple Leafs",
+      "description": "Gritsyuk extends point streak to career-high seven games for New Jersey; Toronto has lost three straight games",
       "publishedAt": "2026-12-18T04:48:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/a04ndgln8edhl67zpes7",
-      "description": "Gritsyuk extends point streak to career-high seven games for New Jersey; Toronto has lost three straight games",
       "imageCheckedAt": "2026-12-18T08:05:07.439377+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Postava makes 23 saves, Red Wings end Capitals’ five-game winning streak",
+      "description": "Rookie goalie has won first three NHL starts for Detroit; Kyrou scores for Washington",
       "publishedAt": "2026-12-18T04:16:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/y8rvmwsbox9bzups3dr6",
-      "description": "Rookie goalie has won first three NHL starts for Detroit; Kyrou scores for Washington",
       "imageCheckedAt": "2026-12-18T08:05:07.485307+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "University of Utah to be perfect Winter Classic site, former NHLer Lewis says",
+      "description": "Veteran of outdoor games pumped for Mammoth-Avalanche at football stadium he knows well",
       "publishedAt": "2026-12-18T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zdajtz7f58ioyq9ufmjm",
-      "description": "Veteran of outdoor games pumped for Mammoth-Avalanche at football stadium he knows well",
       "imageCheckedAt": "2026-12-18T08:05:07.565864+00:00"
     },
     {
@@ -304,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Haula wins it OT, Kings edge Penguins despite 43 saves from Murashov",
+      "description": "Kuemper leaves game in second period for Los Angeles; Pittsburgh generates 14 shots",
       "publishedAt": "2026-12-18T04:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rskauxxxw0qfx6isicir",
-      "description": "Kuemper leaves game in second period for Los Angeles; Pittsburgh generates 14 shots",
       "imageCheckedAt": "2026-12-18T08:05:07.501364+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Blue Jackets defeat Kraken in OT after blowing lead late in third",
+      "description": "Knies wins it at 3:55, Columbus stops three-game slide",
       "publishedAt": "2026-12-18T04:06:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ytsg98n0ejtgipkpwegg",
-      "description": "Knies wins it at 3:55, Columbus stops three-game slide",
       "imageCheckedAt": "2026-12-18T08:05:07.495861+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL looks to crown best of 25 and under at 2027 All-Star Skills",
+      "description": "League ‘upping the ante’ with young stars; $1 million prize on the line",
       "publishedAt": "2026-12-17T19:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/llsh0s40vxdgrdqmsib1",
-      "description": "League ‘upping the ante’ with young stars; $1 million prize on the line",
       "imageCheckedAt": "2026-12-18T08:05:07.588268+00:00"
     },
     {
@@ -337,9 +337,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Girgensons scores in OT, Lightning rally to defeat Flames",
+      "description": "Forward scores at 3:38 after Cirelli ties game with 56 seconds left for Tampa Bay",
       "publishedAt": "2026-12-18T05:03:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797562586/prd/r7fal3bswbtfsl10iv7p",
-      "description": "Forward scores at 3:38 after Cirelli ties game with 56 seconds left for Tampa Bay",
       "imageCheckedAt": "2026-12-18T08:05:07.559098+00:00"
     },
     {
@@ -359,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Quinn emerging as prime scoring threat for Sabres",
+      "description": "‘Workhorse’ forward has 32 points in 34 games this season",
       "publishedAt": "2026-12-18T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/abj3rfych5tp3dgbzx8o",
-      "description": "‘Workhorse’ forward has 32 points in 34 games this season",
       "imageCheckedAt": "2026-12-18T08:05:07.682309+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Vejmelka stops 29, Mammoth slow down Hurricanes in shutout",
+      "description": "Cooley scores lone goal for Utah, which pushes point streak to five; Carolina had won five straight",
       "publishedAt": "2026-12-18T06:26:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797569797/prd/aqage3cbmcylz7txhlah",
-      "description": "Cooley scores lone goal for Utah, which pushes point streak to five; Carolina had won five straight",
       "imageCheckedAt": "2026-12-18T08:05:07.710396+00:00"
     },
     {
@@ -381,9 +381,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "McDavid pushes point streak to 13, Oilers defeat Stars",
+      "description": "Forward has two goals, assist, Draisaitl has four points for Edmonton",
       "publishedAt": "2026-12-18T05:19:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xrenhaepo4cyrw2ziic9",
-      "description": "Forward has two goals, assist, Draisaitl has four points for Edmonton",
       "imageCheckedAt": "2026-12-18T08:05:07.572075+00:00"
     },
     {
@@ -502,9 +502,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Fantasy hockey keeper / dynasty rankings",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
-      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
       "imageCheckedAt": "2026-12-18T08:05:08.064890+00:00"
     },
     {
@@ -513,9 +513,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
       "imageCheckedAt": "2026-12-18T08:05:07.828394+00:00"
     },
     {
@@ -524,9 +524,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE: Stamkos reaches fastest skating speed of season",
+      "description": "Predators forward had 24.51-mph burst, averaging more than point per game at age 36",
       "publishedAt": "2026-12-09T18:15:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796840379/prd/zwh7n2qxi1a107l66v3d",
-      "description": "Predators forward had 24.51-mph burst, averaging more than point per game at age 36",
       "imageCheckedAt": "2026-12-18T08:05:07.817842+00:00"
     }
   ]

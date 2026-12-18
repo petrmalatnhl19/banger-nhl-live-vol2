@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:58:19.966340+00:00",
+  "updatedAt": "2026-12-18T15:23:59.055892+00:00",
   "articles": [
     {
       "title": "Time, do toho! Stützle rozpumpuje atmosféru německých zápasů Největším tahákem Global Series v Düsseldorfu bude pro domácí publikum nejproduktivnější hráč Senators 18. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Time, do toho! Stützle rozpumpuje atmosféru německých zápasů",
+      "description": "Největším tahákem Global Series v Düsseldorfu bude pro domácí publikum nejproduktivnější hráč Senators",
       "publishedAt": "2026-12-18T13:29:59.235000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/te5p64bssfapqrsw6si0",
-      "description": "Největším tahákem Global Series v Düsseldorfu bude pro domácí publikum nejproduktivnější hráč Senators",
       "imageCheckedAt": "2026-12-18T14:58:19.462600+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Tři starty, tři výhry. Postava září a sbírá chválu",
+      "description": "Český gólman Detroitu inkasoval po téměř 116 minutách, ale má další výhru. Dodává nám klid, oceňuje kouč",
       "publishedAt": "2026-12-18T13:10:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797578608/prd/d15jxiw7dwoknk6ynzsk",
-      "description": "Český gólman Detroitu inkasoval po téměř 116 minutách, ale má další výhru. Dodává nám klid, oceňuje kouč",
       "imageCheckedAt": "2026-12-18T14:58:19.505495+00:00"
     },
     {
@@ -51,9 +51,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Ovečkin se vyvázal z hlasování fanoušků pro Utkání hvězd",
+      "description": "Útočník Capitals tvrdí, že na setkání top hokejistů NHL v UBS Areně si zaslouží jet jiní hráči",
       "publishedAt": "2026-12-18T11:26:11.153000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797530821/prd/j0tvpypxbtae5agwnenw",
-      "description": "Útočník Capitals tvrdí, že na setkání top hokejistů NHL v UBS Areně si zaslouží jet jiní hráči",
       "imageCheckedAt": "2026-12-18T14:58:19.737213+00:00"
     },
     {
@@ -106,9 +106,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "'Schade'. Kane s Byramem první zápas v Německu hrát nebudou",
+      "description": "Do úvodního duelu Global Series v Düsseldorfu zatím ještě nenastoupí dva hráči Blackhawks, kteří se pomalu vrací z marodky",
       "publishedAt": "2026-12-18T13:05:03.966000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/g9nrmzbalob0e3sufox5",
-      "description": "Do úvodního duelu Global Series v Düsseldorfu zatím ještě nenastoupí dva hráči Blackhawks, kteří se pomalu vrací z marodky",
       "imageCheckedAt": "2026-12-18T14:58:19.517307+00:00"
     },
     {
@@ -271,13 +271,24 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Byram, Kane out for Blackhawks in Global Series Germany opener vs. Senators",
+      "description": "Defenseman hasn’t played since Oct. 13, forward to miss 10th straight game",
       "publishedAt": "2026-12-18T12:16:40.168000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/g9nrmzbalob0e3sufox5",
-      "description": "Defenseman hasn’t played since Oct. 13, forward to miss 10th straight game",
       "imageCheckedAt": "2026-12-18T14:58:19.962902+00:00"
     },
     {
-      "title": "Devils bounce back with win against Maple Leafs Gritsyuk extends point streak to career-high seven games for New Jersey; Toronto has lost three straight games Dec 18, 2026",
+      "title": "NHL ‘upping the ante’ for 2027 All-Star Skills League ‘upping the ante’ with young stars; $1 million prize on the line Dec 17, 2026",
+      "url": "https://www.nhl.com/news/tim-stutzle-matthew-schaefer-in-2027-all-star-skills-crowning-best-of-25-and-under",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL looks to crown best of 25 and under at 2027 All-Star Skills",
+      "description": "League ‘upping the ante’ with young stars; $1 million prize on the line",
+      "publishedAt": "2026-12-17T19:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/llsh0s40vxdgrdqmsib1",
+      "imageCheckedAt": "2026-12-18T08:05:07.588268+00:00"
+    },
+    {
+      "title": "Devils bounce back with win against Maple Leafs Dec 18, 2026",
       "url": "https://www.nhl.com/news/toronto-maple-leafs-new-jersey-devils-game-recap-december-17-2026",
       "language": "en",
       "source": "NHL.com",
@@ -299,15 +310,15 @@
       "imageCheckedAt": "2026-12-18T08:05:07.485307+00:00"
     },
     {
-      "title": "Utah ideal for Winter Classic, ex-NHLer Lewis says Dec 18, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/university-of-utah-perfect-site-for-nhl-winter-classic-former-player-trevor-lewis-says",
+      "title": "Vejmelka, Mammoth slow down Canes in shutout Dec 18, 2026",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "University of Utah to be perfect Winter Classic site, former NHLer Lewis says",
-      "description": "Veteran of outdoor games pumped for Mammoth-Avalanche at football stadium he knows well",
-      "publishedAt": "2026-12-18T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zdajtz7f58ioyq9ufmjm",
-      "imageCheckedAt": "2026-12-18T08:05:07.565864+00:00"
+      "headline": "Vejmelka stops 29, Mammoth slow down Hurricanes in shutout",
+      "description": "Cooley scores lone goal for Utah, which pushes point streak to five; Carolina had won five straight",
+      "publishedAt": "2026-12-18T06:26:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797569797/prd/aqage3cbmcylz7txhlah",
+      "imageCheckedAt": "2026-12-18T08:05:07.710396+00:00"
     },
     {
       "title": "Haula, Kings solve Murashov, Penguins for OT win Dec 18, 2026",
@@ -332,17 +343,6 @@
       "imageCheckedAt": "2026-12-18T08:05:07.495861+00:00"
     },
     {
-      "title": "NHL ‘upping the ante’ for 2027 All-Star Skills Dec 17, 2026",
-      "url": "https://www.nhl.com/news/tim-stutzle-matthew-schaefer-in-2027-all-star-skills-crowning-best-of-25-and-under",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL looks to crown best of 25 and under at 2027 All-Star Skills",
-      "description": "League ‘upping the ante’ with young stars; $1 million prize on the line",
-      "publishedAt": "2026-12-17T19:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/llsh0s40vxdgrdqmsib1",
-      "imageCheckedAt": "2026-12-18T08:05:07.588268+00:00"
-    },
-    {
       "title": "Girgensons scores in OT, Lightning top Flames Dec 18, 2026",
       "url": "https://www.nhl.com/news/calgary-flames-tampa-bay-lightning-game-recap-december-17-2026",
       "language": "en",
@@ -354,26 +354,15 @@
       "imageCheckedAt": "2026-12-18T08:05:07.559098+00:00"
     },
     {
-      "title": "Ovechkin asks to be left off fan ballot for All-Star Game Dec 18, 2026",
-      "url": "https://www.nhl.com/news/washington-capitals-alex-ovechkin-asked-not-to-be-included-in-fan-ballot-for-2027-all-star-game",
+      "title": "Projected lineups, goalies for Global Series Dec 17, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Ovechkin recuses himself from fan ballot for NHL All-Star Game",
-      "description": "Capitals forward says more deserving players should take part in event at UBS Arena",
-      "publishedAt": "2026-12-17T18:08:00.683000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797530821/prd/j0tvpypxbtae5agwnenw",
-      "imageCheckedAt": "2026-12-17T19:23:49.044095+00:00"
-    },
-    {
-      "title": "Vejmelka stops 29, Mammoth slow down Hurricanes in shutout Dec 18, 2026",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Vejmelka stops 29, Mammoth slow down Hurricanes in shutout",
-      "description": "Cooley scores lone goal for Utah, which pushes point streak to five; Carolina had won five straight",
-      "publishedAt": "2026-12-18T06:26:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797569797/prd/aqage3cbmcylz7txhlah",
-      "imageCheckedAt": "2026-12-18T08:05:07.710396+00:00"
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
       "title": "McDavid pushes point streak to 13, Oilers defeat Stars Dec 18, 2026",
@@ -387,18 +376,18 @@
       "imageCheckedAt": "2026-12-18T08:05:07.572075+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 17, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 18, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
     },
     {
-      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 17, 2026",
+      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 18, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
       "source": "NHL.com",
@@ -409,7 +398,7 @@
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
     },
     {
-      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 17, 2026",
+      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 18, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
       "language": "en",
       "source": "NHL.com",
@@ -418,17 +407,6 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 17, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
     },
     {
       "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 17, 2026",
@@ -528,6 +506,28 @@
       "publishedAt": "2026-12-09T18:15:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796840379/prd/zwh7n2qxi1a107l66v3d",
       "imageCheckedAt": "2026-12-18T08:05:07.817842+00:00"
+    },
+    {
+      "title": "NHL EDGE stats for 2026 NHL Global Series Germany Dec 15, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-global-series-germany-ottawa-senators-chicago-blackhawks-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
+      "publishedAt": "2026-12-15T20:06:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
+      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
+      "imageCheckedAt": "2026-12-18T15:23:58.995650+00:00"
+    },
+    {
+      "title": "NHL EDGE stats: Ullmark emerges as Vezina Trophy contender Dec 07, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-linus-ullmark-ottawa-senators-2026-27",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats: Ullmark emerges as Vezina Trophy contender",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796146077/prd/j8ydnibakthkjfyfr21m",
+      "description": "Senators goalie, past winner of award, leads League in 5-on-5 save percentage, has team atop Atlantic Division",
+      "imageCheckedAt": "2026-12-18T15:23:59.052416+00:00"
     }
   ]
 }

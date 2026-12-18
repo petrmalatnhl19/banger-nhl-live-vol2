@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:42:40.973473+00:00",
+  "updatedAt": "2026-12-18T19:58:58.443592+00:00",
   "articles": [
     {
       "title": "Slafkovský: Vánoce si letos užiju sám Slovenský útočník Canadiens v blogu o Larkinovi i o své hře: Jsem dieselový náklaďák 18. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Slafkovský: Vánoce si letos užiju sám",
+      "description": "Slovenský útočník Canadiens v blogu o Larkinovi i o své hře: Jsem dieselový náklaďák",
       "publishedAt": "2026-12-18T17:06:01.582000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/hh4bqtztyh2j372wnl7n",
-      "description": "Slovenský útočník Canadiens v blogu o Larkinovi i o své hře: Jsem dieselový náklaďák",
       "imageCheckedAt": "2026-12-18T19:42:40.785070+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Nemec bojuje o Tým světa, kouč ho chválí",
+      "description": "Slovenský obránce Calgary je mezi nominovanými. Může být bekem pro každou situaci, věří mu Huska",
       "publishedAt": "2026-12-18T16:43:50.880000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ydnkre4vvtgbfxtgmlka",
-      "description": "Slovenský obránce Calgary je mezi nominovanými. Může být bekem pro každou situaci, věří mu Huska",
       "imageCheckedAt": "2026-12-18T19:42:40.679561+00:00"
     },
     {
@@ -29,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Téma týdne: Čeští brankáři opět září, NHL parkuje v Německu",
+      "description": "Celebrini se Stenbergem překonali Gretzkyho s Kurrim, střelecký souboj Draisaitl vs. Gauthier nabírá obrátky",
       "publishedAt": "2026-12-18T15:55:58.308000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/hkumbpivdwtsyugyt3oe",
-      "description": "Celebrini se Stenbergem překonali Gretzkyho s Kurrim, střelecký souboj Draisaitl vs. Gauthier nabírá obrátky",
       "imageCheckedAt": "2026-12-18T19:42:40.430707+00:00"
     },
     {
@@ -271,9 +271,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL On Tap: Dahlin eyes point in fifth straight for Sabres vs. Canadiens",
+      "description": "Hurricanes, Avalanche square off; Ducks attempt to tame Wild",
       "publishedAt": "2026-12-18T15:50:43.195000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797608190/prd/owdazhorlak8mkilns2l",
-      "description": "Hurricanes, Avalanche square off; Ducks attempt to tame Wild",
       "imageCheckedAt": "2026-12-18T19:42:40.894362+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Bettman 'thrilled' at reception NHL has received in Germany for Global Series",
+      "description": "Commissioner celebrates ‘growing this game on a world-wide basis’ at GQ x NHL event",
       "publishedAt": "2026-12-18T15:15:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797606199/prd/ukzf3dvlsipmjvzc7qn1",
-      "description": "Commissioner celebrates ‘growing this game on a world-wide basis’ at GQ x NHL event",
       "imageCheckedAt": "2026-12-18T19:42:40.925706+00:00"
     },
     {
@@ -304,20 +304,20 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Hutson staying focused for Capitals despite growing Calder hype",
+      "description": "20-year-old leads all NHL defensemen with 14 goals, continuing to develop overall game",
       "publishedAt": "2026-12-18T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vymoufwsom303jkjzfai",
-      "description": "20-year-old leads all NHL defensemen with 14 goals, continuing to develop overall game",
       "imageCheckedAt": "2026-12-18T19:42:40.918995+00:00"
     },
     {
-      "title": "Status Report: Jenner out 3-4 weeks for Capitals Dec 18, 2026",
+      "title": "Status Report: Blackwood out at least 2 weeks for Avs Dec 18, 2026",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-18-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL Status Report: Jenner out 3-4 weeks for Capitals after finger surgery",
+      "description": "Rakell, Lizotte each week to week for Penguins; Kaprizov remains sidelined for Wild",
       "publishedAt": "2026-12-18T19:25:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797618356/prd/ieitkgi33nbx5dheuydp",
-      "description": "Rakell, Lizotte each week to week for Penguins; Kaprizov remains sidelined for Wild",
       "imageCheckedAt": "2026-12-18T19:42:40.885943+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Super 16 Power Rankings spotlight candidates for 2027 NHL All-Star Game",
+      "description": "Mammoth nearly leap into top 10; Capitals back in mix",
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797475642/prd/wwgpqohdv2wx5vlukgku",
-      "description": "Mammoth nearly leap into top 10; Capitals back in mix",
       "imageCheckedAt": "2026-12-18T19:42:40.902338+00:00"
     },
     {
@@ -337,9 +337,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Chelios talks Blackhawks, enjoying Germany at NHL Global Series",
+      "description": "Chicago ambassador also discusses Stutzle, Senators, Kane's leadership",
       "publishedAt": "2026-12-17T14:42:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797518013/prd/othg5pux409z7ifhvdgq",
-      "description": "Chicago ambassador also discusses Stutzle, Senators, Kane's leadership",
       "imageCheckedAt": "2026-12-18T19:42:40.971068+00:00"
     },
     {
@@ -348,9 +348,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Schaefer, Stutzle first two players named to 2027 NHL All-Star Skills",
+      "description": "Winner among 12 participants to earn $1 million in updated format",
       "publishedAt": "2026-12-17T23:19:18.118000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/osauvelualbrhlcq2kdn",
-      "description": "Winner among 12 participants to earn $1 million in updated format",
       "imageCheckedAt": "2026-12-18T19:42:40.938129+00:00"
     },
     {
@@ -431,6 +431,17 @@
       "imageCheckedAt": "2026-12-18T08:05:07.495861+00:00"
     },
     {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 18, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 18, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
@@ -451,17 +462,6 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 18, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
     },
     {
       "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 17, 2026",

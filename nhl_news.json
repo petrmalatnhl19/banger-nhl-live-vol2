@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T14:43:10.546594+00:00",
+  "updatedAt": "2026-12-19T15:51:41.796888+00:00",
   "articles": [
     {
-      "title": "NABROUŠENÉ ŠAVLE",
-      "url": "https://www.nhl.com/cs/news/buffalo-opet-vyhralo-x9270",
+      "title": "Blackhawks mají jasno: Chceme dárek k Vánocům Chicago se s jednou výhrou v dvojutkání Global Series nechce spokojit. Musíme hrát jako v pátek, radí Kancerov 19. pro 2026",
+      "url": "https://www.nhl.com/cs/news/chicago-pred-odvetou-global-series",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Další výhra v prodloužení! Sabres mají rekord",
-      "description": "Buffalo smazalo dvougólové manko ve třetí části a v nastavení zdolalo Canadiens s Dobešem",
-      "publishedAt": "2026-12-19T07:02:59.417000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/x5lbhzou2j1ls69yriit",
-      "imageCheckedAt": "2026-12-19T08:40:03.876888+00:00"
+      "headline": "Blackhawks mají jasno: Chceme dárek k Vánocům",
+      "publishedAt": "2026-12-19T15:13:15.686000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ytlnoicsvi3npvgk3hpx",
+      "description": "Chicago se s jednou výhrou v dvojutkání Global Series nechce spokojit. Musíme hrát jako v pátek, radí Kancerov",
+      "imageCheckedAt": "2026-12-19T15:51:41.438823+00:00"
     },
     {
       "title": "Blackhawks našli ztracenou tvář daleko od domova Chicago bez opor utnulo šestizápasovou sérii porážek, v Düsseldorfu zářil i gólman Commesso 18. pro 2026",
@@ -110,6 +110,17 @@
       "publishedAt": "2026-12-03T17:00:08.095000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ydmwp0dajjmpzqyikim7",
       "imageCheckedAt": "2026-12-07T22:45:26.305443+00:00"
+    },
+    {
+      "title": "Další výhra v prodloužení! Sabres mají rekord 19. pro 2026",
+      "url": "https://www.nhl.com/cs/news/buffalo-opet-vyhralo-x9270",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Další výhra v prodloužení! Sabres mají rekord",
+      "description": "Buffalo smazalo dvougólové manko ve třetí části a v nastavení zdolalo Canadiens s Dobešem",
+      "publishedAt": "2026-12-19T07:02:59.417000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/x5lbhzou2j1ls69yriit",
+      "imageCheckedAt": "2026-12-19T08:40:03.876888+00:00"
     },
     {
       "title": "Nemec bojuje o Tým světa, kouč ho chválí 18. pro 2026",
@@ -255,18 +266,7 @@
       "imageCheckedAt": "2026-12-17T17:11:46.645863+00:00"
     },
     {
-      "title": "Gauthier: další gól! Ducks září v přesilovkách 17. pro 2026",
-      "url": "https://www.nhl.com/cs/news/gauthier-dal-zari",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Gauthier: další gól! Ducks září v přesilovkách",
-      "description": "Útočník Anaheimu vstřelil 29. branku v sezoně a v tabulce střelců je první spolu s Draisaitlem",
-      "publishedAt": "2026-12-17T07:52:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/felgxgmg0vv211eaxjnj",
-      "imageCheckedAt": "2026-12-17T10:54:24.731018+00:00"
-    },
-    {
-      "title": "Benson's quick OT winner caps Sabres rally past Habs Forward scores at 13 seconds after Thompson ties it with one minute left in third Dec 19, 2026",
+      "title": "Benson's quick OT winner caps Sabres rally past Habs Forward wins it at 13 seconds after Thompson ties it with one minute left in third Dec 19, 2026",
       "url": "https://www.nhl.com/news/montreal-canadiens-buffalo-sabres-game-recap-december-18-2026",
       "language": "en",
       "source": "NHL.com",
@@ -332,15 +332,15 @@
       "imageCheckedAt": "2026-12-19T04:59:04.456533+00:00"
     },
     {
-      "title": "Hawks top Senators in Global Series Germany opener Dec 18, 2026",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026",
+      "title": "Projected lineups, starting goalies for today Dec 19, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Blackhawks top Senators in opener of Global Series Germany",
-      "description": "Moore gets first multigoal NHL game for Chicago; Stutzle kept off score sheet in homecoming",
-      "publishedAt": "2026-12-18T22:56:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797627719/prd/hqdyda6mqsmmbqlxkkpw",
-      "imageCheckedAt": "2026-12-18T23:37:47.386308+00:00"
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
       "title": "Utah ideal for Winter Classic, ex-NHLer Lewis says Dec 18, 2026",
@@ -385,17 +385,6 @@
       "publishedAt": "2026-12-19T06:40:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797657287/prd/o3ud0cpr1krmwuj8uvs0",
       "imageCheckedAt": "2026-12-19T08:40:04.461722+00:00"
-    },
-    {
-      "title": "Projected lineups, starting goalies for today Dec 18, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 18, 2026",
@@ -528,6 +517,17 @@
       "publishedAt": "2026-12-09T18:15:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796840379/prd/zwh7n2qxi1a107l66v3d",
       "imageCheckedAt": "2026-12-19T04:59:04.995188+00:00"
+    },
+    {
+      "title": "NHL EDGE stats for 2026 NHL Global Series Germany Dec 18, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-global-series-germany-ottawa-senators-chicago-blackhawks-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
+      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
+      "imageCheckedAt": "2026-12-19T15:51:41.794685+00:00"
     }
   ]
 }

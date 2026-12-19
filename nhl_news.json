@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:42:57.340324+00:00",
+  "updatedAt": "2026-12-19T04:59:04.996955+00:00",
   "articles": [
     {
       "title": "Blackhawks našli ztracenou tvář daleko od domova Chicago bez opor utnulo šestizápasovou sérii porážek, v Düsseldorfu zářil i gólman Commesso 18. pro 2026",
@@ -266,18 +266,29 @@
       "imageCheckedAt": "2026-12-16T21:20:38.749338+00:00"
     },
     {
-      "title": "Hawks top Senators in Global Series Germany opener Moore gets first multigoal NHL game for Chicago; Stutzle kept off score sheet in homecoming Dec 18, 2026",
-      "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026",
+      "title": "Benson's quick OT winner caps Sabres rally past Habs Forward scores at 13 seconds after Thompson ties it with one minute left in third Dec 19, 2026",
+      "url": "https://www.nhl.com/news/montreal-canadiens-buffalo-sabres-game-recap-december-18-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Blackhawks top Senators in opener of Global Series Germany",
-      "description": "Moore gets first multigoal NHL game for Chicago; Stutzle kept off score sheet in homecoming",
-      "publishedAt": "2026-12-18T22:56:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797627719/prd/hqdyda6mqsmmbqlxkkpw",
-      "imageCheckedAt": "2026-12-18T23:37:47.386308+00:00"
+      "headline": "Benson's quick OT winner completes Sabres comeback against Canadiens",
+      "publishedAt": "2026-12-19T03:32:06.320000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797651764/prd/qc6y7ns9oa7rdyosr6kg",
+      "description": "Forward scores at 13 seconds after Thompson ties it with one minute left in third",
+      "imageCheckedAt": "2026-12-19T04:59:04.434050+00:00"
     },
     {
-      "title": "Bettman 'thrilled' at NHL's reception in Germany Commissioner celebrates ‘growing this game on a world-wide basis’ at GQ x NHL event Dec 18, 2026",
+      "title": "Eriksson Ek breaks tie in 3rd, Wild edge Ducks Shabanov has three assists for Minnesota; Myatovic scores first NHL goal for Anaheim Dec 19, 2026",
+      "url": "https://www.nhl.com/news/anaheim-ducks-minnesota-wild-game-recap-december-18-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Eriksson Ek breaks tie in third period, Wild edge Ducks",
+      "publishedAt": "2026-12-19T04:08:02.758000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/gxpmi8lujedg1sktmmgz",
+      "description": "Shabanov has three assists for Minnesota; Myatovic scores first NHL goal for Anaheim",
+      "imageCheckedAt": "2026-12-19T04:59:04.441987+00:00"
+    },
+    {
+      "title": "Bettman 'thrilled' at NHL's reception in Germany Dec 18, 2026",
       "url": "https://www.nhl.com/news/gary-bettman-thrilled-at-reception-for-nhl-in-germany-for-global-series",
       "language": "en",
       "source": "NHL.com",
@@ -288,15 +299,37 @@
       "imageCheckedAt": "2026-12-18T19:42:40.925706+00:00"
     },
     {
-      "title": "Stutzle’s mom reads Sens Global Series lineup Dec 18, 2026",
-      "url": "https://www.nhl.com/news/topic/short-shifts/tim-stutzle-mom-reads-senators-lineup-global-series-germany",
+      "title": "Forsberg, Bourque help Predators pull away from Rangers Dec 19, 2026",
+      "url": "https://www.nhl.com/news/nashville-predators-new-york-rangers-game-recap-december-18-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Stutzle’s mother reads Senators starting lineup before Global Series Germany",
-      "description": "Forward’s mom fires up team in locker room",
-      "publishedAt": "2026-12-18T22:45:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/r1thnx7lyahtglrcxh4w",
-      "imageCheckedAt": "2026-12-18T23:37:47.520064+00:00"
+      "headline": "Forsberg, Bourque help Predators pull away from Rangers",
+      "publishedAt": "2026-12-19T04:35:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797648503/prd/miv1m2wbquhfzp6vjovu",
+      "description": "Each has goal, assist for Nashville, which has won three of four",
+      "imageCheckedAt": "2026-12-19T04:59:04.448667+00:00"
+    },
+    {
+      "title": "Barkey, Knuble each has career-high 3 points in Flyers win Dec 19, 2026",
+      "url": "https://www.nhl.com/news/detroit-red-wings-philadelphia-flyers-game-recap-december-18-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Barkey, Knuble each has career-high three points, Flyers top Red Wings",
+      "publishedAt": "2026-12-19T04:23:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rf2pknkt4yb5mepagrol",
+      "description": "Philadelphia sweeps four-game homestand; Compher, Kolesar each has goal, assist for Detroit",
+      "imageCheckedAt": "2026-12-19T04:59:04.456533+00:00"
+    },
+    {
+      "title": "Hawks top Senators in Global Series Germany opener Dec 18, 2026",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Blackhawks top Senators in opener of Global Series Germany",
+      "description": "Moore gets first multigoal NHL game for Chicago; Stutzle kept off score sheet in homecoming",
+      "publishedAt": "2026-12-18T22:56:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797627719/prd/hqdyda6mqsmmbqlxkkpw",
+      "imageCheckedAt": "2026-12-18T23:37:47.386308+00:00"
     },
     {
       "title": "Ovechkin plays role of Santa in local toy drive Dec 18, 2026",
@@ -304,9 +337,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Ovechkin plays role of Santa in local toy collection drive",
+      "description": "Capitals forward joins The Salvation Army for latest charity event",
       "publishedAt": "2026-12-18T22:13:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797631741/prd/jdf1cx0eluxfwixsckxj",
-      "description": "Capitals forward joins The Salvation Army for latest charity event",
       "imageCheckedAt": "2026-12-19T02:42:57.294745+00:00"
     },
     {
@@ -321,29 +354,29 @@
       "imageCheckedAt": "2026-12-18T19:42:40.902338+00:00"
     },
     {
-      "title": "Hutson staying focused for Caps despite Calder hype Dec 18, 2026",
-      "url": "https://www.nhl.com/news/cole-hutson-staying-focused-for-washington-capitals-despite-growing-calder-hype",
+      "title": "Global Series Germany blog: Alex Vlasic Dec 19, 2026",
+      "url": "https://www.nhl.com/news/topic/global-series/global-series-germany-blog-chicago-blackhawks-alex-vlasic-december-18-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Hutson staying focused for Capitals despite growing Calder hype",
-      "description": "20-year-old leads all NHL defensemen with 14 goals, continuing to develop overall game",
-      "publishedAt": "2026-12-18T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vymoufwsom303jkjzfai",
-      "imageCheckedAt": "2026-12-18T19:42:40.918995+00:00"
+      "headline": "Global Series Germany blog: Alex Vlasic",
+      "description": "Blackhawks defenseman discusses win against Senators in opening game",
+      "publishedAt": "2026-12-19T00:53:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797641440/prd/gikdwcmhji8lpd8gut92",
+      "imageCheckedAt": "2026-12-19T02:42:57.338348+00:00"
     },
     {
-      "title": "Schaefer, Stutzle 1st 2 named to All-Star Skills Dec 17, 2026",
-      "url": "https://www.nhl.com/news/matthew-schaefer-tim-stutzle-first-two-named-to-2027-nhl-all-star-skills",
+      "title": "Karlsson scores twice, lifts Penguins past Kraken in OT Dec 19, 2026",
+      "url": "https://www.nhl.com/news/seattle-kraken-pittsburgh-penguins-game-recap-december-18-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Schaefer, Stutzle first two players named to 2027 NHL All-Star Skills",
-      "description": "Winner among 12 participants to earn $1 million in updated format",
-      "publishedAt": "2026-12-17T23:19:18.118000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/osauvelualbrhlcq2kdn",
-      "imageCheckedAt": "2026-12-18T19:42:40.938129+00:00"
+      "headline": "Karlsson scores twice, lifts Penguins past Kraken in OT",
+      "publishedAt": "2026-12-19T04:05:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797649256/prd/yds2yijdafojcb4jfswx",
+      "description": "Defenseman ties game in third period, has assist; Eberle, Beniers each gets three points for Seattle",
+      "imageCheckedAt": "2026-12-19T04:59:04.426656+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for tonight Dec 18, 2026",
+      "title": "Projected lineups, starting goalies for today Dec 18, 2026",
       "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
@@ -352,72 +385,6 @@
       "publishedAt": "2026-12-07T21:30:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
-    },
-    {
-      "title": "Global Series Germany blog: Alex Vlasic Dec 19, 2026",
-      "url": "https://www.nhl.com/news/topic/global-series/global-series-germany-blog-chicago-blackhawks-alex-vlasic-december-18-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Global Series Germany blog: Alex Vlasic",
-      "publishedAt": "2026-12-19T00:53:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797641440/prd/gikdwcmhji8lpd8gut92",
-      "description": "Blackhawks defenseman discusses win against Senators in opening game",
-      "imageCheckedAt": "2026-12-19T02:42:57.338348+00:00"
-    },
-    {
-      "title": "Vejmelka stops 29, Mammoth slow down Hurricanes in shutout Dec 18, 2026",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Vejmelka stops 29, Mammoth slow down Hurricanes in shutout",
-      "description": "Cooley scores lone goal for Utah, which pushes point streak to five; Carolina had won five straight",
-      "publishedAt": "2026-12-18T06:26:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797569797/prd/aqage3cbmcylz7txhlah",
-      "imageCheckedAt": "2026-12-18T08:05:07.710396+00:00"
-    },
-    {
-      "title": "McDavid pushes point streak to 13, Oilers defeat Stars Dec 18, 2026",
-      "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "McDavid pushes point streak to 13, Oilers defeat Stars",
-      "description": "Forward has two goals, assist, Draisaitl has four points for Edmonton",
-      "publishedAt": "2026-12-18T05:19:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xrenhaepo4cyrw2ziic9",
-      "imageCheckedAt": "2026-12-18T08:05:07.572075+00:00"
-    },
-    {
-      "title": "Girgensons scores in OT, Lightning rally to defeat Flames Dec 18, 2026",
-      "url": "https://www.nhl.com/news/calgary-flames-tampa-bay-lightning-game-recap-december-17-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Girgensons scores in OT, Lightning rally to defeat Flames",
-      "description": "Forward scores at 3:38 after Cirelli ties game with 56 seconds left for Tampa Bay",
-      "publishedAt": "2026-12-18T05:03:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797562586/prd/r7fal3bswbtfsl10iv7p",
-      "imageCheckedAt": "2026-12-18T08:05:07.559098+00:00"
-    },
-    {
-      "title": "Devils bounce back with win against Maple Leafs Dec 18, 2026",
-      "url": "https://www.nhl.com/news/toronto-maple-leafs-new-jersey-devils-game-recap-december-17-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Devils bounce back with win against Maple Leafs",
-      "description": "Gritsyuk extends point streak to career-high seven games for New Jersey; Toronto has lost three straight games",
-      "publishedAt": "2026-12-18T04:48:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/a04ndgln8edhl67zpes7",
-      "imageCheckedAt": "2026-12-18T08:05:07.439377+00:00"
-    },
-    {
-      "title": "Postava makes 23 saves, Red Wings end Capitals’ five-game winning streak Dec 18, 2026",
-      "url": "https://www.nhl.com/news/detroit-red-wings-washington-capitals-game-recap-december-17-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Postava makes 23 saves, Red Wings end Capitals’ five-game winning streak",
-      "description": "Rookie goalie has won first three NHL starts for Detroit; Kyrou scores for Washington",
-      "publishedAt": "2026-12-18T04:16:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/y8rvmwsbox9bzups3dr6",
-      "imageCheckedAt": "2026-12-18T08:05:07.485307+00:00"
     },
     {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 18, 2026",
@@ -528,6 +495,39 @@
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
       "imageCheckedAt": "2026-12-18T23:44:10.307779+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
+      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
+      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
+      "imageCheckedAt": "2026-12-19T04:59:04.522992+00:00"
+    },
+    {
+      "title": "NHL EDGE: Stamkos reaches fastest skating speed of season Dec 09, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-leaders-for-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE: Stamkos reaches fastest skating speed of season",
+      "publishedAt": "2026-12-09T18:15:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796840379/prd/zwh7n2qxi1a107l66v3d",
+      "description": "Predators forward had 24.51-mph burst, averaging more than point per game at age 36",
+      "imageCheckedAt": "2026-12-19T04:59:04.995188+00:00"
+    },
+    {
+      "title": "NHL EDGE stats for 2026 NHL Global Series Germany Dec 18, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-global-series-germany-ottawa-senators-chicago-blackhawks-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
+      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
+      "imageCheckedAt": "2026-12-19T04:59:04.553984+00:00"
     }
   ]
 }

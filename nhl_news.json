@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:40:04.600214+00:00",
+  "updatedAt": "2026-12-19T10:41:56.345991+00:00",
   "articles": [
     {
       "title": "NABROUŠENÉ ŠAVLE",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Další výhra v prodloužení! Sabres mají rekord",
+      "description": "Buffalo smazalo dvougólové manko ve třetí části a v nastavení zdolalo Canadiens s Dobešem",
       "publishedAt": "2026-12-19T07:02:59.417000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/x5lbhzou2j1ls69yriit",
-      "description": "Buffalo smazalo dvougólové manko ve třetí části a v nastavení zdolalo Canadiens s Dobešem",
       "imageCheckedAt": "2026-12-19T08:40:03.876888+00:00"
     },
     {
@@ -29,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Odpověď dle učebnice. Predators odčinili debakl",
+      "description": "Nashville se dál drží na postupových příčkách, z ostudné prohry 2:8 se hned oklepal a vyloupil halu Rangers",
       "publishedAt": "2026-12-19T07:10:28.629000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/t3rm84hd3fo0lng0xjz0",
-      "description": "Nashville se dál drží na postupových příčkách, z ostudné prohry 2:8 se hned oklepal a vyloupil halu Rangers",
       "imageCheckedAt": "2026-12-19T08:40:04.129827+00:00"
     },
     {
@@ -348,9 +348,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "University of Utah to be perfect Winter Classic site, former NHLer Lewis says",
+      "description": "Veteran of outdoor games pumped for Mammoth-Avalanche at football stadium he knows well",
       "publishedAt": "2026-12-18T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zdajtz7f58ioyq9ufmjm",
-      "description": "Veteran of outdoor games pumped for Mammoth-Avalanche at football stadium he knows well",
       "imageCheckedAt": "2026-12-19T08:40:04.597520+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Barzal gives Islanders OT win against Golden Knights",
+      "description": "Forward scores at 2:41, Finley gets first NHL goal for New York",
       "publishedAt": "2026-12-19T06:59:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797659925/prd/sulhlpyyof6x1o32ahs5",
-      "description": "Forward scores at 2:41, Finley gets first NHL goal for New York",
       "imageCheckedAt": "2026-12-19T08:40:04.517382+00:00"
     },
     {
@@ -381,9 +381,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Hurricanes pull out OT win after Avalanche tie it in final seconds of third",
+      "description": "Gostisbehere ends it at 4:47 for Carolina; Colorado has lost four of five",
       "publishedAt": "2026-12-19T06:40:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797657287/prd/o3ud0cpr1krmwuj8uvs0",
-      "description": "Gostisbehere ends it at 4:47 for Carolina; Colorado has lost four of five",
       "imageCheckedAt": "2026-12-19T08:40:04.461722+00:00"
     },
     {

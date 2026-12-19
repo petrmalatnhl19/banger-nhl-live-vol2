@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:53:20.637654+00:00",
+  "updatedAt": "2026-12-19T19:46:22.776195+00:00",
   "articles": [
     {
       "title": "Gól při jubileu. Hertl zavzpomínal na kouče DeBoera Útočník Vegas odehrál pod zkušeným trenérem v San Jose necelých pět sezon, stali se z nich přátelé 19. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Gól při jubileu. Hertl zavzpomínal na kouče DeBoera",
+      "description": "Útočník Vegas odehrál pod zkušeným trenérem v San Jose necelých pět sezon, stali se z nich přátelé",
       "publishedAt": "2026-12-19T17:27:13.999000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797701092/prd/tuf4fjsquhygvhbb5j96",
-      "description": "Útočník Vegas odehrál pod zkušeným trenérem v San Jose necelých pět sezon, stali se z nich přátelé",
       "imageCheckedAt": "2026-12-19T18:53:20.120230+00:00"
     },
     {
@@ -18,13 +18,13 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Budeme lepší. Senators chtějí srovnat německý účet",
+      "description": "Spoluhráči z Ottawy se budou snažit, aby Stützle neodlétal s Düsseldorfu s prázdnou",
       "publishedAt": "2026-12-19T15:49:25.391000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/fpiwjxjkr2mhzpjawtcw",
-      "description": "Spoluhráči z Ottawy se budou snažit, aby Stützle neodlétal s Düsseldorfu s prázdnou",
       "imageCheckedAt": "2026-12-19T18:53:20.418801+00:00"
     },
     {
-      "title": "Chicago má jasno: Chceme dárek k Vánocům Blackhawks se s jednou výhrou v dvojutkání Global Series nechtějí spokojit. Musíme hrát jako v pátek, radí Kancerov 19. pro 2026",
+      "title": "Chicago má jasno: Chceme dárek k Vánocům 19. pro 2026",
       "url": "https://www.nhl.com/cs/news/chicago-pred-odvetou-global-series",
       "language": "cs",
       "source": "NHL.com",
@@ -66,17 +66,6 @@
       "publishedAt": "2026-12-18T21:21:48.088000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e9bl3ur5ziid6ezhht9l",
       "imageCheckedAt": "2026-12-18T23:37:47.183160+00:00"
-    },
-    {
-      "title": "Slafkovský: Vánoce si letos užiju sám 18. pro 2026",
-      "url": "https://www.nhl.com/cs/news/juraj-slafkovsky-v-blogu-v-prosinci-2026",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Slafkovský: Vánoce si letos užiju sám",
-      "description": "Slovenský útočník Canadiens v blogu o Larkinovi i o své hře: Jsem dieselový náklaďák",
-      "publishedAt": "2026-12-18T17:06:01.582000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/hh4bqtztyh2j372wnl7n",
-      "imageCheckedAt": "2026-12-18T19:42:40.785070+00:00"
     },
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -132,6 +121,17 @@
       "publishedAt": "2026-12-18T20:50:57.596000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/njrq4y8t6tcumqdiu2zm",
       "imageCheckedAt": "2026-12-18T23:37:47.009968+00:00"
+    },
+    {
+      "title": "Slafkovský: Vánoce si letos užiju sám 18. pro 2026",
+      "url": "https://www.nhl.com/cs/news/juraj-slafkovsky-v-blogu-v-prosinci-2026",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Slafkovský: Vánoce si letos užiju sám",
+      "description": "Slovenský útočník Canadiens v blogu o Larkinovi i o své hře: Jsem dieselový náklaďák",
+      "publishedAt": "2026-12-18T17:06:01.582000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/hh4bqtztyh2j372wnl7n",
+      "imageCheckedAt": "2026-12-18T19:42:40.785070+00:00"
     },
     {
       "title": "Nemec bojuje o Tým světa, kouč ho chválí 18. pro 2026",
@@ -266,14 +266,14 @@
       "imageCheckedAt": "2026-12-17T17:11:46.608568+00:00"
     },
     {
-      "title": "Status Report: Kaprizov could return for Wild tonight Matthew Tkachuk to return for Panthers; Vasilevskiy, Hagel out for Lightning Dec 19, 2026",
+      "title": "Status Report: Kaprizov could return for Wild tonight Matthew Tkachuk back for Panthers; Vasilevskiy, Hagel out for Lightning Dec 19, 2026",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-19-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL Status Report: Kaprizov activated by Wild, could return against Canadiens",
+      "description": "Matthew Tkachuk to return for Panthers; Vasilevskiy, Hagel out for Lightning",
       "publishedAt": "2026-12-19T18:03:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/m9h7yqmdw6e0ldfcdenx",
-      "description": "Matthew Tkachuk to return for Panthers; Vasilevskiy, Hagel out for Lightning",
       "imageCheckedAt": "2026-12-19T18:53:20.566687+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Byram out, Kane doubtful for Blackhawks for Global Series finale",
+      "description": "Defenseman has been out since Oct. 13, forward has missed past 10 games",
       "publishedAt": "2026-12-19T14:35:56.978000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797690922/prd/zwomluizv1ubq1of4fgr",
-      "description": "Defenseman has been out since Oct. 13, forward has missed past 10 games",
       "imageCheckedAt": "2026-12-19T18:53:20.578431+00:00"
     },
     {
@@ -293,21 +293,21 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Stutzle embracing spotlight in native Germany for Global Series",
+      "description": "Senators star has no issues with hectic schedule, growing game at home ‘means a lot to me’",
       "publishedAt": "2026-12-19T18:08:13.251000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797704054/prd/weckzsjnowvxqunshsy4",
-      "description": "Senators star has no issues with hectic schedule, growing game at home ‘means a lot to me’",
       "imageCheckedAt": "2026-12-19T18:53:20.540887+00:00"
     },
     {
-      "title": "Hutson staying focused for Caps despite Calder hype Dec 18, 2026",
-      "url": "https://www.nhl.com/news/cole-hutson-staying-focused-for-washington-capitals-despite-growing-calder-hype",
+      "title": "Kyrou set to face Blues for 1st time with Capitals Dec 19, 2026",
+      "url": "https://www.nhl.com/news/jordan-kyrou-set-to-face-st-louis-blues-for-first-time-since-trade-to-washington-capitals",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Hutson staying focused for Capitals despite growing Calder hype",
-      "publishedAt": "2026-12-18T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vymoufwsom303jkjzfai",
-      "description": "20-year-old leads all NHL defensemen with 14 goals, continuing to develop overall game",
-      "imageCheckedAt": "2026-12-19T18:53:20.555890+00:00"
+      "headline": "Kyrou set to face Blues for first time since trade to Capitals",
+      "publishedAt": "2026-12-19T19:12:07.137000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797707460/prd/w21gdinn3ck8ftgrd4it",
+      "description": "Forward played eight seasons for St. Louis, missed game last month with upper-body injury",
+      "imageCheckedAt": "2026-12-19T19:46:22.771720+00:00"
     },
     {
       "title": "Projected lineups, starting goalies for today Dec 19, 2026",
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Senators' Batherson, family, enjoying return to Germany for Global Series",
+      "description": "Defenseman's dad played professionally in country for eight seasons",
       "publishedAt": "2026-12-19T15:14:39.372000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797693142/prd/zhqdtap4u4gfurp3woax",
-      "description": "Defenseman's dad played professionally in country for eight seasons",
       "imageCheckedAt": "2026-12-19T18:53:20.604603+00:00"
     },
     {
@@ -337,9 +337,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "CHL notebook: Chovan, Novotny, Hamilton likely to star in WJC",
+      "description": "Kings, Canucks, Avalanche prospects ready to represent respective countries",
       "publishedAt": "2026-12-19T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797615462/prd/mlok2lzqxpvhzbtdr3pc",
-      "description": "Kings, Canucks, Avalanche prospects ready to represent respective countries",
       "imageCheckedAt": "2026-12-19T18:53:20.624017+00:00"
     },
     {
@@ -409,6 +409,28 @@
       "imageCheckedAt": "2026-12-19T04:59:04.456533+00:00"
     },
     {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 19, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 19, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
+    },
+    {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 19, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
@@ -429,28 +451,6 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 18, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 17, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "NHL EDGE stats behind Stenberg’s early impact with Sharks Dec 17, 2026",

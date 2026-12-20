@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:16:13.509267+00:00",
+  "updatedAt": "2026-12-20T20:39:37.197314+00:00",
   "articles": [
     {
       "title": "Tim a jeho tým. Stützle sklízí samou chválu Německý útočník zaujal tím, že cenu pro hráče zápasu předal spoluhráči. To je celý on, velebí ho Senators 20. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Tim a jeho tým. Stützle sklízí samou chválu",
+      "description": "Německý útočník zaujal tím, že cenu pro hráče zápasu předal spoluhráči. To je celý on, velebí ho Senators",
       "publishedAt": "2026-12-20T18:04:32.652000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/szuygvteaguvewokgtrc",
-      "description": "Německý útočník zaujal tím, že cenu pro hráče zápasu předal spoluhráči. To je celý on, velebí ho Senators",
       "imageCheckedAt": "2026-12-20T19:16:13.146528+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Global Series Germany blog: Thomas Chabot",
+      "description": "Senators captain discusses ‘amazing’ experience in Dusseldorf in final entry",
       "publishedAt": "2026-12-20T17:12:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797786702/prd/su9u6jli89kkzeevlv4q",
-      "description": "Senators captain discusses ‘amazing’ experience in Dusseldorf in final entry",
       "imageCheckedAt": "2026-12-20T19:16:13.503765+00:00"
     },
     {
@@ -337,21 +337,21 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Ovechkin, McKenna drafted 22 years apart, set to face each other for first time",
+      "description": "Capitals captain went No. 1 in 2004; Maple Leafs rookie turned 19 Sunday",
       "publishedAt": "2026-12-20T19:04:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797792956/prd/mkmhgu1ykcthi6vrh8w7",
-      "description": "Capitals captain went No. 1 in 2004; Maple Leafs rookie turned 19 Sunday",
       "imageCheckedAt": "2026-12-20T19:16:13.337905+00:00"
     },
     {
-      "title": "Celebrini, Stenberg push point streaks in Sharks win Dec 20, 2026",
-      "url": "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026",
+      "title": "Makar born to play outdoors, set for Winter Classic Dec 20, 2026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/cale-makar-born-to-play-outside-ready-to-lead-avalanche-at-winter-classic",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Celebrini, Stenberg push point streaks to 12 in Sharks win against Canucks",
-      "description": "Combine with Smith on game’s opening goal for San Jose, which was won 6 of 8",
-      "publishedAt": "2026-12-20T06:03:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qwzc0tok74zhkisv8j80",
-      "imageCheckedAt": "2026-12-20T06:27:06.063190+00:00"
+      "headline": "Makar born to play outside, ready to lead Avalanche vs. Mammoth at Winter Classic",
+      "publishedAt": "2026-12-20T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797622810/prd/ophnxu7kjt0ba8bcetg8",
+      "description": "Outdoor hockey integral part of superstar defenseman’s family for generations",
+      "imageCheckedAt": "2026-12-20T20:39:37.194294+00:00"
     },
     {
       "title": "Senators defeat Blackhawks, salvage split at Global Series Germany Dec 20, 2026",
@@ -363,6 +363,17 @@
       "publishedAt": "2026-12-20T16:04:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797780868/prd/okfuh5gf6parawps7flt",
       "imageCheckedAt": "2026-12-20T17:30:30.573187+00:00"
+    },
+    {
+      "title": "Celebrini, Stenberg push point streaks to 12, Sharks defeat Canucks Dec 20, 2026",
+      "url": "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Celebrini, Stenberg push point streaks to 12 in Sharks win against Canucks",
+      "description": "Combine with Smith on game’s opening goal for San Jose, which was won 6 of 8",
+      "publishedAt": "2026-12-20T06:03:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qwzc0tok74zhkisv8j80",
+      "imageCheckedAt": "2026-12-20T06:27:06.063190+00:00"
     },
     {
       "title": "Larkin scores in OT, Canadiens recover to defeat Wild Dec 20, 2026",
@@ -517,17 +528,6 @@
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
       "imageCheckedAt": "2026-12-18T23:44:10.307779+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "imageCheckedAt": "2026-12-20T06:27:06.578481+00:00"
     }
   ]
 }

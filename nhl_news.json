@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:35:35.651568+00:00",
+  "updatedAt": "2026-12-21T14:58:05.963420+00:00",
   "articles": [
     {
       "title": "Tim a jeho tým. Stützle sklízí samou chválu Německý útočník zaujal tím, že cenu pro hráče zápasu předal spoluhráči. To je celý on, velebí ho Senators 20. pro 2026",
@@ -18,10 +18,21 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Bruins: další porážka a hráčská porada",
+      "description": "Boston nestačil na Flyers, prohrál 1:4 a ocitl se v krizi, Pastrňák svolal interní schůzku bez trenérů",
       "publishedAt": "2026-12-21T07:20:18.789000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qwhluzpfhnebquf2hhg3",
-      "description": "Boston nestačil na Flyers, prohrál 1:4 a ocitl se v krizi, Pastrňák svolal interní schůzku bez trenérů",
       "imageCheckedAt": "2026-12-21T13:35:35.519880+00:00"
+    },
+    {
+      "title": "Monday Night Hockey: Toronto chce zmírnit pád proti Ovečkinovi Maple Leafs prohráli čtyřikrát za sebou, Washington po pěti výhrách na ledech soupeřů dvakrát klopýtl 20. pro 2026",
+      "url": "https://www.nhl.com/cs/news/toronto-a-washington-v-zapase-monday-night-hockey",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Monday Night Hockey: Toronto chce zmírnit pád proti Ovečkinovi",
+      "description": "Maple Leafs prohráli čtyřikrát za sebou, Washington po pěti výhrách na ledech soupeřů dvakrát klopýtl",
+      "publishedAt": "2026-12-20T14:41:18.476000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/kngng1nxmf7fg0f8qagu",
+      "imageCheckedAt": "2026-12-20T17:30:29.943274+00:00"
     },
     {
       "title": "Kulich nedohrál. Je potlučený, řekl kouč 21. pro 2026",
@@ -29,9 +40,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Kulich nedohrál. Je potlučený, řekl kouč",
+      "description": "Český útočník Buffala odstoupil ze zápasu ve třetí třetině, má potíže v dolní části těla",
       "publishedAt": "2026-12-21T09:01:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cjgjxtfmhnn2oqkz05zs",
-      "description": "Český útočník Buffala odstoupil ze zápasu ve třetí třetině, má potíže v dolní části těla",
       "imageCheckedAt": "2026-12-21T13:35:35.540343+00:00"
     },
     {
@@ -46,17 +57,6 @@
       "imageCheckedAt": "2026-12-20T17:30:29.627636+00:00"
     },
     {
-      "title": "Monday Night Hockey: Toronto chce zmírnit pád proti Ovečkinovi 20. pro 2026",
-      "url": "https://www.nhl.com/cs/news/toronto-a-washington-v-zapase-monday-night-hockey",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Monday Night Hockey: Toronto chce zmírnit pád proti Ovečkinovi",
-      "description": "Maple Leafs prohráli čtyřikrát za sebou, Washington po pěti výhrách na ledech soupeřů dvakrát klopýtl",
-      "publishedAt": "2026-12-20T14:41:18.476000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/kngng1nxmf7fg0f8qagu",
-      "imageCheckedAt": "2026-12-20T17:30:29.943274+00:00"
-    },
-    {
       "title": "Finský průkopník Niemi zemřel, bylo mu 43 let 20. pro 2026",
       "url": "https://www.nhl.com/cs/news/zemrel-antti-niemi",
       "language": "cs",
@@ -66,6 +66,17 @@
       "publishedAt": "2026-12-20T13:23:26.787000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cb4mfi6liptcnw3o4zmg",
       "imageCheckedAt": "2026-12-20T14:25:13.793077+00:00"
+    },
+    {
+      "title": "Milníky na dohled: Ovečkin je kousek od 1700 bodů 20. pro 2026",
+      "url": "https://www.nhl.com/cs/news/oveckin-miri-k-1700-bodum",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Milníky na dohled: Ovečkin je kousek od 1700 bodů",
+      "description": "Ruský útočník Washingtonu potřebuje ještě dva zápisy, Scheifele oslaví tisícovku a Stamkos má napodobit McDavida",
+      "publishedAt": "2026-12-20T14:49:44.530000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/enpq8rh7wempii3sghq7",
+      "imageCheckedAt": "2026-12-20T17:30:30.365798+00:00"
     },
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -106,21 +117,10 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Parádní comeback. MacKinnon dal dva góly",
+      "description": "Hvězdný útočník kvůli zranění vynechal 16 předchozích zápasů. Nebylo to nejlepší, hlavně že jsme vyhráli, řekl",
       "publishedAt": "2026-12-21T07:02:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vqde3xnptacfoxj6hoto",
-      "description": "Hvězdný útočník kvůli zranění vynechal 16 předchozích zápasů. Nebylo to nejlepší, hlavně že jsme vyhráli, řekl",
       "imageCheckedAt": "2026-12-21T13:35:35.503276+00:00"
-    },
-    {
-      "title": "Milníky na dohled: Ovečkin je kousek od 1700 bodů 20. pro 2026",
-      "url": "https://www.nhl.com/cs/news/oveckin-miri-k-1700-bodum",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Milníky na dohled: Ovečkin je kousek od 1700 bodů",
-      "description": "Ruský útočník Washingtonu potřebuje ještě dva zápisy, Scheifele oslaví tisícovku a Stamkos má napodobit McDavida",
-      "publishedAt": "2026-12-20T14:49:44.530000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/enpq8rh7wempii3sghq7",
-      "imageCheckedAt": "2026-12-20T17:30:30.365798+00:00"
     },
     {
       "title": "Útočník, dokonce dvougólový. Hedman zazářil v nové roli 20. pro 2026",
@@ -343,7 +343,7 @@
       "imageCheckedAt": "2026-12-20T20:39:37.194294+00:00"
     },
     {
-      "title": "Benson has 3 points, Sabres top Kings, win 5th straight Dec 21, 2026",
+      "title": "Benson helps Sabres top Kings for 5th straight win Dec 21, 2026",
       "url": "https://www.nhl.com/news/los-angeles-kings-buffalo-sabres-game-recap-december-20-2026",
       "language": "en",
       "source": "NHL.com",
@@ -387,7 +387,7 @@
       "imageCheckedAt": "2026-12-15T05:15:41.246804+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 20, 2026",
+      "title": "Projected lineups, starting goalies for today Dec 21, 2026",
       "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",

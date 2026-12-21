@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:23:34.820507+00:00",
+  "updatedAt": "2026-12-21T05:47:25.700477+00:00",
   "articles": [
     {
       "title": "Tim a jeho tým. Stützle sklízí samou chválu Německý útočník zaujal tím, že cenu pro hráče zápasu předal spoluhráči. To je celý on, velebí ho Senators 20. pro 2026",
@@ -271,9 +271,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Sorokin leaves Islanders OT win against Rangers with injury",
+      "description": "Makes 20 saves before exiting in third, Schaefer ends it at 1:47 with second goal",
       "publishedAt": "2026-12-21T04:43:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/pzxjncxs8noq1jdrks0u",
-      "description": "Makes 20 saves before exiting in third, Schaefer ends it at 1:47 with second goal",
       "imageCheckedAt": "2026-12-21T05:23:34.441394+00:00"
     },
     {
@@ -282,10 +282,21 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "McDavid pushes point streak to 15, Oilers hold off Ducks",
+      "description": "Forward, Draisaitl each has goal, assist for Edmonton, which has won 10 of 11",
       "publishedAt": "2026-12-21T04:26:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797822552/prd/ks3an75d1c6q5jd3kc95",
-      "description": "Forward, Draisaitl each has goal, assist for Edmonton, which has won 10 of 11",
       "imageCheckedAt": "2026-12-21T05:23:34.507523+00:00"
+    },
+    {
+      "title": "Predators rally past Devils with 2 goals in 3rd period Dec 21, 2026",
+      "url": "https://www.nhl.com/news/nashville-predators-new-jersey-devils-game-recap-december-20-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Predators rally past Devils with two goals in third period",
+      "description": "Nashville scores twice in 2:52, with Wright breaking tie; Meier gets two goals for New Jersey",
+      "publishedAt": "2026-12-21T04:15:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797822121/prd/e8ymahsuglj4heige1ba",
+      "imageCheckedAt": "2026-12-21T05:23:34.516994+00:00"
     },
     {
       "title": "Niemi dies at 43, goalie won Cup with Blackhawks Dec 20, 2026",
@@ -304,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Benn scores twice, propels Stars past Jets to end three-game skid",
+      "description": "Forward also has assist; Winnipeg had won four of five",
       "publishedAt": "2026-12-21T02:34:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797814494/prd/n28el6rkpd1v244ip8wt",
-      "description": "Forward also has assist; Winnipeg had won four of five",
       "imageCheckedAt": "2026-12-21T05:23:34.467902+00:00"
     },
     {
@@ -315,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Edvinsson scores first goal of season, helps Red Wings defeat Lightning",
+      "description": "Postava makes 22 saves for Detroit; Kucherov gets goal for Tampa Bay",
       "publishedAt": "2026-12-21T02:20:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rbgrwhnsxcjis2mwflxt",
-      "description": "Postava makes 22 saves for Detroit; Kucherov gets goal for Tampa Bay",
       "imageCheckedAt": "2026-12-21T05:23:34.591842+00:00"
     },
     {
@@ -337,9 +348,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Benson has three points, Sabres top Kings to win fifth straight",
+      "description": "Doan scores twice for Buffalo; George makes 26 saves in NHL debut for Los Angeles",
       "publishedAt": "2026-12-21T03:54:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797817702/prd/qamfhv389bue9whisizy",
-      "description": "Doan scores twice for Buffalo; George makes 26 saves in NHL debut for Los Angeles",
       "imageCheckedAt": "2026-12-21T05:23:34.431681+00:00"
     },
     {
@@ -354,36 +365,14 @@
       "imageCheckedAt": "2026-12-20T17:30:30.573187+00:00"
     },
     {
-      "title": "Global Series Germany blog: Thomas Chabot Dec 20, 2026",
-      "url": "https://www.nhl.com/news/global-series-germany-blog-thomas-chabot-december-20-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Global Series Germany blog: Thomas Chabot",
-      "publishedAt": "2026-12-20T17:12:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797786702/prd/su9u6jli89kkzeevlv4q",
-      "description": "Senators captain discusses ‘amazing’ experience in Dusseldorf in final entry",
-      "imageCheckedAt": "2026-12-21T05:23:34.625082+00:00"
-    },
-    {
-      "title": "Predators rally past Devils with two goals in third period Dec 21, 2026",
-      "url": "https://www.nhl.com/news/nashville-predators-new-jersey-devils-game-recap-december-20-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Predators rally past Devils with two goals in third period",
-      "publishedAt": "2026-12-21T04:15:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797822121/prd/e8ymahsuglj4heige1ba",
-      "description": "Nashville scores twice in 2:52, with Wright breaking tie; Meier gets two goals for New Jersey",
-      "imageCheckedAt": "2026-12-21T05:23:34.516994+00:00"
-    },
-    {
       "title": "MacKinnon scores twice in return, Avalanche rally past Kraken for OT win Dec 21, 2026",
       "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "MacKinnon scores twice in return, Avalanche rally past Kraken for OT win",
+      "description": "Forward ties it with 23 seconds left in third before Kadri ends it at 2:03",
       "publishedAt": "2026-12-21T04:02:14.986000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797825615/prd/l6ppzskkwseacjktm55b",
-      "description": "Forward ties it with 23 seconds left in third before Kadri ends it at 2:03",
       "imageCheckedAt": "2026-12-21T05:23:34.570128+00:00"
     },
     {
@@ -524,10 +513,21 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE: Stamkos reaches fastest skating speed of season",
+      "description": "Predators forward had 24.51-mph burst, averaging more than point per game at age 36",
       "publishedAt": "2026-12-09T18:15:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796840379/prd/zwh7n2qxi1a107l66v3d",
-      "description": "Predators forward had 24.51-mph burst, averaging more than point per game at age 36",
       "imageCheckedAt": "2026-12-21T05:23:34.817850+00:00"
+    },
+    {
+      "title": "NHL EDGE stats for 2026 NHL Global Series Germany Dec 18, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-global-series-germany-ottawa-senators-chicago-blackhawks-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
+      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
+      "imageCheckedAt": "2026-12-21T05:47:25.698422+00:00"
     }
   ]
 }

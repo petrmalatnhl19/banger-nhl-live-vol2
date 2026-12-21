@@ -1,15 +1,26 @@
 {
-  "updatedAt": "2026-12-21T21:49:45.175978+00:00",
+  "updatedAt": "2026-12-21T22:33:27.480035+00:00",
   "articles": [
+    {
+      "title": "V Mariových stopách. Crosby vede mladé Penguins jako kdysi Lemieux Současný kapitán Pittsburghu šéfuje partě jinochů, podobá se to dávné roli čísla 66 21. pro 2026",
+      "url": "https://www.nhl.com/cs/news/crosby-je-pro-mlade-penguins-lidr-jako-kdysi-lemieux",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "V Mariových stopách. Crosby vede mladé Penguins jako kdysi Lemieux",
+      "publishedAt": "2026-12-21T21:53:55.090000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tvhvsa3xxm1hlpj7g1da",
+      "description": "Současný kapitán Pittsburghu šéfuje partě jinochů, podobá se to dávné roli čísla 66",
+      "imageCheckedAt": "2026-12-21T22:33:27.076828+00:00"
+    },
     {
       "title": "Postava je v NHL první hvězdou týdne Český gólman měl fantastickou úspěšnost zákroků 97,4 procenta a průměr jen 0,67 gólu 21. pro 2026",
       "url": "https://www.nhl.com/cs/news/postava-byl-vyhlasen-prvni-hvezdou-tydne",
       "language": "cs",
       "source": "NHL.com",
       "headline": "Postava je v NHL první hvězdou týdne",
+      "description": "Český gólman měl fantastickou úspěšnost zákroků 97,4 procenta a průměr jen 0,67 gólu",
       "publishedAt": "2026-12-21T18:09:23.962000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/yg1fptlu9tfzm6yiilwl",
-      "description": "Český gólman měl fantastickou úspěšnost zákroků 97,4 procenta a průměr jen 0,67 gólu",
       "imageCheckedAt": "2026-12-21T21:49:44.355064+00:00"
     },
     {
@@ -18,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Česko před MS 20 sní o páté medaili v řadě",
+      "description": "Mladíci jsou pasováni za jednoho z favoritů. Tým potáhne Čihař, nejmladším je Michálek",
       "publishedAt": "2026-12-21T17:49:35.400000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/q4a34hatqnsmxi2r0x9s",
-      "description": "Mladíci jsou pasováni za jednoho z favoritů. Tým potáhne Čihař, nejmladším je Michálek",
       "imageCheckedAt": "2026-12-21T21:49:44.743894+00:00"
     },
     {
@@ -29,9 +40,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Halák se vrací k hokeji, podepsal ve Švédsku",
+      "description": "Slovenská brankářská legenda, která chytala 17 sezon v NHL, bude měsíc nastupovat za Skellefteu",
       "publishedAt": "2026-12-21T17:16:24.925000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cjyq39smu8nney1qgwyy",
-      "description": "Slovenská brankářská legenda, která chytala 17 sezon v NHL, bude měsíc nastupovat za Skellefteu",
       "imageCheckedAt": "2026-12-21T21:49:44.409202+00:00"
     },
     {
@@ -40,9 +51,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Stützleho domácí pohádka. Německo žilo NHL",
+      "description": "Global Series v Düsseldorfu nabídla dva rozdílné zápasy a hlavně emotivní návrat domů v podání ottawské hvězdy",
       "publishedAt": "2026-12-21T15:29:08.029000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/mpeexv7h2so1pspos670",
-      "description": "Global Series v Düsseldorfu nabídla dva rozdílné zápasy a hlavně emotivní návrat domů v podání ottawské hvězdy",
       "imageCheckedAt": "2026-12-21T21:49:44.416559+00:00"
     },
     {
@@ -51,9 +62,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Českou hvězdou týdne je Postava",
+      "description": "Nováček v detroitské brance odchytal tři zápasy s úspěšností 97,4 procenta. Mezi třemi hvězdami jsou tři gólmani",
       "publishedAt": "2026-12-21T15:05:37.998000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/m90k57hza3aizjqquyey",
-      "description": "Nováček v detroitské brance odchytal tři zápasy s úspěšností 97,4 procenta. Mezi třemi hvězdami jsou tři gólmani",
       "imageCheckedAt": "2026-12-21T21:49:44.712043+00:00"
     },
     {
@@ -255,40 +266,7 @@
       "imageCheckedAt": "2026-12-19T08:40:03.876888+00:00"
     },
     {
-      "title": "Blackhawks našli ztracenou tvář daleko od domova 18. pro 2026",
-      "url": "https://www.nhl.com/cs/news/chicago-se-v-nemecku-naslo",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Blackhawks našli ztracenou tvář daleko od domova",
-      "description": "Chicago bez opor utnulo šestizápasovou sérii porážek, v Düsseldorfu zářil i gólman Commesso",
-      "publishedAt": "2026-12-18T23:20:00.707000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tzmh0f2gaulof5bqmmcs",
-      "imageCheckedAt": "2026-12-18T23:37:47.193466+00:00"
-    },
-    {
-      "title": "Postava, Beniers, Dahlin named 3 Stars of Week Red Wings goalie, Kraken forward Beniers, Sabres defenseman Dahlin earn honors Dec 21, 2026",
-      "url": "https://www.nhl.com/news/postava-beniers-dahlin-named-nhl-3-stars-of-week-december-21-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Postava leads 3 Stars of the Week, had .974 save percentage in three games",
-      "publishedAt": "2026-12-21T18:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/kvknzvh5xgaghygt0dba",
-      "description": "Red Wings goalie, Kraken forward Beniers, Sabres defenseman Dahlin earn honors",
-      "imageCheckedAt": "2026-12-21T21:49:44.990675+00:00"
-    },
-    {
-      "title": "2027 NHL All-Star Fan Vote open on NHL.com, NHL App U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6 Dec 17, 2026",
-      "url": "https://www.nhl.com/news/2027-nhl-all-star-fan-vote-open-on-website-mobile-app",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "2027 NHL All-Star Fan Vote now open on NHL.com, NHL App",
-      "publishedAt": "2026-12-17T15:17:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797517839/prd/ciopbcqpw3y0becgovrq",
-      "description": "U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6",
-      "imageCheckedAt": "2026-12-21T21:49:45.077667+00:00"
-    },
-    {
-      "title": "Projected lineups, starting goalies for today Dec 21, 2026",
+      "title": "Projected lineups, starting goalies for tonight Latest line combinations, defense pairs, injury news from NHL.com writers Dec 21, 2026",
       "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
@@ -299,14 +277,58 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
+      "title": "2027 NHL All-Star Fan Vote open on NHL.com, NHL App U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6 Dec 17, 2026",
+      "url": "https://www.nhl.com/news/2027-nhl-all-star-fan-vote-open-on-website-mobile-app",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "2027 NHL All-Star Fan Vote now open on NHL.com, NHL App",
+      "description": "U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6",
+      "publishedAt": "2026-12-17T15:17:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797517839/prd/ciopbcqpw3y0becgovrq",
+      "imageCheckedAt": "2026-12-21T21:49:45.077667+00:00"
+    },
+    {
+      "title": "Barron signs 7-year, $31.5 million contract with Jets Dec 21, 2026",
+      "url": "https://www.nhl.com/news/morgan-barron-signs-seven-year-contract-with-winnipeg-jets",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Barron signs seven-year, $31.5 million contract with Jets",
+      "description": "Forward has 19 points, could have become unrestricted free agent after this season",
+      "publishedAt": "2026-12-21T18:26:12.327000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797874666/prd/gyb7xw7ahn8s5qtefrwp",
+      "imageCheckedAt": "2026-12-21T21:49:44.955412+00:00"
+    },
+    {
+      "title": "Status Report: Cooley expected back for Utah tonight Dec 21, 2026",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-21-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL Status Report: Cooley expected back for Mammoth against Canucks",
+      "description": "Vasilevskiy questionable for Lightning on Tuesday; Rantanen placed on injured reserve by Stars",
+      "publishedAt": "2026-12-21T16:35:17.334000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797870603/prd/yvqoxxl8ns35rfum5dlt",
+      "imageCheckedAt": "2026-12-21T21:49:44.967787+00:00"
+    },
+    {
+      "title": "Postava, Beniers, Dahlin named 3 Stars of Week Dec 21, 2026",
+      "url": "https://www.nhl.com/news/postava-beniers-dahlin-named-nhl-3-stars-of-week-december-21-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Postava leads 3 Stars of the Week, had .974 save percentage in three games",
+      "description": "Red Wings goalie, Kraken forward Beniers, Sabres defenseman Dahlin earn honors",
+      "publishedAt": "2026-12-21T18:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/kvknzvh5xgaghygt0dba",
+      "imageCheckedAt": "2026-12-21T21:49:44.990675+00:00"
+    },
+    {
       "title": "Mammoth goal song performers to play at Winter Classic Dec 21, 2026",
       "url": "https://www.nhl.com/news/utah-mammoth-goal-song-band-the-used-to-play-live-at-winter-classic",
       "language": "en",
       "source": "NHL.com",
       "headline": "Utah band, performers of Mammoth goal song, to play live at Winter Classic",
+      "description": "The Used preparing for 'pretty incredible' experience at Rice-Eccles Stadium on Dec. 31",
       "publishedAt": "2026-12-21T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797625380/prd/teig45gfjz4lp5k4qotw",
-      "description": "The Used preparing for 'pretty incredible' experience at Rice-Eccles Stadium on Dec. 31",
       "imageCheckedAt": "2026-12-21T21:49:45.096181+00:00"
     },
     {
@@ -321,47 +343,14 @@
       "imageCheckedAt": "2026-12-20T12:47:00.461960+00:00"
     },
     {
-      "title": "Status Report: Cooley expected back for Utah tonight Dec 21, 2026",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-21-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL Status Report: Cooley expected back for Mammoth against Canucks",
-      "publishedAt": "2026-12-21T16:35:17.334000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797870603/prd/yvqoxxl8ns35rfum5dlt",
-      "description": "Vasilevskiy questionable for Lightning on Tuesday; Rantanen placed on injured reserve by Stars",
-      "imageCheckedAt": "2026-12-21T21:49:44.967787+00:00"
-    },
-    {
-      "title": "Fantasy pickups: Flyers to add during winning streak Dec 21, 2026",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-waiver-wire-pickups-2026-2027-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 10 waiver wire pickups",
-      "description": "Tarasenko has instant chemistry on Rangers' top line; Hryckowian hidden gem from Stars",
-      "publishedAt": "2026-12-14T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797264828/prd/imfrt63pjqb8iv7ttyrx",
-      "imageCheckedAt": "2026-12-15T05:15:41.246804+00:00"
-    },
-    {
-      "title": "Barron signs 7-year, $31.5 million contract with Jets Dec 21, 2026",
-      "url": "https://www.nhl.com/news/morgan-barron-signs-seven-year-contract-with-winnipeg-jets",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Barron signs seven-year, $31.5 million contract with Jets",
-      "publishedAt": "2026-12-21T18:26:12.327000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797874666/prd/gyb7xw7ahn8s5qtefrwp",
-      "description": "Forward has 19 points, could have become unrestricted free agent after this season",
-      "imageCheckedAt": "2026-12-21T21:49:44.955412+00:00"
-    },
-    {
       "title": "NHL nationally televised games for this week Dec 21, 2026",
       "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-december-21-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL nationally televised games for week of Dec. 21",
+      "description": "Capitals-Maple Leafs on 'Monday Night Hockey' in Europe, Blues-Lightning among highlights",
       "publishedAt": "2026-12-21T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797791806/prd/pm4caaao66n08kiftcfq",
-      "description": "Capitals-Maple Leafs on 'Monday Night Hockey' in Europe, Blues-Lightning among highlights",
       "imageCheckedAt": "2026-12-21T21:49:44.970816+00:00"
     },
     {
@@ -370,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Thompson makes 24 saves, Capitals shut out Maple Leafs",
+      "description": "Desharnais has two assists; Toronto drops fifth in row",
       "publishedAt": "2026-12-21T21:43:16.108000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797888643/prd/zcttilgssxplfhbqfn2m",
-      "description": "Desharnais has two assists; Toronto drops fifth in row",
       "imageCheckedAt": "2026-12-21T21:49:45.173448+00:00"
     },
     {
@@ -431,15 +420,15 @@
       "imageCheckedAt": "2026-12-21T05:23:34.431681+00:00"
     },
     {
-      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 21, 2026",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
+      "title": "Fantasy hockey top 10 waiver wire pickups Dec 21, 2026",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-waiver-wire-pickups-2026-2027-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
-      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
-      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
+      "headline": "Fantasy hockey top 10 waiver wire pickups",
+      "description": "Tarasenko has instant chemistry on Rangers' top line; Hryckowian hidden gem from Stars",
+      "publishedAt": "2026-12-14T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797264828/prd/imfrt63pjqb8iv7ttyrx",
+      "imageCheckedAt": "2026-12-15T05:15:41.246804+00:00"
     },
     {
       "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 21, 2026",
@@ -462,6 +451,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
       "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 21, 2026",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
+      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
+      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
     },
     {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 21, 2026",
@@ -519,15 +519,15 @@
       "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     },
     {
-      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
+      "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
+      "headline": "Fantasy hockey keeper / dynasty rankings",
       "publishedAt": "2026-12-11T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "imageCheckedAt": "2026-12-20T23:26:36.446424+00:00"
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
+      "imageCheckedAt": "2026-12-21T22:33:27.478128+00:00"
     }
   ]
 }

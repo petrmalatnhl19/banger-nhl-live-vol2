@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:22:13.163279+00:00",
+  "updatedAt": "2026-12-22T11:26:06.886695+00:00",
   "articles": [
     {
       "title": "Stützleho domácí pohádka. Německo žilo NHL Global Series v Düsseldorfu nabídla dva rozdílné zápasy a hlavně emotivní návrat domů v podání ottawské hvězdy 21. pro 2026",
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Vánoční divočina. Blues ovládli přestřelku",
+      "description": "Na Floridě padlo 12 gólů, z toho šest v přesilovkách. Tohle si doma pod stromeček nedám, řekl domácí kouč Maurice",
       "publishedAt": "2026-12-22T06:08:32.102000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/i4i6p806qquhxvzaptq5",
-      "description": "Na Floridě padlo 12 gólů, z toho šest v přesilovkách. Tohle si doma pod stromeček nedám, řekl domácí kouč Maurice",
       "imageCheckedAt": "2026-12-22T10:22:12.970612+00:00"
     },
     {
@@ -106,9 +106,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Sladká odplata za finále. Vegas se opřelo o snový start",
+      "description": "Vegas v prvním střetu s Carolinou od červnového finále těžilo z bleskového startu, po deseti minutách vedlo o tři góly",
       "publishedAt": "2026-12-22T07:07:42.999000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tqvonvlwaiwqqnzfbtce",
-      "description": "Vegas v prvním střetu s Carolinou od červnového finále těžilo z bleskového startu, po deseti minutách vedlo o tři góly",
       "imageCheckedAt": "2026-12-22T10:22:13.001791+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Gauthier put in work to become elite goal-scorer for Ducks",
+      "description": "Forward on pace for 65 this season, began honing craft at Boston College",
       "publishedAt": "2026-12-22T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797884054/prd/avmfy0fok5jqyffp8ckz",
-      "description": "Forward on pace for 65 this season, began honing craft at Boston College",
       "imageCheckedAt": "2026-12-22T10:22:13.107290+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Merilainen makes 31 saves, Canucks top Mammoth",
+      "description": "Vancouver snaps three-game skid; Utah’s six-game point streak ends",
       "publishedAt": "2026-12-22T06:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797913787/prd/aeywodffrrdktxllghxx",
-      "description": "Vancouver snaps three-game skid; Utah’s six-game point streak ends",
       "imageCheckedAt": "2026-12-22T10:22:13.099923+00:00"
     },
     {
@@ -359,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "DuPont, Zhilkin among top 2027 NHL Draft prospects to watch at World Juniors",
+      "description": "Michigan defenseman projected No. 1 pick; several European players look to impress",
       "publishedAt": "2026-12-22T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/jhri2mvaj5wtwpzi44fi",
-      "description": "Michigan defenseman projected No. 1 pick; several European players look to impress",
       "imageCheckedAt": "2026-12-22T10:22:13.119082+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Golden Knights score three early, slow down Hurricanes",
+      "description": "Marner has two goals, Hill makes 34 saves for Vegas, which ends four-game skid",
       "publishedAt": "2026-12-22T06:54:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/fxmjkdifm1jqmibwf9id",
-      "description": "Marner has two goals, Hill makes 34 saves for Vegas, which ends four-game skid",
       "imageCheckedAt": "2026-12-22T10:22:13.093632+00:00"
     },
     {
@@ -420,15 +420,15 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 21, 2026",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
+      "title": "Fantasy hockey top 10 waiver wire pickups Dec 21, 2026",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-waiver-wire-pickups-2026-2027-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
-      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
-      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
+      "headline": "Fantasy hockey top 10 waiver wire pickups",
+      "description": "Tarasenko has instant chemistry on Rangers' top line; Hryckowian hidden gem from Stars",
+      "publishedAt": "2026-12-14T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797264828/prd/imfrt63pjqb8iv7ttyrx",
+      "imageCheckedAt": "2026-12-15T05:15:41.246804+00:00"
     },
     {
       "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 21, 2026",
@@ -442,17 +442,6 @@
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
     },
     {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 21, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
-    },
-    {
       "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 21, 2026",
       "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
       "language": "en",
@@ -464,15 +453,26 @@
       "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
-      "title": "Fantasy hockey top 10 waiver wire pickups Dec 21, 2026",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-waiver-wire-pickups-2026-2027-season",
+      "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 21, 2026",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 10 waiver wire pickups",
-      "description": "Tarasenko has instant chemistry on Rangers' top line; Hryckowian hidden gem from Stars",
-      "publishedAt": "2026-12-14T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797264828/prd/imfrt63pjqb8iv7ttyrx",
-      "imageCheckedAt": "2026-12-15T05:15:41.246804+00:00"
+      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
+      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
+      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 21, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
     },
     {
       "title": "NHL EDGE stats behind Stenberg’s early impact with Sharks Dec 20, 2026",
@@ -497,17 +497,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
-      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
-      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
-      "publishedAt": "2026-11-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
-      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
-    },
-    {
       "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
@@ -519,14 +508,25 @@
       "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
     },
     {
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
+      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
+    },
+    {
       "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
       "language": "en",
       "source": "NHL.com",
       "headline": "Fantasy hockey keeper / dynasty rankings",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
-      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
       "imageCheckedAt": "2026-12-22T10:22:13.161275+00:00"
     }
   ]

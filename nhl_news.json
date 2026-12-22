@@ -1,38 +1,27 @@
 {
-  "updatedAt": "2026-12-22T19:14:10.030728+00:00",
+  "updatedAt": "2026-12-22T22:24:35.792832+00:00",
   "articles": [
+    {
+      "title": "Věštírna MS 20: Zlato získají Češi, nebo USA Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/tipy-na-ms-junioru-2027",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Věštírna MS 20: Zlato získají Češi, nebo USA",
+      "publishedAt": "2026-12-22T22:02:12.185000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797976577/prd/p8tfo8kss521awgjy8ue",
+      "description": "Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci",
+      "imageCheckedAt": "2026-12-22T22:24:35.318674+00:00"
+    },
     {
       "title": "Kulich vynechá zápas proti Pittsburghu Český útočník má potíže v dolní části těla, ale podle trenéra Buffala nebude týmu chybět dlouho 22. pro 2026",
       "url": "https://www.nhl.com/cs/news/kulich-vynecha-zapas-proti-pittsburghu",
       "language": "cs",
       "source": "NHL.com",
       "headline": "Kulich vynechá zápas proti Pittsburghu",
+      "description": "Český útočník má potíže v dolní části těla, ale podle trenéra Buffala nebude týmu chybět dlouho",
       "publishedAt": "2026-12-22T19:05:06.800000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/wu81agow6dbcqwocgib5",
-      "description": "Český útočník má potíže v dolní části těla, ale podle trenéra Buffala nebude týmu chybět dlouho",
       "imageCheckedAt": "2026-12-22T19:14:09.860594+00:00"
-    },
-    {
-      "title": "Aho, Stenberg, Draisaitl. Fanoušci hlasují pro ně Průběžnému pořadí jednotlivých týmů pro Utkání hvězd dále vévodí Kanaďan Celebrini a Američan Smith 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/prubezne-vysledky-hlasovani-do-utkani-hvezd",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Aho, Stenberg, Draisaitl. Fanoušci hlasují pro ně",
-      "description": "Průběžnému pořadí jednotlivých týmů pro Utkání hvězd dále vévodí Kanaďan Celebrini a Američan Smith",
-      "publishedAt": "2026-12-22T17:17:23.754000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v1kkiwajrhgto2y7aebu",
-      "imageCheckedAt": "2026-12-22T17:36:50.826563+00:00"
-    },
-    {
-      "title": "Předvánoční inventura. Čeští gólmani patří k elitě AHL Výlet na farmu: Postava už prorazil nahoru, Hrabal, Patera i Rittich si o pozvánku do NHL říkají 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/predvanocni-souhrn-deni-v-ahl",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Předvánoční inventura. Čeští gólmani patří k elitě AHL",
-      "description": "Výlet na farmu: Postava už prorazil nahoru, Hrabal, Patera i Rittich si o pozvánku do NHL říkají",
-      "publishedAt": "2026-12-22T15:10:29.489000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxjlneqakpn7h82fzhmm",
-      "imageCheckedAt": "2026-12-22T17:36:50.799736+00:00"
     },
     {
       "title": "Program juniorského MS 2027 22. zář 2026",
@@ -46,6 +35,28 @@
       "imageCheckedAt": "2026-12-22T17:36:50.774817+00:00"
     },
     {
+      "title": "Aho, Stenberg, Draisaitl. Fanoušci hlasují pro ně 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/prubezne-vysledky-hlasovani-do-utkani-hvezd",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Aho, Stenberg, Draisaitl. Fanoušci hlasují pro ně",
+      "description": "Průběžnému pořadí jednotlivých týmů pro Utkání hvězd dále vévodí Kanaďan Celebrini a Američan Smith",
+      "publishedAt": "2026-12-22T17:17:23.754000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v1kkiwajrhgto2y7aebu",
+      "imageCheckedAt": "2026-12-22T17:36:50.826563+00:00"
+    },
+    {
+      "title": "Předvánoční inventura. Čeští gólmani patří k elitě AHL 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/predvanocni-souhrn-deni-v-ahl",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Předvánoční inventura. Čeští gólmani patří k elitě AHL",
+      "description": "Výlet na farmu: Postava už prorazil nahoru, Hrabal, Patera i Rittich si o pozvánku do NHL říkají",
+      "publishedAt": "2026-12-22T15:10:29.489000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxjlneqakpn7h82fzhmm",
+      "imageCheckedAt": "2026-12-22T17:36:50.799736+00:00"
+    },
+    {
       "title": "Statistiky před Vánoci: Spousta hattricků a dramat 22. pro 2026",
       "url": "https://www.nhl.com/cs/news/statisticke-zajimavosti-pred-vanocni-pauzou",
       "language": "cs",
@@ -55,28 +66,6 @@
       "publishedAt": "2026-12-22T16:33:37.026000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tplgwgz9r8qiscqwh41q",
       "imageCheckedAt": "2026-12-22T17:36:50.790823+00:00"
-    },
-    {
-      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
-      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
-      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
-      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
-    },
-    {
-      "title": "Stützleho domácí pohádka. Německo žilo NHL 21. pro 2026",
-      "url": "https://www.nhl.com/cs/news/co-nabidla-global-series-v-duesseldorfu",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Stützleho domácí pohádka. Německo žilo NHL",
-      "description": "Global Series v Düsseldorfu nabídla dva rozdílné zápasy a hlavně emotivní návrat domů v podání ottawské hvězdy",
-      "publishedAt": "2026-12-21T15:29:08.029000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/mpeexv7h2so1pspos670",
-      "imageCheckedAt": "2026-12-21T21:49:44.416559+00:00"
     },
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -110,6 +99,17 @@
       "publishedAt": "2026-12-03T17:00:08.095000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ydmwp0dajjmpzqyikim7",
       "imageCheckedAt": "2026-12-07T22:45:26.305443+00:00"
+    },
+    {
+      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
+      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
+      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
+      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
     },
     {
       "title": "Sladká odplata za finále. Vegas se opřelo o snový start 22. pro 2026",
@@ -176,6 +176,17 @@
       "publishedAt": "2026-12-21T17:16:24.925000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cjyq39smu8nney1qgwyy",
       "imageCheckedAt": "2026-12-21T21:49:44.409202+00:00"
+    },
+    {
+      "title": "Stützleho domácí pohádka. Německo žilo NHL 21. pro 2026",
+      "url": "https://www.nhl.com/cs/news/co-nabidla-global-series-v-duesseldorfu",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Stützleho domácí pohádka. Německo žilo NHL",
+      "description": "Global Series v Düsseldorfu nabídla dva rozdílné zápasy a hlavně emotivní návrat domů v podání ottawské hvězdy",
+      "publishedAt": "2026-12-21T15:29:08.029000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/mpeexv7h2so1pspos670",
+      "imageCheckedAt": "2026-12-21T21:49:44.416559+00:00"
     },
     {
       "title": "Českou hvězdou týdne je Postava 21. pro 2026",
@@ -255,17 +266,6 @@
       "imageCheckedAt": "2026-12-20T17:30:30.365798+00:00"
     },
     {
-      "title": "Monday Night Hockey: Toronto chce zmírnit pád proti Ovečkinovi 20. pro 2026",
-      "url": "https://www.nhl.com/cs/news/toronto-a-washington-v-zapase-monday-night-hockey",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Monday Night Hockey: Toronto chce zmírnit pád proti Ovečkinovi",
-      "description": "Maple Leafs prohráli čtyřikrát za sebou, Washington po pěti výhrách na ledech soupeřů dvakrát klopýtl",
-      "publishedAt": "2026-12-20T14:41:18.476000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/kngng1nxmf7fg0f8qagu",
-      "imageCheckedAt": "2026-12-20T17:30:29.943274+00:00"
-    },
-    {
       "title": "Sharks lead All-Star fan vote; Triple Tuesday today Celebrini, Stenberg, Smith showing strong as first Triple Tuesday arrives Dec 22, 2026",
       "url": "https://www.nhl.com/news/2027-nhl-all-star-fan-vote-sharks-celebrini-stenberg-smith-top-early-vote-getters",
       "language": "en",
@@ -341,17 +341,6 @@
       "publishedAt": "2026-12-22T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797770886/prd/ixmw1zz8p87agj3jc4rp",
       "imageCheckedAt": "2026-12-22T17:36:51.080188+00:00"
-    },
-    {
-      "title": "Kartye signs 4-year contract with Rangers Dec 22, 2026",
-      "url": "https://www.nhl.com/news/tye-kartye-signs-4-year-contract-with-new-york-rangers",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Kartye signs four-year, $18 million contract with Rangers",
-      "publishedAt": "2026-12-22T15:25:05.587000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797954782/prd/s3l5wtucyw5ricitbyuz",
-      "description": "Forward has 18 points, was claimed off waivers from Kraken last season",
-      "imageCheckedAt": "2026-12-22T19:14:10.027644+00:00"
     },
     {
       "title": "Projected lineups, starting goalies for tonight Dec 22, 2026",
@@ -453,6 +442,17 @@
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
     },
     {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 21, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
       "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 21, 2026",
       "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
       "language": "en",
@@ -473,17 +473,6 @@
       "publishedAt": "2026-12-14T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797264828/prd/imfrt63pjqb8iv7ttyrx",
       "imageCheckedAt": "2026-12-15T05:15:41.246804+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 21, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
     },
     {
       "title": "NHL EDGE stats behind Stenberg’s early impact with Sharks Dec 20, 2026",
@@ -508,6 +497,17 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
+      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
+    },
+    {
       "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
@@ -519,15 +519,15 @@
       "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
     },
     {
-      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
-      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
-      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
-      "publishedAt": "2026-11-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
-      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
+      "headline": "Fantasy hockey keeper / dynasty rankings",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
+      "imageCheckedAt": "2026-12-22T22:24:35.790454+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:25:09.509771+00:00",
+  "updatedAt": "2026-12-23T02:49:07.373419+00:00",
   "articles": [
     {
       "title": "Věštírna MS 20: Zlato získají Češi, nebo USA Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci 22. pro 2026",
@@ -288,7 +288,7 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "Status Report: Kreider returns for Canadiens Dec 22, 2026",
+      "title": "Status Report: Kreider returns for Canadiens Dec 23, 2026",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-22-2026",
       "language": "en",
       "source": "NHL.com",
@@ -304,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "U.S. goalies 'embrace pressure' heading into World Junior Championship",
+      "description": "Fetterolf, Knowling, Quinlan competing for starting role as Americans eye return to title",
       "publishedAt": "2026-12-22T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797620121/prd/egph3ukjgeahkkwmgkiy",
-      "description": "Fetterolf, Knowling, Quinlan competing for starting role as Americans eye return to title",
       "imageCheckedAt": "2026-12-23T00:25:09.071486+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Developing young players in NHL takes tact, patience, planning",
+      "description": "Bylsma says 18- and 19-year-olds can't be expected to excel without support, long-term strategy",
       "publishedAt": "2026-12-22T21:37:46.842000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/llvj2jznq5lgi3yy3ckb",
-      "description": "Bylsma says 18- and 19-year-olds can't be expected to excel without support, long-term strategy",
       "imageCheckedAt": "2026-12-23T00:25:09.507392+00:00"
     },
     {
@@ -359,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "DuPont, Zhilkin among top 2027 NHL Draft prospects to watch at World Juniors",
+      "description": "Michigan defenseman projected No. 1 pick; several European players look to impress",
       "publishedAt": "2026-12-22T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/jhri2mvaj5wtwpzi44fi",
-      "description": "Michigan defenseman projected No. 1 pick; several European players look to impress",
       "imageCheckedAt": "2026-12-23T00:25:09.000495+00:00"
     },
     {
@@ -519,15 +519,15 @@
       "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     },
     {
-      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
+      "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "headline": "Fantasy hockey keeper / dynasty rankings",
       "publishedAt": "2026-12-11T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
-      "imageCheckedAt": "2026-12-23T00:25:09.455926+00:00"
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
+      "imageCheckedAt": "2026-12-23T02:49:07.371635+00:00"
     }
   ]
 }

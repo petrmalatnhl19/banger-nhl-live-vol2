@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-23T09:12:06.816117+00:00",
+  "updatedAt": "2026-12-23T15:44:17.888511+00:00",
   "articles": [
     {
-      "title": "POSTAVIT TÝM NA NOHY",
+      "title": "Krize Bruins nekončí, zářil Schaefer Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod 23. pro 2026",
+      "url": "https://www.nhl.com/cs/news/bruins-se-dal-trapi",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Krize Bruins nekončí, zářil Schaefer",
+      "description": "Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod",
+      "publishedAt": "2026-12-23T07:30:22.045000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798009010/prd/o4ydpnamur52wwb6gubr",
+      "imageCheckedAt": "2026-12-23T09:12:06.747560+00:00"
+    },
+    {
+      "title": "Pohádka o Postavovi pokračuje, vychytal i Toronto Detroit vyhrál za posledních 12 zápasů jen čtyři, všechny s Čechem v brance. Chválí ho trenér i spoluhráči 23. pro 2026",
       "url": "https://www.nhl.com/cs/news/postava-prispel-k-dalsi-vyhre-detroitu",
       "language": "cs",
       "source": "NHL.com",
@@ -11,17 +22,6 @@
       "publishedAt": "2026-12-23T07:04:46.846000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/he10vmai60kwy5eq0vbe",
       "imageCheckedAt": "2026-12-23T07:09:42.546269+00:00"
-    },
-    {
-      "title": "Krize Bruins nekončí, zářil Schaefer Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod 23. pro 2026",
-      "url": "https://www.nhl.com/cs/news/bruins-se-dal-trapi",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Krize Bruins nekončí, zářil Schaefer",
-      "publishedAt": "2026-12-23T07:30:22.045000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798009010/prd/o4ydpnamur52wwb6gubr",
-      "description": "Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod",
-      "imageCheckedAt": "2026-12-23T09:12:06.747560+00:00"
     },
     {
       "title": "Program juniorského MS 2027 22. zář 2026",
@@ -344,14 +344,14 @@
     },
     {
       "title": "Blues top Bolts in shootout, sweep 4-game trip Dec 23, 2026",
-      "url": "https://www.nhl.com/news/topic/Hofer%20makes%2029%20saves,%20Suter%20scores%20for%20St.%20Louis/st-louis-blues-tampa-bay-lightning-game-recap-december-22-2026",
+      "url": "https://www.nhl.com/news/st-louis-blues-tampa-bay-lightning-game-recap-december-22-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "Blues get past Lightning in shootout, sweep four-game road trip",
-      "description": "Hofer makes 29 saves, Suter scores for St. Louis",
       "publishedAt": "2026-12-23T04:57:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797996727/prd/eemdk6qmlarmfknkipto",
-      "imageCheckedAt": "2026-12-23T07:09:42.938207+00:00"
+      "description": "Hofer makes 29 saves, Suter scores for St. Louis",
+      "imageCheckedAt": "2026-12-23T15:44:17.886901+00:00"
     },
     {
       "title": "National Hockey List: Top Winter Classic moments Dec 23, 2026",

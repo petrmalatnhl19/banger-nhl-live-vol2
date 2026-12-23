@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:09:44.194773+00:00",
+  "updatedAt": "2026-12-23T09:12:06.816117+00:00",
   "articles": [
     {
       "title": "POSTAVIT TÝM NA NOHY",
@@ -7,21 +7,21 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Pohádka o Postavovi pokračuje, vychytal i Toronto",
+      "description": "Detroit vyhrál za posledních 12 zápasů jen čtyři, všechny s Čechem v brance. Chválí ho trenér i spoluhráči",
       "publishedAt": "2026-12-23T07:04:46.846000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/he10vmai60kwy5eq0vbe",
-      "description": "Detroit vyhrál za posledních 12 zápasů jen čtyři, všechny s Čechem v brance. Chválí ho trenér i spoluhráči",
       "imageCheckedAt": "2026-12-23T07:09:42.546269+00:00"
     },
     {
-      "title": "Věštírna MS 20: Zlato získají Češi, nebo USA Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/tipy-na-ms-junioru-2027",
+      "title": "Krize Bruins nekončí, zářil Schaefer Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod 23. pro 2026",
+      "url": "https://www.nhl.com/cs/news/bruins-se-dal-trapi",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Věštírna MS 20: Zlato získají Češi, nebo USA",
-      "description": "Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci",
-      "publishedAt": "2026-12-22T22:02:12.185000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797976577/prd/p8tfo8kss521awgjy8ue",
-      "imageCheckedAt": "2026-12-22T22:24:35.318674+00:00"
+      "headline": "Krize Bruins nekončí, zářil Schaefer",
+      "publishedAt": "2026-12-23T07:30:22.045000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798009010/prd/o4ydpnamur52wwb6gubr",
+      "description": "Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod",
+      "imageCheckedAt": "2026-12-23T09:12:06.747560+00:00"
     },
     {
       "title": "Program juniorského MS 2027 22. zář 2026",
@@ -35,37 +35,26 @@
       "imageCheckedAt": "2026-12-22T17:36:50.774817+00:00"
     },
     {
-      "title": "Aho, Stenberg, Draisaitl. Fanoušci hlasují pro ně 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/prubezne-vysledky-hlasovani-do-utkani-hvezd",
+      "title": "Kulich vynechá zápas proti Pittsburghu 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/kulich-vynecha-zapas-proti-pittsburghu",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Aho, Stenberg, Draisaitl. Fanoušci hlasují pro ně",
-      "description": "Průběžnému pořadí jednotlivých týmů pro Utkání hvězd dále vévodí Kanaďan Celebrini a Američan Smith",
-      "publishedAt": "2026-12-22T17:17:23.754000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v1kkiwajrhgto2y7aebu",
-      "imageCheckedAt": "2026-12-22T17:36:50.826563+00:00"
+      "headline": "Kulich vynechá zápas proti Pittsburghu",
+      "description": "Český útočník má potíže v dolní části těla, ale podle trenéra Buffala nebude týmu chybět dlouho",
+      "publishedAt": "2026-12-22T19:05:06.800000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/wu81agow6dbcqwocgib5",
+      "imageCheckedAt": "2026-12-22T19:14:09.860594+00:00"
     },
     {
-      "title": "Předvánoční inventura. Čeští gólmani patří k elitě AHL 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/predvanocni-souhrn-deni-v-ahl",
+      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Předvánoční inventura. Čeští gólmani patří k elitě AHL",
-      "description": "Výlet na farmu: Postava už prorazil nahoru, Hrabal, Patera i Rittich si o pozvánku do NHL říkají",
-      "publishedAt": "2026-12-22T15:10:29.489000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxjlneqakpn7h82fzhmm",
-      "imageCheckedAt": "2026-12-22T17:36:50.799736+00:00"
-    },
-    {
-      "title": "Statistiky před Vánoci: Spousta hattricků a dramat 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/statisticke-zajimavosti-pred-vanocni-pauzou",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "tatistiky před Vánoci: Spousta hattricků a dramat",
-      "description": "Základní část NHL se blíží polovině a před sváteční pauzou nabízí pohled na zajímavosti ohledně zápasů i jednotlivců",
-      "publishedAt": "2026-12-22T16:33:37.026000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tplgwgz9r8qiscqwh41q",
-      "imageCheckedAt": "2026-12-22T17:36:50.790823+00:00"
+      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
+      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
+      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
+      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
     },
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -101,26 +90,48 @@
       "imageCheckedAt": "2026-12-07T22:45:26.305443+00:00"
     },
     {
-      "title": "Kulich vynechá zápas proti Pittsburghu 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/kulich-vynecha-zapas-proti-pittsburghu",
+      "title": "Věštírna MS 20: Zlato získají Češi, nebo USA 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/tipy-na-ms-junioru-2027",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Kulich vynechá zápas proti Pittsburghu",
-      "description": "Český útočník má potíže v dolní části těla, ale podle trenéra Buffala nebude týmu chybět dlouho",
-      "publishedAt": "2026-12-22T19:05:06.800000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/wu81agow6dbcqwocgib5",
-      "imageCheckedAt": "2026-12-22T19:14:09.860594+00:00"
+      "headline": "Věštírna MS 20: Zlato získají Češi, nebo USA",
+      "description": "Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci",
+      "publishedAt": "2026-12-22T22:02:12.185000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797976577/prd/p8tfo8kss521awgjy8ue",
+      "imageCheckedAt": "2026-12-22T22:24:35.318674+00:00"
     },
     {
-      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
+      "title": "Aho, Stenberg, Draisaitl. Fanoušci hlasují pro ně 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/prubezne-vysledky-hlasovani-do-utkani-hvezd",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
-      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
-      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
-      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
+      "headline": "Aho, Stenberg, Draisaitl. Fanoušci hlasují pro ně",
+      "description": "Průběžnému pořadí jednotlivých týmů pro Utkání hvězd dále vévodí Kanaďan Celebrini a Američan Smith",
+      "publishedAt": "2026-12-22T17:17:23.754000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/v1kkiwajrhgto2y7aebu",
+      "imageCheckedAt": "2026-12-22T17:36:50.826563+00:00"
+    },
+    {
+      "title": "Statistiky před Vánoci: Spousta hattricků a dramat 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/statisticke-zajimavosti-pred-vanocni-pauzou",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "tatistiky před Vánoci: Spousta hattricků a dramat",
+      "description": "Základní část NHL se blíží polovině a před sváteční pauzou nabízí pohled na zajímavosti ohledně zápasů i jednotlivců",
+      "publishedAt": "2026-12-22T16:33:37.026000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tplgwgz9r8qiscqwh41q",
+      "imageCheckedAt": "2026-12-22T17:36:50.790823+00:00"
+    },
+    {
+      "title": "Předvánoční inventura. Čeští gólmani patří k elitě AHL 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/predvanocni-souhrn-deni-v-ahl",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Předvánoční inventura. Čeští gólmani patří k elitě AHL",
+      "description": "Výlet na farmu: Postava už prorazil nahoru, Hrabal, Patera i Rittich si o pozvánku do NHL říkají",
+      "publishedAt": "2026-12-22T15:10:29.489000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxjlneqakpn7h82fzhmm",
+      "imageCheckedAt": "2026-12-22T17:36:50.799736+00:00"
     },
     {
       "title": "Sladká odplata za finále. Vegas se opřelo o snový start 22. pro 2026",
@@ -255,25 +266,14 @@
       "imageCheckedAt": "2026-12-20T19:16:13.146528+00:00"
     },
     {
-      "title": "Pomsta Senators. Batherson si podmanil Německo 20. pro 2026",
-      "url": "https://www.nhl.com/cs/news/batherson-tremi-goly-reziroval-odplatu-ottawy",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Pomsta Senators. Batherson si podmanil Německo",
-      "description": "Zkušený útočník rozleptal defenzivu Chicaga dvěma góly a asistencí, Ottawa se s Düsseldorfem rozloučila výhrou",
-      "publishedAt": "2026-12-20T16:25:04.639000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/erukvofvxkzyhucagmdq",
-      "imageCheckedAt": "2026-12-20T17:30:29.627636+00:00"
-    },
-    {
       "title": "Kempe has hat trick, Kings score 9 goals against Wild Laferriere, Panarin each tallies four points for Los Angeles; Minnesota has four-game point streak end Dec 23, 2026",
       "url": "https://www.nhl.com/news/los-angeles-kings-minnesota-wild-game-recap-december-22-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "Kempe has hat trick, Kings score season-high nine goals against Wild",
+      "description": "Laferriere, Panarin each tallies four points for Los Angeles; Minnesota has four-game point streak end",
       "publishedAt": "2026-12-23T05:41:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/e2bjmnwucltzsgigcuza",
-      "description": "Laferriere, Panarin each tallies four points for Los Angeles; Minnesota has four-game point streak end",
       "imageCheckedAt": "2026-12-23T07:09:42.889114+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Zibanejad goal helps Rangers edge Devils, end three-game skid",
+      "description": "Gets 700th point with New York; Jack Hughes scores for New Jersey",
       "publishedAt": "2026-12-23T04:27:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xfztufptgikprl9x9s8r",
-      "description": "Gets 700th point with New York; Jack Hughes scores for New Jersey",
       "imageCheckedAt": "2026-12-23T07:09:42.902234+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Coyle scores in OT, Blue Jackets top Canadiens for fourth straight win",
+      "description": "Forward ends it at 2:11 for Columbus, which has gone past regulation throughout streak",
       "publishedAt": "2026-12-23T04:29:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797995456/prd/e17gxrrqf0voholiaqiv",
-      "description": "Forward ends it at 2:11 for Columbus, which has gone past regulation throughout streak",
       "imageCheckedAt": "2026-12-23T07:09:42.798319+00:00"
     },
     {
@@ -304,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Benson breaks third-period tie, Sabres defeat Penguins to win sixth straight",
+      "description": "Dahlin extends point streak to seven games, Ellis makes 30 saves for Buffalo",
       "publishedAt": "2026-12-23T04:23:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797995434/prd/dfgpsebzlwews5mnnkin",
-      "description": "Dahlin extends point streak to seven games, Ellis makes 30 saves for Buffalo",
       "imageCheckedAt": "2026-12-23T07:09:42.869295+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Red Wings hold off skidding Maple Leafs, get fourth win in past five",
+      "description": "Dach, DeBrincat, Raymond each has goal, assist for Detroit; Toronto drops sixth in row",
       "publishedAt": "2026-12-23T04:17:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797993542/prd/pdttudt5nobfrck93vdr",
-      "description": "Dach, DeBrincat, Raymond each has goal, assist for Detroit; Toronto drops sixth in row",
       "imageCheckedAt": "2026-12-23T07:09:42.731971+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Scheifele scores only goal in shootout in 1,000th NHL game, Jets top Predators",
+      "description": "Skinner makes 29 saves for Winnipeg; Saros stops 37 for Nashville",
       "publishedAt": "2026-12-23T06:05:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dzbcoeyh77ccvaqmm0si",
-      "description": "Skinner makes 29 saves for Winnipeg; Saros stops 37 for Nashville",
       "imageCheckedAt": "2026-12-23T07:09:42.810540+00:00"
     },
     {
@@ -337,9 +337,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Johnston scores again, has assist to help Stars cruise past Flames",
+      "description": "Robertson gets goal before leaving with lower-body injury; Calgary drops fifth straight",
       "publishedAt": "2026-12-23T05:45:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797997589/prd/pqyvzrp7kzjxm6vubbg6",
-      "description": "Robertson gets goal before leaving with lower-body injury; Calgary drops fifth straight",
       "imageCheckedAt": "2026-12-23T07:09:42.827941+00:00"
     },
     {
@@ -348,9 +348,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Blues get past Lightning in shootout, sweep four-game road trip",
+      "description": "Hofer makes 29 saves, Suter scores for St. Louis",
       "publishedAt": "2026-12-23T04:57:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797996727/prd/eemdk6qmlarmfknkipto",
-      "description": "Hofer makes 29 saves, Suter scores for St. Louis",
       "imageCheckedAt": "2026-12-23T07:09:42.938207+00:00"
     },
     {
@@ -359,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Top Winter Classic moments, performances according to Dan Rosen",
+      "description": "National Hockey List includes Crosby's shootout goal, Lundqvist's penalty shot save",
       "publishedAt": "2026-12-23T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797973427/prd/on9qt3o9cv3zvjxi2lzn",
-      "description": "National Hockey List includes Crosby's shootout goal, Lundqvist's penalty shot save",
       "imageCheckedAt": "2026-12-23T07:09:44.191303+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Celebrini point streak hits 13, Sharks rally past Kraken for fifth win in row",
+      "description": "Captain gets goal, assist, Sherwood scores twice for San Jose",
       "publishedAt": "2026-12-23T06:36:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798003104/prd/ka8sje8gjkgqywutoyie",
-      "description": "Captain gets goal, assist, Sherwood scores twice for San Jose",
       "imageCheckedAt": "2026-12-23T07:09:42.930325+00:00"
     },
     {
@@ -381,9 +381,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Gauthier scores twice, Ducks edge Golden Knights",
+      "description": "Anaheim forward one off NHL lead with 31 goals; Vegas has lost five of six",
       "publishedAt": "2026-12-23T06:31:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798003322/prd/d5uoltcfnzqh5fgiumqq",
-      "description": "Anaheim forward one off NHL lead with 31 goals; Vegas has lost five of six",
       "imageCheckedAt": "2026-12-23T07:09:43.023436+00:00"
     },
     {
@@ -513,9 +513,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
       "imageCheckedAt": "2026-12-23T07:09:43.593817+00:00"
     },
     {
@@ -524,9 +524,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE: Stamkos reaches fastest skating speed of season",
+      "description": "Predators forward had 24.51-mph burst, averaging more than point per game at age 36",
       "publishedAt": "2026-12-09T18:15:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796840379/prd/zwh7n2qxi1a107l66v3d",
-      "description": "Predators forward had 24.51-mph burst, averaging more than point per game at age 36",
       "imageCheckedAt": "2026-12-23T07:09:43.582071+00:00"
     }
   ]

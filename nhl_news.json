@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-24T10:09:31.383114+00:00",
+  "updatedAt": "2026-12-24T16:33:47.132956+00:00",
   "articles": [
+    {
+      "title": "Brusle pod stromečkem. Vánoce v Evropě přejí hokeji Evropský led: Ve Finsku mají volno, ale vracejí se na Štěpána stejně jako v Česku a ve Švédsku. Davos hostí Spengler Cup 24. pro 2026",
+      "url": "https://www.nhl.com/cs/news/vanoce-na-evropskych-stadionech",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Brusle pod stromečkem. Vánoce v Evropě přejí hokeji",
+      "publishedAt": "2026-12-24T13:45:17.416000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rxhsjyhqvgzxbfmmrfkt",
+      "description": "Evropský led: Ve Finsku mají volno, ale vracejí se na Štěpána stejně jako v Česku a ve Švédsku. Davos hostí Spengler Cup",
+      "imageCheckedAt": "2026-12-24T16:33:47.075494+00:00"
+    },
+    {
+      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
+      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
+      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
+      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
+    },
     {
       "title": "Vejmelka našel formu. Winter Classic je obrovská motivace, říká Český gólman funguje v Utahu i jako mentor pro nováčka Cossu. Starší mají předávat know how, uvedl 23. pro 2026",
       "url": "https://www.nhl.com/cs/news/karel-vejmelka-se-tesi-na-winter-classic",
@@ -24,17 +46,6 @@
       "imageCheckedAt": "2026-12-23T21:16:15.482264+00:00"
     },
     {
-      "title": "Pohádka o Postavovi pokračuje, vychytal i Toronto Detroit vyhrál za posledních 12 zápasů jen čtyři, všechny s Čechem v brance. Chválí ho trenér i spoluhráči 23. pro 2026",
-      "url": "https://www.nhl.com/cs/news/postava-prispel-k-dalsi-vyhre-detroitu",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Pohádka o Postavovi pokračuje, vychytal i Toronto",
-      "description": "Detroit vyhrál za posledních 12 zápasů jen čtyři, všechny s Čechem v brance. Chválí ho trenér i spoluhráči",
-      "publishedAt": "2026-12-23T07:04:46.846000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/he10vmai60kwy5eq0vbe",
-      "imageCheckedAt": "2026-12-23T07:09:42.546269+00:00"
-    },
-    {
       "title": "Program juniorského MS 2027 22. zář 2026",
       "url": "https://www.nhl.com/cs/news/program-juniorskeho-mistrovstvi-sveta-2027",
       "language": "cs",
@@ -44,17 +55,6 @@
       "publishedAt": "2026-09-22T19:21:13.949000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782784099/prd/fnsqtke5lekpp5m43eu8",
       "imageCheckedAt": "2026-12-22T17:36:50.774817+00:00"
-    },
-    {
-      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
-      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
-      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
-      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
     },
     {
       "title": "Věštírna MS 20: Zlato získají Češi, nebo USA 22. pro 2026",
@@ -68,15 +68,15 @@
       "imageCheckedAt": "2026-12-22T22:24:35.318674+00:00"
     },
     {
-      "title": "Krize Bruins nekončí, zářil Schaefer 23. pro 2026",
-      "url": "https://www.nhl.com/cs/news/bruins-se-dal-trapi",
+      "title": "Pohádka o Postavovi pokračuje, vychytal i Toronto 23. pro 2026",
+      "url": "https://www.nhl.com/cs/news/postava-prispel-k-dalsi-vyhre-detroitu",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Krize Bruins nekončí, zářil Schaefer",
-      "description": "Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod",
-      "publishedAt": "2026-12-23T07:30:22.045000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798009010/prd/o4ydpnamur52wwb6gubr",
-      "imageCheckedAt": "2026-12-23T09:12:06.747560+00:00"
+      "headline": "Pohádka o Postavovi pokračuje, vychytal i Toronto",
+      "description": "Detroit vyhrál za posledních 12 zápasů jen čtyři, všechny s Čechem v brance. Chválí ho trenér i spoluhráči",
+      "publishedAt": "2026-12-23T07:04:46.846000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/he10vmai60kwy5eq0vbe",
+      "imageCheckedAt": "2026-12-23T07:09:42.546269+00:00"
     },
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -110,6 +110,17 @@
       "publishedAt": "2026-12-03T17:00:08.095000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ydmwp0dajjmpzqyikim7",
       "imageCheckedAt": "2026-12-07T22:45:26.305443+00:00"
+    },
+    {
+      "title": "Krize Bruins nekončí, zářil Schaefer 23. pro 2026",
+      "url": "https://www.nhl.com/cs/news/bruins-se-dal-trapi",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Krize Bruins nekončí, zářil Schaefer",
+      "description": "Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod",
+      "publishedAt": "2026-12-23T07:30:22.045000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798009010/prd/o4ydpnamur52wwb6gubr",
+      "imageCheckedAt": "2026-12-23T09:12:06.747560+00:00"
     },
     {
       "title": "Kulich vynechá zápas proti Pittsburghu 22. pro 2026",
@@ -253,17 +264,6 @@
       "publishedAt": "2026-12-21T09:01:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cjgjxtfmhnn2oqkz05zs",
       "imageCheckedAt": "2026-12-21T13:35:35.540343+00:00"
-    },
-    {
-      "title": "Bruins: další porážka a hráčská porada 21. pro 2026",
-      "url": "https://www.nhl.com/cs/news/boston-opet-prohral-x0509",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Bruins: další porážka a hráčská porada",
-      "description": "Boston nestačil na Flyers, prohrál 1:4 a ocitl se v krizi, Pastrňák svolal interní schůzku bez trenérů",
-      "publishedAt": "2026-12-21T07:20:18.789000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qwhluzpfhnebquf2hhg3",
-      "imageCheckedAt": "2026-12-21T13:35:35.519880+00:00"
     },
     {
       "title": "⭐ All-Star fan vote open on NHL.com, NHL app U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6 Dec 17, 2026",

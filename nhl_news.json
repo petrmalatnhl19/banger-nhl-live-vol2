@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-23T21:37:29.066362+00:00",
+  "updatedAt": "2026-12-24T01:58:06.964307+00:00",
   "articles": [
-    {
-      "title": "Hokejová pošta: Kdo je nejlepší gólman NHL? Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Postavy až po slovenské drsňáky 23. pro 2026",
-      "url": "https://www.nhl.com/cs/news/hokejova-posta-o-postavovi-i-seattlu",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Hokejová pošta: Kdo je nejlepší gólman NHL?",
-      "description": "Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Postavy až po slovenské drsňáky",
-      "publishedAt": "2026-12-23T18:12:57.164000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/pigkyescts7rv7pwdeat",
-      "imageCheckedAt": "2026-12-23T21:16:15.482264+00:00"
-    },
     {
       "title": "Vejmelka našel formu. Winter Classic je obrovská motivace, říká Český gólman funguje v Utahu i jako mentor pro nováčka Cossu. Starší mají předávat know how, uvedl 23. pro 2026",
       "url": "https://www.nhl.com/cs/news/karel-vejmelka-se-tesi-na-winter-classic",
@@ -24,18 +13,18 @@
       "imageCheckedAt": "2026-12-23T16:41:27.046609+00:00"
     },
     {
-      "title": "Krize Bruins nekončí, zářil Schaefer Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod 23. pro 2026",
-      "url": "https://www.nhl.com/cs/news/bruins-se-dal-trapi",
+      "title": "Hokejová pošta: Kdo je nejlepší gólman NHL? Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Postavy až po slovenské drsňáky 23. pro 2026",
+      "url": "https://www.nhl.com/cs/news/hokejova-posta-o-postavovi-i-seattlu",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Krize Bruins nekončí, zářil Schaefer",
-      "description": "Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod",
-      "publishedAt": "2026-12-23T07:30:22.045000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798009010/prd/o4ydpnamur52wwb6gubr",
-      "imageCheckedAt": "2026-12-23T09:12:06.747560+00:00"
+      "headline": "Hokejová pošta: Kdo je nejlepší gólman NHL?",
+      "description": "Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Postavy až po slovenské drsňáky",
+      "publishedAt": "2026-12-23T18:12:57.164000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/pigkyescts7rv7pwdeat",
+      "imageCheckedAt": "2026-12-23T21:16:15.482264+00:00"
     },
     {
-      "title": "Pohádka o Postavovi pokračuje, vychytal i Toronto 23. pro 2026",
+      "title": "Pohádka o Postavovi pokračuje, vychytal i Toronto Detroit vyhrál za posledních 12 zápasů jen čtyři, všechny s Čechem v brance. Chválí ho trenér i spoluhráči 23. pro 2026",
       "url": "https://www.nhl.com/cs/news/postava-prispel-k-dalsi-vyhre-detroitu",
       "language": "cs",
       "source": "NHL.com",
@@ -57,15 +46,37 @@
       "imageCheckedAt": "2026-12-22T17:36:50.774817+00:00"
     },
     {
-      "title": "Kulich vynechá zápas proti Pittsburghu 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/kulich-vynecha-zapas-proti-pittsburghu",
+      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Kulich vynechá zápas proti Pittsburghu",
-      "description": "Český útočník má potíže v dolní části těla, ale podle trenéra Buffala nebude týmu chybět dlouho",
-      "publishedAt": "2026-12-22T19:05:06.800000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/wu81agow6dbcqwocgib5",
-      "imageCheckedAt": "2026-12-22T19:14:09.860594+00:00"
+      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
+      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
+      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
+      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
+    },
+    {
+      "title": "Věštírna MS 20: Zlato získají Češi, nebo USA 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/tipy-na-ms-junioru-2027",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Věštírna MS 20: Zlato získají Češi, nebo USA",
+      "description": "Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci",
+      "publishedAt": "2026-12-22T22:02:12.185000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797976577/prd/p8tfo8kss521awgjy8ue",
+      "imageCheckedAt": "2026-12-22T22:24:35.318674+00:00"
+    },
+    {
+      "title": "Krize Bruins nekončí, zářil Schaefer 23. pro 2026",
+      "url": "https://www.nhl.com/cs/news/bruins-se-dal-trapi",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Krize Bruins nekončí, zářil Schaefer",
+      "description": "Boston prohrál počtvrté v řadě, nestačil na Islanders. Doplatil na hrubě nepovedený úvod",
+      "publishedAt": "2026-12-23T07:30:22.045000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798009010/prd/o4ydpnamur52wwb6gubr",
+      "imageCheckedAt": "2026-12-23T09:12:06.747560+00:00"
     },
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -101,15 +112,15 @@
       "imageCheckedAt": "2026-12-07T22:45:26.305443+00:00"
     },
     {
-      "title": "Věštírna MS 20: Zlato získají Češi, nebo USA 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/tipy-na-ms-junioru-2027",
+      "title": "Kulich vynechá zápas proti Pittsburghu 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/kulich-vynecha-zapas-proti-pittsburghu",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Věštírna MS 20: Zlato získají Češi, nebo USA",
-      "description": "Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci",
-      "publishedAt": "2026-12-22T22:02:12.185000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797976577/prd/p8tfo8kss521awgjy8ue",
-      "imageCheckedAt": "2026-12-22T22:24:35.318674+00:00"
+      "headline": "Kulich vynechá zápas proti Pittsburghu",
+      "description": "Český útočník má potíže v dolní části těla, ale podle trenéra Buffala nebude týmu chybět dlouho",
+      "publishedAt": "2026-12-22T19:05:06.800000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/wu81agow6dbcqwocgib5",
+      "imageCheckedAt": "2026-12-22T19:14:09.860594+00:00"
     },
     {
       "title": "Aho, Stenberg, Draisaitl. Fanoušci hlasují pro ně 22. pro 2026",
@@ -143,17 +154,6 @@
       "publishedAt": "2026-12-22T15:10:29.489000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sxjlneqakpn7h82fzhmm",
       "imageCheckedAt": "2026-12-22T17:36:50.799736+00:00"
-    },
-    {
-      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
-      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
-      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
-      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
     },
     {
       "title": "Sladká odplata za finále. Vegas se opřelo o snový start 22. pro 2026",
@@ -266,6 +266,17 @@
       "imageCheckedAt": "2026-12-21T13:35:35.519880+00:00"
     },
     {
+      "title": "⭐ All-Star fan vote open on NHL.com, NHL app U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6 Dec 17, 2026",
+      "url": "https://www.nhl.com/news/2027-nhl-all-star-fan-vote-open-on-website-mobile-app",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "2027 NHL All-Star Fan Vote now open on NHL.com, NHL App",
+      "publishedAt": "2026-12-17T15:17:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797517839/prd/ciopbcqpw3y0becgovrq",
+      "description": "U.S., Canada, Finland, Sweden, World teams to compete in 3-on-3 tournament at UBS Arena on Feb. 6",
+      "imageCheckedAt": "2026-12-24T01:58:06.960518+00:00"
+    },
+    {
       "title": "Status Report: Stenberg to be evaluated after break Robertson injured in Stars' win; Luukkonen day to day for Sabres Dec 23, 2026",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-23-2026",
       "language": "en",
@@ -277,7 +288,7 @@
       "imageCheckedAt": "2026-12-23T21:16:15.638369+00:00"
     },
     {
-      "title": "MacKinnon’s return focus in ‘Road to Winter Classic’ New dad Makar keeping busy for Avalanche; Mammoth stars Keller, Sergachev take part in photoshoot Dec 22, 2026",
+      "title": "MacKinnon’s return focus in ‘Road to Winter Classic’ Dec 22, 2026",
       "url": "https://www.nhl.com/news/topic/winter-classic/road-to-the-nhl-winter-classic-colorado-utah-episode-3-premieres-december-22-2026",
       "language": "en",
       "source": "NHL.com",
@@ -297,6 +308,17 @@
       "publishedAt": "2026-12-22T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797770886/prd/ixmw1zz8p87agj3jc4rp",
       "imageCheckedAt": "2026-12-23T21:16:15.613254+00:00"
+    },
+    {
+      "title": "PWHL notebook: Rookies Edwards, Simms start strong Dec 24, 2026",
+      "url": "https://www.nhl.com/news/pwhl-notebook-rookies-laila-edwards-kirsten-simms-start-strong",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "PWHL notebook: Rookies Edwards, Simms off to strong starts",
+      "publishedAt": "2026-12-24T00:41:07.570000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798066128/prd/rm7fnociipkuhyi19szh",
+      "description": "Early turnaround for Torrent; Clutch enjoy rousing home opener",
+      "imageCheckedAt": "2026-12-24T01:58:06.938876+00:00"
     },
     {
       "title": "Schultz, 16, looks to impress for Canada at WJC Dec 23, 2026",
@@ -330,28 +352,6 @@
       "publishedAt": "2026-12-23T18:05:58.975000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798048843/prd/uus5nn3fgg0jvbkni2ib",
       "imageCheckedAt": "2026-12-23T21:16:15.678906+00:00"
-    },
-    {
-      "title": "World Junior Championship Group B preview Dec 23, 2026",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-world-junior-championship-group-b-preview",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "2027 World Junior Championship Group B preview",
-      "description": "Canada’s DuPont expected to go No. 1 at next NHL Draft; Canucks prospect Novotny could break out for Czechia",
-      "publishedAt": "2026-12-23T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ewg8n326pnbeuobkoxhh",
-      "imageCheckedAt": "2026-12-23T21:16:15.694217+00:00"
-    },
-    {
-      "title": "Coaches Room: Developing young players takes patience Dec 22, 2026",
-      "url": "https://www.nhl.com/news/coaches-room-developing-young-players-in-nhl-takes-tact-patience-planning",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Developing young players in NHL takes tact, patience, planning",
-      "description": "Bylsma says 18- and 19-year-olds can't be expected to excel without support, long-term strategy",
-      "publishedAt": "2026-12-22T21:37:46.842000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/llvj2jznq5lgi3yy3ckb",
-      "imageCheckedAt": "2026-12-23T21:16:15.734979+00:00"
     },
     {
       "title": "Fantasy top 200 ranks at holiday break; podcast Dec 23, 2026",
@@ -508,17 +508,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
-      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
-      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
-      "publishedAt": "2026-11-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
-      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
-    },
-    {
       "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
@@ -528,6 +517,17 @@
       "publishedAt": "2026-12-08T17:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
       "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
+    },
+    {
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
+      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     }
   ]
 }

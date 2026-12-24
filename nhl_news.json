@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:29:16.573513+00:00",
+  "updatedAt": "2026-12-24T08:56:04.829322+00:00",
   "articles": [
     {
       "title": "Vejmelka našel formu. Winter Classic je obrovská motivace, říká Český gólman funguje v Utahu i jako mentor pro nováčka Cossu. Starší mají předávat know how, uvedl 23. pro 2026",
@@ -288,15 +288,37 @@
       "imageCheckedAt": "2026-12-23T21:16:15.638369+00:00"
     },
     {
-      "title": "MacKinnon’s return focus in ‘Road to Winter Classic’ Dec 22, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/road-to-the-nhl-winter-classic-colorado-utah-episode-3-premieres-december-22-2026",
+      "title": "World Junior Championship Group A preview Dec 23, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-world-junior-championship-group-a-preview",
       "language": "en",
       "source": "NHL.com",
-      "headline": "MacKinnon's return from injury focus in 'Road to the Winter Classic' Episode 3",
-      "description": "New dad Makar keeping busy for Avalanche; Mammoth stars Keller, Sergachev take part in photoshoot",
-      "publishedAt": "2026-12-22T17:17:21.395000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797966339/prd/r2orzinufcliepxdpp5y",
-      "imageCheckedAt": "2026-12-23T21:16:15.667041+00:00"
+      "headline": "2027 World Junior Championship Group A preview",
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zrth4rc9l5ps69sgkkpc",
+      "description": "Sweden looks to repeat for first time; United States has eight first-round NHL Draft picks",
+      "imageCheckedAt": "2026-12-24T08:56:04.749516+00:00"
+    },
+    {
+      "title": "Schultz, 16, looks to impress for Canada at WJC Dec 23, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/maddox-schultz-potential-top-pick-2028-nhl-draft-aims-to-impress-at-wjc",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Schultz, potential top pick in 2028 Draft, aims to impress at WJC",
+      "description": "16-year-old Canada forward 'up for the challenge' of facing older players",
+      "publishedAt": "2026-12-23T17:47:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796920227/prd/i093iogpoocmgwbaqhuf",
+      "imageCheckedAt": "2026-12-23T21:16:15.631107+00:00"
+    },
+    {
+      "title": "AHL notebook: Toronto title among 2026 highlights Dec 24, 2026",
+      "url": "https://www.nhl.com/news/ahl-notebook-calder-cup-title-among-2026-highlights",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "AHL notebook: Toronto’s Calder Cup title among highlights in 2026",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xuxfds4lzknyhceilfsw",
+      "description": "Impact of Protas, Helenius, new agreement with CHL also included in top storylines",
+      "imageCheckedAt": "2026-12-24T08:56:04.825645+00:00"
     },
     {
       "title": "2027 World Junior Championship schedule Dec 22, 2026",
@@ -319,28 +341,6 @@
       "publishedAt": "2026-12-24T00:41:07.570000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798066128/prd/rm7fnociipkuhyi19szh",
       "imageCheckedAt": "2026-12-24T01:58:06.938876+00:00"
-    },
-    {
-      "title": "Schultz, 16, looks to impress for Canada at WJC Dec 23, 2026",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/maddox-schultz-potential-top-pick-2028-nhl-draft-aims-to-impress-at-wjc",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Schultz, potential top pick in 2028 Draft, aims to impress at WJC",
-      "description": "16-year-old Canada forward 'up for the challenge' of facing older players",
-      "publishedAt": "2026-12-23T17:47:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796920227/prd/i093iogpoocmgwbaqhuf",
-      "imageCheckedAt": "2026-12-23T21:16:15.631107+00:00"
-    },
-    {
-      "title": "Makar born to play outdoors, set for Winter Classic Dec 20, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/cale-makar-born-to-play-outside-ready-to-lead-avalanche-at-winter-classic",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Makar born to play outside, ready to lead Avalanche vs. Mammoth at Winter Classic",
-      "description": "Outdoor hockey integral part of superstar defenseman’s family for generations",
-      "publishedAt": "2026-12-20T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797622810/prd/ophnxu7kjt0ba8bcetg8",
-      "imageCheckedAt": "2026-12-23T21:16:15.655553+00:00"
     },
     {
       "title": "Potential top 2027 picks discussed on ‘NHL Draft Class’ Dec 23, 2026",
@@ -508,17 +508,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
-      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
-      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
-    },
-    {
       "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
       "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
       "language": "en",
@@ -528,6 +517,17 @@
       "publishedAt": "2026-11-30T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
       "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
+    },
+    {
+      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
+      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
+      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
     }
   ]
 }

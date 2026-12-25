@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:00:39.173846+00:00",
+  "updatedAt": "2026-12-25T08:09:06.141722+00:00",
   "articles": [
     {
       "title": "Brusle pod stromečkem. Vánoce v Evropě přejí hokeji Evropský led: Ve Finsku mají volno, ale vracejí se na Štěpána stejně jako v Česku a ve Švédsku. Davos hostí Spengler Cup 24. pro 2026",
@@ -431,17 +431,6 @@
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
     },
     {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 23, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
-    },
-    {
       "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 23, 2026",
       "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
       "language": "en",
@@ -451,6 +440,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
       "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 23, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
     },
     {
       "title": "Projected lineups, starting goalies for today Dec 22, 2026",
@@ -497,17 +497,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
-      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
-      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
-      "publishedAt": "2026-11-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
-      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
-    },
-    {
       "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
@@ -517,6 +506,17 @@
       "publishedAt": "2026-12-08T17:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
       "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
+    },
+    {
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
+      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     },
     {
       "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",

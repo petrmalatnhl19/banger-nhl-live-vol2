@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T20:49:01.299165+00:00",
+  "updatedAt": "2026-12-26T22:49:23.932529+00:00",
   "articles": [
+    {
+      "title": "MS20: Čihař táhl Česko za pohodovou výhrou nad Norskem Nejužitečnější hráč posledního juniorského šampionátu nasbíral v prvním duelu čtyři body 26. pro 2026",
+      "url": "https://www.nhl.com/cs/news/prvni-den-na-ms20-cesko-norsko",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "MS20: Čihař táhl Česko za pohodovou výhrou nad Norskem",
+      "publishedAt": "2026-12-26T21:34:51.403000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798320646/prd/b4edwaznlyaxpjqssd3o",
+      "description": "Nejužitečnější hráč posledního juniorského šampionátu nasbíral v prvním duelu čtyři body",
+      "imageCheckedAt": "2026-12-26T22:49:23.795041+00:00"
+    },
     {
       "title": "Brusle pod stromečkem. Vánoce v Evropě přejí hokeji Evropský led: Ve Finsku mají volno, ale vracejí se na Štěpána stejně jako v Česku a ve Švédsku. Davos hostí Spengler Cup 24. pro 2026",
       "url": "https://www.nhl.com/cs/news/vanoce-na-evropskych-stadionech",
@@ -11,17 +22,6 @@
       "publishedAt": "2026-12-24T13:45:17.416000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rxhsjyhqvgzxbfmmrfkt",
       "imageCheckedAt": "2026-12-24T16:33:47.075494+00:00"
-    },
-    {
-      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
-      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
-      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
-      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
     },
     {
       "title": "Vejmelka našel formu. Winter Classic je obrovská motivace, říká 23. pro 2026",
@@ -167,6 +167,17 @@
       "imageCheckedAt": "2026-12-22T17:36:50.799736+00:00"
     },
     {
+      "title": "Preview MS 20: Kanada je favorit, s Českem se počítá 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20-x9293",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Preview MS 20: Kanada je favorit, s Českem se počítá",
+      "description": "Zámořská velmoc čeká na zlato od roku 2023, podle kapitána je tým hladový. Američané věří výšce",
+      "publishedAt": "2026-12-22T14:38:47.631000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zqlu3sbo2hawkm5utdjo",
+      "imageCheckedAt": "2026-12-22T17:36:50.696227+00:00"
+    },
+    {
       "title": "Sladká odplata za finále. Vegas se opřelo o snový start 22. pro 2026",
       "url": "https://www.nhl.com/cs/news/marner-v-reprize-finale-ridil-triumf-vegas",
       "language": "cs",
@@ -255,18 +266,18 @@
       "imageCheckedAt": "2026-12-21T21:49:44.712043+00:00"
     },
     {
-      "title": "Kulich nedohrál. Je potlučený, řekl kouč 21. pro 2026",
-      "url": "https://www.nhl.com/cs/news/kulich-odstoupil-ze-zapasu-sabres",
-      "language": "cs",
+      "title": "Projected lineups, starting goalies for tonight Latest line combinations, defense pairs, injury news from NHL.com writers Dec 26, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "language": "en",
       "source": "NHL.com",
-      "headline": "Kulich nedohrál. Je potlučený, řekl kouč",
-      "description": "Český útočník Buffala odstoupil ze zápasu ve třetí třetině, má potíže v dolní části těla",
-      "publishedAt": "2026-12-21T09:01:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cjgjxtfmhnn2oqkz05zs",
-      "imageCheckedAt": "2026-12-26T18:54:27.541802+00:00"
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "Status Report: Hagel expected back for Lightning Sorokin still day to day for Islanders; Luukkonen, Kulich out for Sabres Dec 26, 2026",
+      "title": "Status Report: Hagel expected back for Lightning Dec 26, 2026",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-26-2026",
       "language": "en",
       "source": "NHL.com",
@@ -282,21 +293,10 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Kane expected to return from lower-body injury for Blackhawks on Sunday",
+      "description": "Forward likely to play against Flyers after missing 11 games; Byram still unavailable",
       "publishedAt": "2026-12-26T19:53:35.190000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/u5nrnklbzhvh2wtdfrss",
-      "description": "Forward likely to play against Flyers after missing 11 games; Byram still unavailable",
       "imageCheckedAt": "2026-12-26T20:49:01.002466+00:00"
-    },
-    {
-      "title": "Projected lineups, starting goalies for tonight Dec 26, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
       "title": "Robertson, Rantanen each out 'weeks' for Stars Dec 26, 2026",
@@ -310,15 +310,15 @@
       "imageCheckedAt": "2026-12-26T18:54:27.807874+00:00"
     },
     {
-      "title": "On Tap: Day 1 of 2027 World Junior Championship Dec 25, 2026",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-26-2026",
+      "title": "WJC roundup: Cihar has 4 points, Czechia rolls in opener Dec 26, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-1-december-26-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "On Tap: Day 1 of 2027 World Junior Championship",
-      "description": "Canada to open against Switzerland, United States in action against Germany",
-      "publishedAt": "2026-12-25T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798059191/prd/gsy0k8wjtn8ndby4ugy2",
-      "imageCheckedAt": "2026-12-25T20:54:59.270056+00:00"
+      "headline": "World Junior Championship roundup: Cihar has 4 points, Czechia rolls in opener",
+      "publishedAt": "2026-12-26T21:27:23.895000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798320646/prd/b4edwaznlyaxpjqssd3o",
+      "description": "Has goal, three assists in win against Norway; United States to open against Germany",
+      "imageCheckedAt": "2026-12-26T22:49:23.930120+00:00"
     },
     {
       "title": "Predators lead way with NHL-high 7 prospects at WJC Dec 25, 2026",
@@ -497,17 +497,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
-      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
-      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
-      "publishedAt": "2026-11-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
-      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
-    },
-    {
       "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
@@ -519,14 +508,25 @@
       "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
     },
     {
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
+      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
+    },
+    {
       "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
       "language": "en",
       "source": "NHL.com",
       "headline": "Fantasy hockey keeper / dynasty rankings",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
-      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
       "imageCheckedAt": "2026-12-26T20:49:01.297303+00:00"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:54:27.940221+00:00",
+  "updatedAt": "2026-12-26T20:49:01.299165+00:00",
   "articles": [
     {
       "title": "Brusle pod stromečkem. Vánoce v Evropě přejí hokeji Evropský led: Ve Finsku mají volno, ale vracejí se na Štěpána stejně jako v Česku a ve Švédsku. Davos hostí Spengler Cup 24. pro 2026",
@@ -260,9 +260,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Kulich nedohrál. Je potlučený, řekl kouč",
+      "description": "Český útočník Buffala odstoupil ze zápasu ve třetí třetině, má potíže v dolní části těla",
       "publishedAt": "2026-12-21T09:01:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cjgjxtfmhnn2oqkz05zs",
-      "description": "Český útočník Buffala odstoupil ze zápasu ve třetí třetině, má potíže v dolní části těla",
       "imageCheckedAt": "2026-12-26T18:54:27.541802+00:00"
     },
     {
@@ -271,10 +271,32 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL Status Report: Hagel expected back for Lightning",
+      "description": "Sorokin still day to day for Islanders; Luukkonen, Kulich out for Sabres",
       "publishedAt": "2026-12-26T18:35:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798302724/prd/zmgcxlshflklnnopacmz",
-      "description": "Sorokin still day to day for Islanders; Luukkonen, Kulich out for Sabres",
       "imageCheckedAt": "2026-12-26T18:54:27.776069+00:00"
+    },
+    {
+      "title": "Kane expected back for Blackhawks tomorrow Dec 26, 2026",
+      "url": "https://www.nhl.com/news/patrick-kane-returning-for-chicago-blackhawks-against-philadelphia-flyers",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Kane expected to return from lower-body injury for Blackhawks on Sunday",
+      "publishedAt": "2026-12-26T19:53:35.190000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/u5nrnklbzhvh2wtdfrss",
+      "description": "Forward likely to play against Flyers after missing 11 games; Byram still unavailable",
+      "imageCheckedAt": "2026-12-26T20:49:01.002466+00:00"
+    },
+    {
+      "title": "Projected lineups, starting goalies for tonight Dec 26, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
       "title": "Robertson, Rantanen each out 'weeks' for Stars Dec 26, 2026",
@@ -282,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Robertson, Rantanen each out 'a few weeks' for Stars",
+      "description": "Coach says forwards returning by All-Star break 'best-case scenario'",
       "publishedAt": "2026-12-26T18:18:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798308501/prd/nbwlrihksxyt5gofsxey",
-      "description": "Coach says forwards returning by All-Star break 'best-case scenario'",
       "imageCheckedAt": "2026-12-26T18:54:27.807874+00:00"
     },
     {
@@ -299,17 +321,6 @@
       "imageCheckedAt": "2026-12-25T20:54:59.270056+00:00"
     },
     {
-      "title": "Wild’s Spurgeon writes tribute to Jessi Pierce Dec 24, 2026",
-      "url": "https://www.nhl.com/news/jessi-pierce-remembered-in-special-end-of-year-tribute-by-wild-captain-spurgeon",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Jessi Pierce remembered in special end-of-year tribute by Wild captain Spurgeon",
-      "description": "NHL.com writer, her three kids killed in March house fire",
-      "publishedAt": "2026-12-24T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797635534/prd/nvzhrdtkncwklzade2dq",
-      "imageCheckedAt": "2026-12-25T01:39:37.037080+00:00"
-    },
-    {
       "title": "Predators lead way with NHL-high 7 prospects at WJC Dec 25, 2026",
       "url": "https://www.nhl.com/news/2027-world-junior-championship-rosters",
       "language": "en",
@@ -321,18 +332,7 @@
       "imageCheckedAt": "2026-12-26T01:14:58.550356+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for tonight Dec 26, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
-    },
-    {
-      "title": "2027 World Junior Championship schedule Dec 22, 2026",
+      "title": "2027 World Junior Championship schedule Dec 26, 2026",
       "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv",
       "language": "en",
       "source": "NHL.com",
@@ -409,17 +409,6 @@
       "imageCheckedAt": "2026-12-23T15:44:17.886901+00:00"
     },
     {
-      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 26, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
-      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
-    },
-    {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 26, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
@@ -429,6 +418,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 26, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
+      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
     },
     {
       "title": "NHL EDGE: Advanced stats standouts of 2026 calendar year Dec 26, 2026",
@@ -442,17 +442,6 @@
       "imageCheckedAt": "2026-12-26T01:14:58.587681+00:00"
     },
     {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 23, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
-    },
-    {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 23, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
       "language": "en",
@@ -462,6 +451,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
       "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 23, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy hockey top 10 waiver wire pickups Dec 21, 2026",
@@ -497,17 +497,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
-      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
-      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
-    },
-    {
       "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
       "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
       "language": "en",
@@ -519,15 +508,26 @@
       "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     },
     {
-      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
+      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
+      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
+      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
+    },
+    {
+      "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey keeper / dynasty rankings",
       "publishedAt": "2026-12-11T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
-      "imageCheckedAt": "2026-12-26T18:54:27.938417+00:00"
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
+      "imageCheckedAt": "2026-12-26T20:49:01.297303+00:00"
     }
   ]
 }

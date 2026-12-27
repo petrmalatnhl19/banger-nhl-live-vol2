@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-27T08:54:43.629969+00:00",
+  "updatedAt": "2026-12-27T14:29:17.821249+00:00",
   "articles": [
+    {
+      "title": "ZACH-RÁNCI VÁNOC",
+      "url": "https://www.nhl.com/cs/news/zacha-dal-dva-goly-x0962",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Boston přerušil sérii porážek, táhli ho Češi",
+      "description": "Bruins porazili po přestávce Islanders 5:2, dvě góly pomohl Zacha. Dvě asistence si připsal Pastrňák",
+      "publishedAt": "2026-12-27T06:41:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sp6mqjziesmsvbmtuztt",
+      "imageCheckedAt": "2026-12-27T07:05:04.216199+00:00"
+    },
+    {
+      "title": "Zastávka číslo sedm. Rozjetí Sabres svalili i Devils Buffalo se při výhře 5:1 mohlo opřít o elitní formaci, Thompson, Doan a Benson zkombinovali osm bodů 27. pro 2026",
+      "url": "https://www.nhl.com/cs/news/sabres-protahli-viteznou-jizdu-na-sedm-zapasu",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Zastávka číslo sedm. Rozjetí Sabres svalili i Devils",
+      "publishedAt": "2026-12-27T09:51:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/wlgkei6x3noepoavcvfn",
+      "description": "Buffalo se při výhře 5:1 mohlo opřít o elitní formaci, Thompson, Doan a Benson zkombinovali osm bodů",
+      "imageCheckedAt": "2026-12-27T14:29:17.566891+00:00"
+    },
     {
       "title": "Čtyři starty, tři výhry. Dobeš znovu nabírá obrátky Český gólman zazářil při výhře nad Torontem 30 zákroky, Montreal ale ztratil Larkina se Slafkovským 27. pro 2026",
       "url": "https://www.nhl.com/cs/news/dobes-30-zakroky-jistil-dalsi-uspech-montrealu",
@@ -77,17 +99,6 @@
       "publishedAt": "2026-12-03T17:00:08.095000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ydmwp0dajjmpzqyikim7",
       "imageCheckedAt": "2026-12-07T22:45:26.305443+00:00"
-    },
-    {
-      "title": "Boston přerušil sérii porážek, táhli ho Češi 27. pro 2026",
-      "url": "https://www.nhl.com/cs/news/zacha-dal-dva-goly-x0962",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Boston přerušil sérii porážek, táhli ho Češi",
-      "description": "Bruins porazili po přestávce Islanders 5:2, dvě góly pomohl Zacha. Dvě asistence si připsal Pastrňák",
-      "publishedAt": "2026-12-27T06:41:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sp6mqjziesmsvbmtuztt",
-      "imageCheckedAt": "2026-12-27T07:05:04.216199+00:00"
     },
     {
       "title": "MS20: Čihař táhl Česko za pohodovou výhrou nad Norskem 26. pro 2026",
@@ -255,17 +266,6 @@
       "imageCheckedAt": "2026-12-21T21:49:44.743894+00:00"
     },
     {
-      "title": "Halák se vrací k hokeji, podepsal ve Švédsku 21. pro 2026",
-      "url": "https://www.nhl.com/cs/news/halak-se-vraci-k-hokeji",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Halák se vrací k hokeji, podepsal ve Švédsku",
-      "description": "Slovenská brankářská legenda, která chytala 17 sezon v NHL, bude měsíc nastupovat za Skellefteu",
-      "publishedAt": "2026-12-21T17:16:24.925000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/cjyq39smu8nney1qgwyy",
-      "imageCheckedAt": "2026-12-21T21:49:44.409202+00:00"
-    },
-    {
       "title": "Barron breaks tie in 3rd, lifts Jets past Wild Winnipeg is 5-3-0 in past eight; Hughes extends point streak to six games for Minnesota Dec 27, 2026",
       "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-26-2026",
       "language": "en",
@@ -376,7 +376,7 @@
       "imageCheckedAt": "2026-12-27T07:05:04.582896+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 26, 2026",
+      "title": "Projected lineups, starting goalies for today Dec 27, 2026",
       "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
@@ -475,17 +475,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
-      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
-      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
-    },
-    {
       "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
       "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
       "language": "en",
@@ -495,6 +484,17 @@
       "publishedAt": "2026-11-30T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
       "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
+    },
+    {
+      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
+      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
+      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
     },
     {
       "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",

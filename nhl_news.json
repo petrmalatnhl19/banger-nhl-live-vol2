@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:05:06.601920+00:00",
+  "updatedAt": "2026-12-27T08:54:43.629969+00:00",
   "articles": [
     {
       "title": "Čtyři starty, tři výhry. Dobeš znovu nabírá obrátky Český gólman zazářil při výhře nad Torontem 30 zákroky, Montreal ale ztratil Larkina se Slafkovským 27. pro 2026",
@@ -7,10 +7,32 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Čtyři starty, tři výhry. Dobeš znovu nabírá obrátky",
+      "description": "Český gólman zazářil při výhře nad Torontem 30 zákroky, Montreal ale ztratil Larkina se Slafkovským",
       "publishedAt": "2026-12-27T06:47:11.727000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798354386/prd/ht9rrugcf56vm622mjc4",
-      "description": "Český gólman zazářil při výhře nad Torontem 30 zákroky, Montreal ale ztratil Larkina se Slafkovským",
       "imageCheckedAt": "2026-12-27T07:05:04.156335+00:00"
+    },
+    {
+      "title": "Každý s jinou zbraní. Nováčci nabízejí víc než jen body 26. pro 2026",
+      "url": "https://www.nhl.com/cs/news/novacci-v-nhl-zvladnou-vic-nez-jen-bodovat",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Každý s jinou zbraní. Nováčci nabízejí víc než jen body",
+      "description": "Zelenáči: Brandsegg-Nygård rozdává bodyčeky, Protas sází na spolehlivost. Přínos mladíků se neměří pouze góly a asistencemi",
+      "publishedAt": "2026-12-26T15:12:51.701000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ud4rhohzrvmsk5unat9i",
+      "imageCheckedAt": "2026-12-26T16:16:58.877082+00:00"
+    },
+    {
+      "title": "Brusle pod stromečkem. Vánoce v Evropě přejí hokeji 24. pro 2026",
+      "url": "https://www.nhl.com/cs/news/vanoce-na-evropskych-stadionech",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Brusle pod stromečkem. Vánoce v Evropě přejí hokeji",
+      "description": "Evropský led: Ve Finsku mají volno, ale vracejí se na Štěpána stejně jako v Česku a ve Švédsku. Davos hostí Spengler Cup",
+      "publishedAt": "2026-12-24T13:45:17.416000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rxhsjyhqvgzxbfmmrfkt",
+      "imageCheckedAt": "2026-12-24T16:33:47.075494+00:00"
     },
     {
       "title": "Vejmelka našel formu. Winter Classic je obrovská motivace, říká 23. pro 2026",
@@ -22,39 +44,6 @@
       "publishedAt": "2026-12-23T16:05:15.140000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/mioddbpffmvlmwqsubrp",
       "imageCheckedAt": "2026-12-23T16:41:27.046609+00:00"
-    },
-    {
-      "title": "Věštírna MS 20: Zlato získají Češi, nebo USA 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/tipy-na-ms-junioru-2027",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Věštírna MS 20: Zlato získají Češi, nebo USA",
-      "description": "Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci",
-      "publishedAt": "2026-12-22T22:02:12.185000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797976577/prd/p8tfo8kss521awgjy8ue",
-      "imageCheckedAt": "2026-12-22T22:24:35.318674+00:00"
-    },
-    {
-      "title": "Hokejová pošta: Kdo je nejlepší gólman NHL? 23. pro 2026",
-      "url": "https://www.nhl.com/cs/news/hokejova-posta-o-postavovi-i-seattlu",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Hokejová pošta: Kdo je nejlepší gólman NHL?",
-      "description": "Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Postavy až po slovenské drsňáky",
-      "publishedAt": "2026-12-23T18:12:57.164000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/pigkyescts7rv7pwdeat",
-      "imageCheckedAt": "2026-12-23T21:16:15.482264+00:00"
-    },
-    {
-      "title": "Pohádka o Postavovi pokračuje, vychytal i Toronto 23. pro 2026",
-      "url": "https://www.nhl.com/cs/news/postava-prispel-k-dalsi-vyhre-detroitu",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Pohádka o Postavovi pokračuje, vychytal i Toronto",
-      "description": "Detroit vyhrál za posledních 12 zápasů jen čtyři, všechny s Čechem v brance. Chválí ho trenér i spoluhráči",
-      "publishedAt": "2026-12-23T07:04:46.846000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/he10vmai60kwy5eq0vbe",
-      "imageCheckedAt": "2026-12-23T07:09:42.546269+00:00"
     },
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -95,9 +84,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Boston přerušil sérii porážek, táhli ho Češi",
+      "description": "Bruins porazili po přestávce Islanders 5:2, dvě góly pomohl Zacha. Dvě asistence si připsal Pastrňák",
       "publishedAt": "2026-12-27T06:41:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sp6mqjziesmsvbmtuztt",
-      "description": "Bruins porazili po přestávce Islanders 5:2, dvě góly pomohl Zacha. Dvě asistence si připsal Pastrňák",
       "imageCheckedAt": "2026-12-27T07:05:04.216199+00:00"
     },
     {
@@ -112,26 +101,15 @@
       "imageCheckedAt": "2026-12-26T22:49:23.795041+00:00"
     },
     {
-      "title": "Každý s jinou zbraní. Nováčci nabízejí víc než jen body 26. pro 2026",
-      "url": "https://www.nhl.com/cs/news/novacci-v-nhl-zvladnou-vic-nez-jen-bodovat",
+      "title": "Hokejová pošta: Kdo je nejlepší gólman NHL? 23. pro 2026",
+      "url": "https://www.nhl.com/cs/news/hokejova-posta-o-postavovi-i-seattlu",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "Každý s jinou zbraní. Nováčci nabízejí víc než jen body",
-      "description": "Zelenáči: Brandsegg-Nygård rozdává bodyčeky, Protas sází na spolehlivost. Přínos mladíků se neměří pouze góly a asistencemi",
-      "publishedAt": "2026-12-26T15:12:51.701000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ud4rhohzrvmsk5unat9i",
-      "imageCheckedAt": "2026-12-26T16:16:58.877082+00:00"
-    },
-    {
-      "title": "Brusle pod stromečkem. Vánoce v Evropě přejí hokeji 24. pro 2026",
-      "url": "https://www.nhl.com/cs/news/vanoce-na-evropskych-stadionech",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Brusle pod stromečkem. Vánoce v Evropě přejí hokeji",
-      "description": "Evropský led: Ve Finsku mají volno, ale vracejí se na Štěpána stejně jako v Česku a ve Švédsku. Davos hostí Spengler Cup",
-      "publishedAt": "2026-12-24T13:45:17.416000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rxhsjyhqvgzxbfmmrfkt",
-      "imageCheckedAt": "2026-12-24T16:33:47.075494+00:00"
+      "headline": "Hokejová pošta: Kdo je nejlepší gólman NHL?",
+      "description": "Michael Langr z NHL.com/cs odpovídá na dotazy čtenářů od Postavy až po slovenské drsňáky",
+      "publishedAt": "2026-12-23T18:12:57.164000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/pigkyescts7rv7pwdeat",
+      "imageCheckedAt": "2026-12-23T21:16:15.482264+00:00"
     },
     {
       "title": "Krize Bruins nekončí, zářil Schaefer 23. pro 2026",
@@ -143,6 +121,28 @@
       "publishedAt": "2026-12-23T07:30:22.045000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798009010/prd/o4ydpnamur52wwb6gubr",
       "imageCheckedAt": "2026-12-23T09:12:06.747560+00:00"
+    },
+    {
+      "title": "Pohádka o Postavovi pokračuje, vychytal i Toronto 23. pro 2026",
+      "url": "https://www.nhl.com/cs/news/postava-prispel-k-dalsi-vyhre-detroitu",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Pohádka o Postavovi pokračuje, vychytal i Toronto",
+      "description": "Detroit vyhrál za posledních 12 zápasů jen čtyři, všechny s Čechem v brance. Chválí ho trenér i spoluhráči",
+      "publishedAt": "2026-12-23T07:04:46.846000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/he10vmai60kwy5eq0vbe",
+      "imageCheckedAt": "2026-12-23T07:09:42.546269+00:00"
+    },
+    {
+      "title": "Věštírna MS 20: Zlato získají Češi, nebo USA 22. pro 2026",
+      "url": "https://www.nhl.com/cs/news/tipy-na-ms-junioru-2027",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Věštírna MS 20: Zlato získají Češi, nebo USA",
+      "description": "Podle redakce NHL.com/cs zabojuje silný český ročník o juniorský titul, po kterému sahali už jeho předchůdci",
+      "publishedAt": "2026-12-22T22:02:12.185000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797976577/prd/p8tfo8kss521awgjy8ue",
+      "imageCheckedAt": "2026-12-22T22:24:35.318674+00:00"
     },
     {
       "title": "Kulich vynechá zápas proti Pittsburghu 22. pro 2026",
@@ -271,9 +271,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Barron has go-ahead goal in third period, Jets hand Wild third straight loss",
+      "description": "Winnipeg is 5-3-0 in past eight; Hughes extends point streak to six games for Minnesota",
       "publishedAt": "2026-12-27T04:39:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798341009/prd/laogptrwh8ixer6dqlcl",
-      "description": "Winnipeg is 5-3-0 in past eight; Hughes extends point streak to six games for Minnesota",
       "imageCheckedAt": "2026-12-27T07:05:04.431581+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Thompson has four points, Sabres defeat Devils for seventh straight win",
+      "description": "Doan gets two goals, assist for Buffalo; New Jersey drops third in row",
       "publishedAt": "2026-12-27T04:32:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798340281/prd/loqonlr4vkluteusova6",
-      "description": "Doan gets two goals, assist for Buffalo; New Jersey drops third in row",
       "imageCheckedAt": "2026-12-27T07:05:04.463896+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Zacha scores twice, Bruins top Islanders to end four-game losing streak",
+      "description": "Pastrnak has two assists for Boston; New York had won three straight",
       "publishedAt": "2026-12-27T04:26:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798338649/prd/sjkcvbiolcmwbawcqsqg",
-      "description": "Pastrnak has two assists for Boston; New York had won three straight",
       "imageCheckedAt": "2026-12-27T07:05:04.514201+00:00"
     },
     {
@@ -304,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Hurricanes score six straight goals, pull away from Penguins",
+      "description": "Hall gets 500th NHL assist for Carolina, which has won five in row at home",
       "publishedAt": "2026-12-27T04:25:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798339016/prd/oi5uijnh9e7yjpzkqgdd",
-      "description": "Hall gets 500th NHL assist for Carolina, which has won five in row at home",
       "imageCheckedAt": "2026-12-27T07:05:04.454639+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Forsberg breaks tie in third, Predators edge Red Wings",
+      "description": "Forward scores at 12:26 for Nashville; Detroit had won four of five",
       "publishedAt": "2026-12-27T04:33:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798340237/prd/eo0ton2wytc7rn2uwcs0",
-      "description": "Forward scores at 12:26 for Nashville; Detroit had won four of five",
       "imageCheckedAt": "2026-12-27T07:05:04.490303+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Tuch has hat trick, Capitals score four in second to top Blue Jackets",
+      "description": "Sandin gets three points for Washington; Johnson scores twice for Columbus",
       "publishedAt": "2026-12-27T05:24:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798342133/prd/qbrhpbe6hheehr33qeon",
-      "description": "Sandin gets three points for Washington; Johnson scores twice for Columbus",
       "imageCheckedAt": "2026-12-27T07:05:04.486694+00:00"
     },
     {
@@ -337,9 +337,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Middleton’s go-ahead goal helps Flames top Canucks to end five-game skid",
+      "description": "Defenseman breaks tie at 13:35 of third, Nemec has goal, assist",
       "publishedAt": "2026-12-27T05:56:54.152000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/meo87muf4ytccoskx5sy",
-      "description": "Defenseman breaks tie at 13:35 of third, Nemec has goal, assist",
       "imageCheckedAt": "2026-12-27T07:05:04.506574+00:00"
     },
     {
@@ -348,9 +348,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Forsberg makes 31 saves, Kings blank Mammoth",
+      "description": "Goalie earns first shutout of season, Fiala, Kempe each scores twice for Los Angeles",
       "publishedAt": "2026-12-27T05:56:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798350704/prd/e66iphtaes7l8dshfjms",
-      "description": "Goalie earns first shutout of season, Fiala, Kempe each scores twice for Los Angeles",
       "imageCheckedAt": "2026-12-27T07:05:04.607741+00:00"
     },
     {
@@ -359,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Celebrini pushes point streak to 14, lifts Sharks past Golden Knights in shootout",
+      "description": "Ties team record, scores lone goal in tiebreaker to give San Jose sixth win in row",
       "publishedAt": "2026-12-27T06:06:05.044000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798351504/prd/nembjtutjkgbamo77qdn",
-      "description": "Ties team record, scores lone goal in tiebreaker to give San Jose sixth win in row",
       "imageCheckedAt": "2026-12-27T07:05:04.597874+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Canadiens recover, top Maple Leafs in OT after Matthews ties it late",
+      "description": "Bolduc wins it at 2:44 for Montreal, which extends point streak to seven",
       "publishedAt": "2026-12-27T05:05:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798342602/prd/isjoxbtngfbmkx99lizx",
-      "description": "Bolduc wins it at 2:44 for Montreal, which extends point streak to seven",
       "imageCheckedAt": "2026-12-27T07:05:04.582896+00:00"
     },
     {
@@ -513,9 +513,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
       "imageCheckedAt": "2026-12-27T07:05:04.666020+00:00"
     },
     {
@@ -524,9 +524,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
+      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
       "publishedAt": "2026-12-18T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
-      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
       "imageCheckedAt": "2026-12-27T07:05:06.599818+00:00"
     }
   ]

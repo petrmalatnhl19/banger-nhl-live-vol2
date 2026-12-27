@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-27T14:29:17.821249+00:00",
+  "updatedAt": "2026-12-27T16:16:56.069966+00:00",
   "articles": [
     {
-      "title": "ZACH-RÁNCI VÁNOC",
+      "title": "Milníky na dohled: Mety loví Nečas, Hertl i Vejmelka Ovečkin sahá po 1700. Zajímavá čísla nabízí silvestrovský Winter Classic 27. pro 2026",
+      "url": "https://www.nhl.com/cs/news/hertl-i-vejmelka-lovi-milniky",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Milníky na dohled: Mety loví Nečas, Hertl i Vejmelka",
+      "publishedAt": "2026-12-27T15:30:45.791000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/pkuwfs4s4v6lvnwz7wgx",
+      "description": "Ovečkin sahá po 1700. Zajímavá čísla nabízí silvestrovský Winter Classic",
+      "imageCheckedAt": "2026-12-27T16:16:55.709798+00:00"
+    },
+    {
+      "title": "Zastávka číslo sedm. Rozjetí Sabres svalili i Devils Buffalo se při výhře 5:1 mohlo opřít o elitní formaci, Thompson, Doan a Benson zkombinovali osm bodů 27. pro 2026",
+      "url": "https://www.nhl.com/cs/news/sabres-protahli-viteznou-jizdu-na-sedm-zapasu",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Zastávka číslo sedm. Rozjetí Sabres svalili i Devils",
+      "description": "Buffalo se při výhře 5:1 mohlo opřít o elitní formaci, Thompson, Doan a Benson zkombinovali osm bodů",
+      "publishedAt": "2026-12-27T09:51:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/wlgkei6x3noepoavcvfn",
+      "imageCheckedAt": "2026-12-27T14:29:17.566891+00:00"
+    },
+    {
+      "title": "Boston přerušil sérii porážek, táhli ho Češi Bruins porazili po přestávce Islanders 5:2. Zacha pomohl dvěma góly, Pastrňák dvěma nahrávkami 27. pro 2026",
       "url": "https://www.nhl.com/cs/news/zacha-dal-dva-goly-x0962",
       "language": "cs",
       "source": "NHL.com",
@@ -11,17 +33,6 @@
       "publishedAt": "2026-12-27T06:41:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sp6mqjziesmsvbmtuztt",
       "imageCheckedAt": "2026-12-27T07:05:04.216199+00:00"
-    },
-    {
-      "title": "Zastávka číslo sedm. Rozjetí Sabres svalili i Devils Buffalo se při výhře 5:1 mohlo opřít o elitní formaci, Thompson, Doan a Benson zkombinovali osm bodů 27. pro 2026",
-      "url": "https://www.nhl.com/cs/news/sabres-protahli-viteznou-jizdu-na-sedm-zapasu",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Zastávka číslo sedm. Rozjetí Sabres svalili i Devils",
-      "publishedAt": "2026-12-27T09:51:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/wlgkei6x3noepoavcvfn",
-      "description": "Buffalo se při výhře 5:1 mohlo opřít o elitní formaci, Thompson, Doan a Benson zkombinovali osm bodů",
-      "imageCheckedAt": "2026-12-27T14:29:17.566891+00:00"
     },
     {
       "title": "Čtyři starty, tři výhry. Dobeš znovu nabírá obrátky Český gólman zazářil při výhře nad Torontem 30 zákroky, Montreal ale ztratil Larkina se Slafkovským 27. pro 2026",
@@ -255,92 +266,37 @@
       "imageCheckedAt": "2026-12-21T21:49:44.355064+00:00"
     },
     {
-      "title": "Česko před MS 20 sní o páté medaili v řadě 21. pro 2026",
-      "url": "https://www.nhl.com/cs/news/preview-pred-ms-20",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Česko před MS 20 sní o páté medaili v řadě",
-      "description": "Mladíci jsou pasováni za jednoho z favoritů. Tým potáhne Čihař, nejmladším je Michálek",
-      "publishedAt": "2026-12-21T17:49:35.400000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/q4a34hatqnsmxi2r0x9s",
-      "imageCheckedAt": "2026-12-21T21:49:44.743894+00:00"
-    },
-    {
-      "title": "Barron breaks tie in 3rd, lifts Jets past Wild Winnipeg is 5-3-0 in past eight; Hughes extends point streak to six games for Minnesota Dec 27, 2026",
-      "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-26-2026",
+      "title": "Status Report: Larkin, Slafkovsky doubtful for Habs Swayman out for Bruins with illness; Sorokin could start for Islanders Dec 27, 2026",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-27-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Barron has go-ahead goal in third period, Jets hand Wild third straight loss",
-      "description": "Winnipeg is 5-3-0 in past eight; Hughes extends point streak to six games for Minnesota",
-      "publishedAt": "2026-12-27T04:39:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798341009/prd/laogptrwh8ixer6dqlcl",
-      "imageCheckedAt": "2026-12-27T07:05:04.431581+00:00"
+      "headline": "NHL Status Report: Larkin, Slafkovsky doubtful for Canadiens against Stars",
+      "publishedAt": "2026-12-27T14:59:54.439000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798383623/prd/njgmtpnpojd5w0a7wztf",
+      "description": "Swayman out for Bruins with illness; Sorokin could start for Islanders",
+      "imageCheckedAt": "2026-12-27T16:16:56.054413+00:00"
     },
     {
-      "title": "Thompson has 4 points, Sabres win 7th straight Dec 27, 2026",
-      "url": "https://www.nhl.com/news/new-jersey-devils-buffalo-sabres-game-recap-december-26-2026",
+      "title": "On Tap: Day 2 of 2027 World Junior Championship Dec 27, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-27-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Thompson has four points, Sabres defeat Devils for seventh straight win",
-      "description": "Doan gets two goals, assist for Buffalo; New Jersey drops third in row",
-      "publishedAt": "2026-12-27T04:32:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798340281/prd/loqonlr4vkluteusova6",
-      "imageCheckedAt": "2026-12-27T07:05:04.463896+00:00"
+      "headline": "On Tap: Day 2 of 2027 World Junior Championship",
+      "publishedAt": "2026-12-27T14:18:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/gjzju909urr64urvp4oi",
+      "description": "Latvia opens against Czechia; Switzerland, Norway try to rebound from losses",
+      "imageCheckedAt": "2026-12-27T16:16:56.067479+00:00"
     },
     {
-      "title": "Zacha scores twice, Bruins stop slide at 4 games Dec 27, 2026",
-      "url": "https://www.nhl.com/news/new-york-islanders-boston-bruins-game-recap-december-26-2026",
+      "title": "Celebrini streak hits 14, Sharks win in shootout Dec 27, 2026",
+      "url": "https://www.nhl.com/news/vegas-golden-knights-san-jose-sharks-game-recap-december-26-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Zacha scores twice, Bruins top Islanders to end four-game losing streak",
-      "description": "Pastrnak has two assists for Boston; New York had won three straight",
-      "publishedAt": "2026-12-27T04:26:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798338649/prd/sjkcvbiolcmwbawcqsqg",
-      "imageCheckedAt": "2026-12-27T07:05:04.514201+00:00"
-    },
-    {
-      "title": "Hurricanes score 6 straight, pull away from Penguins Dec 27, 2026",
-      "url": "https://www.nhl.com/news/pittsburgh-penguins-carolina-hurricanes-game-recap-december-26-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Hurricanes score six straight goals, pull away from Penguins",
-      "description": "Hall gets 500th NHL assist for Carolina, which has won five in row at home",
-      "publishedAt": "2026-12-27T04:25:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798339016/prd/oi5uijnh9e7yjpzkqgdd",
-      "imageCheckedAt": "2026-12-27T07:05:04.454639+00:00"
-    },
-    {
-      "title": "Forsberg breaks tie in 3rd, Preds edge Wings Dec 27, 2026",
-      "url": "https://www.nhl.com/news/detroit-red-wings-nashville-predators-game-recap-december-26-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Forsberg breaks tie in third, Predators edge Red Wings",
-      "description": "Forward scores at 12:26 for Nashville; Detroit had won four of five",
-      "publishedAt": "2026-12-27T04:33:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798340237/prd/eo0ton2wytc7rn2uwcs0",
-      "imageCheckedAt": "2026-12-27T07:05:04.490303+00:00"
-    },
-    {
-      "title": "Tuch has hat trick, Capitals top Blue Jackets Dec 27, 2026",
-      "url": "https://www.nhl.com/news/columbus-blue-jackets-washington-capitals-game-recap-december-26-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Tuch has hat trick, Capitals score four in second to top Blue Jackets",
-      "description": "Sandin gets three points for Washington; Johnson scores twice for Columbus",
-      "publishedAt": "2026-12-27T05:24:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798342133/prd/qbrhpbe6hheehr33qeon",
-      "imageCheckedAt": "2026-12-27T07:05:04.486694+00:00"
-    },
-    {
-      "title": "Middleton, Nemec help Flames end 5-game skid Dec 27, 2026",
-      "url": "https://www.nhl.com/news/vancouver-canucks-calgary-flames-game-recap-december-26-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Middleton’s go-ahead goal helps Flames top Canucks to end five-game skid",
-      "description": "Defenseman breaks tie at 13:35 of third, Nemec has goal, assist",
-      "publishedAt": "2026-12-27T05:56:54.152000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/meo87muf4ytccoskx5sy",
-      "imageCheckedAt": "2026-12-27T07:05:04.506574+00:00"
+      "headline": "Celebrini pushes point streak to 14, lifts Sharks past Golden Knights in shootout",
+      "description": "Ties team record, scores lone goal in tiebreaker to give San Jose sixth win in row",
+      "publishedAt": "2026-12-27T06:06:05.044000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798351504/prd/nembjtutjkgbamo77qdn",
+      "imageCheckedAt": "2026-12-27T07:05:04.597874+00:00"
     },
     {
       "title": "Forsberg makes 31 saves, Kings blank Mammoth Dec 27, 2026",
@@ -354,15 +310,70 @@
       "imageCheckedAt": "2026-12-27T07:05:04.607741+00:00"
     },
     {
-      "title": "Celebrini pushes point streak to 14, lifts Sharks past Golden Knights in shootout Dec 27, 2026",
-      "url": "https://www.nhl.com/news/vegas-golden-knights-san-jose-sharks-game-recap-december-26-2026",
+      "title": "Thompson has 4 points, Sabres win 7th straight Dec 27, 2026",
+      "url": "https://www.nhl.com/news/new-jersey-devils-buffalo-sabres-game-recap-december-26-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Celebrini pushes point streak to 14, lifts Sharks past Golden Knights in shootout",
-      "description": "Ties team record, scores lone goal in tiebreaker to give San Jose sixth win in row",
-      "publishedAt": "2026-12-27T06:06:05.044000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798351504/prd/nembjtutjkgbamo77qdn",
-      "imageCheckedAt": "2026-12-27T07:05:04.597874+00:00"
+      "headline": "Thompson has four points, Sabres defeat Devils for seventh straight win",
+      "description": "Doan gets two goals, assist for Buffalo; New Jersey drops third in row",
+      "publishedAt": "2026-12-27T04:32:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798340281/prd/loqonlr4vkluteusova6",
+      "imageCheckedAt": "2026-12-27T07:05:04.463896+00:00"
+    },
+    {
+      "title": "WJC roundup: Cootes get hat trick in Canada win Dec 27, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-1-december-26-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "World Junior Championship roundup: Cootes scores hat trick to lead Canada past Switzerland",
+      "publishedAt": "2026-12-27T03:20:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/al0hwxbs1ywai9z9gu34",
+      "description": "Wyttenbach has two goals, two assists for United States in win against Germany",
+      "imageCheckedAt": "2026-12-27T16:16:55.986337+00:00"
+    },
+    {
+      "title": "Projected lineups, starting goalies for today Dec 27, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
+    },
+    {
+      "title": "2027 World Junior Championship schedule, results Dec 26, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "2027 World Junior Championship schedule, results",
+      "publishedAt": "2026-12-26T20:42:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797770886/prd/ixmw1zz8p87agj3jc4rp",
+      "description": "Tournament runs until Jan. 5 in Edmonton and Red Deer, Alberta",
+      "imageCheckedAt": "2026-12-27T16:16:55.962539+00:00"
+    },
+    {
+      "title": "Middleton’s go-ahead goal helps Flames top Canucks to end five-game skid Dec 27, 2026",
+      "url": "https://www.nhl.com/news/vancouver-canucks-calgary-flames-game-recap-december-26-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Middleton’s go-ahead goal helps Flames top Canucks to end five-game skid",
+      "description": "Defenseman breaks tie at 13:35 of third, Nemec has goal, assist",
+      "publishedAt": "2026-12-27T05:56:54.152000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/meo87muf4ytccoskx5sy",
+      "imageCheckedAt": "2026-12-27T07:05:04.506574+00:00"
+    },
+    {
+      "title": "Tuch has hat trick, Capitals score four in second to top Blue Jackets Dec 27, 2026",
+      "url": "https://www.nhl.com/news/columbus-blue-jackets-washington-capitals-game-recap-december-26-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Tuch has hat trick, Capitals score four in second to top Blue Jackets",
+      "description": "Sandin gets three points for Washington; Johnson scores twice for Columbus",
+      "publishedAt": "2026-12-27T05:24:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798342133/prd/qbrhpbe6hheehr33qeon",
+      "imageCheckedAt": "2026-12-27T07:05:04.486694+00:00"
     },
     {
       "title": "Canadiens recover, top Maple Leafs in OT after Matthews ties it late Dec 27, 2026",
@@ -376,15 +387,15 @@
       "imageCheckedAt": "2026-12-27T07:05:04.582896+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 27, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "title": "Barron has go-ahead goal in third period, Jets hand Wild third straight loss Dec 27, 2026",
+      "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-26-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
+      "headline": "Barron has go-ahead goal in third period, Jets hand Wild third straight loss",
+      "description": "Winnipeg is 5-3-0 in past eight; Hughes extends point streak to six games for Minnesota",
+      "publishedAt": "2026-12-27T04:39:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798341009/prd/laogptrwh8ixer6dqlcl",
+      "imageCheckedAt": "2026-12-27T07:05:04.431581+00:00"
     },
     {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 26, 2026",
@@ -517,17 +528,6 @@
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
       "imageCheckedAt": "2026-12-27T07:05:04.666020+00:00"
-    },
-    {
-      "title": "NHL EDGE stats for 2026 NHL Global Series Germany Dec 18, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-global-series-germany-ottawa-senators-chicago-blackhawks-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
-      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
-      "publishedAt": "2026-12-18T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
-      "imageCheckedAt": "2026-12-27T07:05:06.599818+00:00"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-27T20:42:16.865128+00:00",
+  "updatedAt": "2026-12-27T23:44:49.792629+00:00",
   "articles": [
+    {
+      "title": "MS20: Češi zvládli i druhý test s outsiderem Juniorská reprezentace jasně přehrála Lotyšsko a zdolala ho 4:1 27. pro 2026",
+      "url": "https://www.nhl.com/cs/news/druhy-den-na-ms20-cesko-lotyssko",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "MS20: Češi zvládli i druhý test s outsiderem",
+      "publishedAt": "2026-12-27T22:34:10.906000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xd4yjaxgssdunmkdvqux",
+      "description": "Juniorská reprezentace jasně přehrála Lotyšsko a zdolala ho 4:1",
+      "imageCheckedAt": "2026-12-27T23:44:49.344179+00:00"
+    },
+    {
+      "title": "Mrázek míří do Švýcarska, bude chytat za Biel Český gólman nedostal nabídku z NHL, v níž odchytal 14 sezon a 438 zápasů 27. pro 2026",
+      "url": "https://www.nhl.com/cs/news/petr-mrazek-miri-do-svycarska",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Mrázek míří do Švýcarska, bude chytat za Biel",
+      "publishedAt": "2026-12-27T21:29:37.934000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ntjr0vz3x8sx2zemnlvq",
+      "description": "Český gólman nedostal nabídku z NHL, v níž odchytal 14 sezon a 438 zápasů",
+      "imageCheckedAt": "2026-12-27T23:44:49.336781+00:00"
+    },
     {
       "title": "Bartečko: Kluci ze Slovenska jsou v NCDC průměr Mistr světa z Göteborgu a bývalý hráč NHL pracuje jako kouč v nižší americké juniorské soutěži 27. pro 2026",
       "url": "https://www.nhl.com/cs/news/rozhovor-s-lubosem-barteckem",
@@ -24,7 +46,7 @@
       "imageCheckedAt": "2026-12-27T16:16:55.709798+00:00"
     },
     {
-      "title": "Boston přerušil sérii porážek, táhli ho Češi Bruins porazili po přestávce Islanders 5:2. Zacha pomohl dvěma góly, Pastrňák dvěma nahrávkami 27. pro 2026",
+      "title": "Boston přerušil sérii porážek, táhli ho Češi 27. pro 2026",
       "url": "https://www.nhl.com/cs/news/zacha-dal-dva-goly-x0962",
       "language": "cs",
       "source": "NHL.com",
@@ -35,7 +57,7 @@
       "imageCheckedAt": "2026-12-27T07:05:04.216199+00:00"
     },
     {
-      "title": "Čtyři starty, tři výhry. Dobeš znovu nabírá obrátky Český gólman zazářil při výhře nad Torontem 30 zákroky, Montreal ale ztratil Larkina se Slafkovským 27. pro 2026",
+      "title": "Čtyři starty, tři výhry. Dobeš znovu nabírá obrátky 27. pro 2026",
       "url": "https://www.nhl.com/cs/news/dobes-30-zakroky-jistil-dalsi-uspech-montrealu",
       "language": "cs",
       "source": "NHL.com",
@@ -77,17 +99,6 @@
       "publishedAt": "2026-12-24T13:45:17.416000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/rxhsjyhqvgzxbfmmrfkt",
       "imageCheckedAt": "2026-12-24T16:33:47.075494+00:00"
-    },
-    {
-      "title": "Vejmelka našel formu. Winter Classic je obrovská motivace, říká 23. pro 2026",
-      "url": "https://www.nhl.com/cs/news/karel-vejmelka-se-tesi-na-winter-classic",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Vejmelka našel formu. Winter Classic je obrovská motivace, říká",
-      "description": "Český gólman funguje v Utahu i jako mentor pro nováčka Cossu. Starší mají předávat know how, uvedl",
-      "publishedAt": "2026-12-23T16:05:15.140000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/mioddbpffmvlmwqsubrp",
-      "imageCheckedAt": "2026-12-23T16:41:27.046609+00:00"
     },
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -143,6 +154,17 @@
       "publishedAt": "2026-12-23T18:12:57.164000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/pigkyescts7rv7pwdeat",
       "imageCheckedAt": "2026-12-23T21:16:15.482264+00:00"
+    },
+    {
+      "title": "Vejmelka našel formu. Winter Classic je obrovská motivace, říká 23. pro 2026",
+      "url": "https://www.nhl.com/cs/news/karel-vejmelka-se-tesi-na-winter-classic",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Vejmelka našel formu. Winter Classic je obrovská motivace, říká",
+      "description": "Český gólman funguje v Utahu i jako mentor pro nováčka Cossu. Starší mají předávat know how, uvedl",
+      "publishedAt": "2026-12-23T16:05:15.140000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/mioddbpffmvlmwqsubrp",
+      "imageCheckedAt": "2026-12-23T16:41:27.046609+00:00"
     },
     {
       "title": "Krize Bruins nekončí, zářil Schaefer 23. pro 2026",
@@ -244,37 +266,26 @@
       "imageCheckedAt": "2026-12-22T10:22:13.001791+00:00"
     },
     {
-      "title": "Vánoční divočina. Blues ovládli přestřelku 22. pro 2026",
-      "url": "https://www.nhl.com/cs/news/blues-vyhrali-dvanactigolovou-prestrelku-na-floride",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Vánoční divočina. Blues ovládli přestřelku",
-      "description": "Na Floridě padlo 12 gólů, z toho šest v přesilovkách. Tohle si doma pod stromeček nedám, řekl domácí kouč Maurice",
-      "publishedAt": "2026-12-22T06:08:32.102000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/i4i6p806qquhxvzaptq5",
-      "imageCheckedAt": "2026-12-22T10:22:12.970612+00:00"
-    },
-    {
-      "title": "V Mariových stopách. Crosby vede mladé Penguins jako kdysi Lemieux 21. pro 2026",
-      "url": "https://www.nhl.com/cs/news/crosby-je-pro-mlade-penguins-lidr-jako-kdysi-lemieux",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "V Mariových stopách. Crosby vede mladé Penguins jako kdysi Lemieux",
-      "description": "Současný kapitán Pittsburghu šéfuje partě jinochů, podobá se to dávné roli čísla 66",
-      "publishedAt": "2026-12-21T21:53:55.090000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tvhvsa3xxm1hlpj7g1da",
-      "imageCheckedAt": "2026-12-21T22:33:27.076828+00:00"
-    },
-    {
-      "title": "Kane returns from injury for Blackhawks Forward back against Flyers after missing 11 games; Byram still unavailable Dec 27, 2026",
-      "url": "https://www.nhl.com/news/patrick-kane-returning-for-chicago-blackhawks-against-philadelphia-flyers",
+      "title": "Projected lineups, starting goalies for today Latest line combinations, defense pairs, injury news from NHL.com writers Dec 27, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Kane expected to return from lower-body injury for Blackhawks",
-      "description": "Forward likely to play against Flyers after missing 11 games; Byram still unavailable",
-      "publishedAt": "2026-12-27T16:36:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/u5nrnklbzhvh2wtdfrss",
-      "imageCheckedAt": "2026-12-27T19:40:04.749662+00:00"
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
+    },
+    {
+      "title": "Nazar scores twice late, Blackhawks defeat Flyers Dec 27, 2026",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-recap-december-27-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Nazar scores twice late, Blackhawks defeat Flyers",
+      "publishedAt": "2026-12-27T22:57:25.148000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/jvdxzm3yvvqy6l0detem",
+      "description": "Knight makes 20 saves in return for Chicago; Philadelphia’s point streak ends at six",
+      "imageCheckedAt": "2026-12-27T23:44:49.709575+00:00"
     },
     {
       "title": "Status Report: Larkin, Slafkovsky out for Habs tonight Dec 27, 2026",
@@ -288,26 +299,15 @@
       "imageCheckedAt": "2026-12-27T16:16:56.054413+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 27, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "title": "WJC roundup: Czechia eases past Latvia to start Day 2 Dec 27, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-2-december-27-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
-    },
-    {
-      "title": "On Tap: Day 2 of 2027 World Junior Championship Dec 27, 2026",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-27-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "On Tap: Day 2 of 2027 World Junior Championship",
-      "description": "Latvia opens against Czechia; Switzerland, Norway try to rebound from losses",
-      "publishedAt": "2026-12-27T14:18:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/gjzju909urr64urvp4oi",
-      "imageCheckedAt": "2026-12-27T16:16:56.067479+00:00"
+      "headline": "World Junior Championship roundup: Czechia defeats Latvia for second win",
+      "publishedAt": "2026-12-27T23:20:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xd4yjaxgssdunmkdvqux",
+      "description": "Gets three goals from 2027 Draft eligible players; Maple Leafs prospect makes 45 saves in loss",
+      "imageCheckedAt": "2026-12-27T23:44:49.662706+00:00"
     },
     {
       "title": "Robertson, Rantanen each out ‘weeks’ for Stars Dec 27, 2026",
@@ -398,17 +398,6 @@
       "imageCheckedAt": "2026-12-27T07:05:04.582896+00:00"
     },
     {
-      "title": "Barron has go-ahead goal in third period, Jets hand Wild third straight loss Dec 27, 2026",
-      "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-26-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Barron has go-ahead goal in third period, Jets hand Wild third straight loss",
-      "description": "Winnipeg is 5-3-0 in past eight; Hughes extends point streak to six games for Minnesota",
-      "publishedAt": "2026-12-27T04:39:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798341009/prd/laogptrwh8ixer6dqlcl",
-      "imageCheckedAt": "2026-12-27T07:05:04.431581+00:00"
-    },
-    {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 27, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
@@ -442,17 +431,6 @@
       "imageCheckedAt": "2026-12-26T01:14:58.587681+00:00"
     },
     {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 23, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
-    },
-    {
       "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 23, 2026",
       "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
       "language": "en",
@@ -462,6 +440,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
       "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 23, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
     },
     {
       "title": "Fantasy hockey top 10 waiver wire pickups Dec 21, 2026",
@@ -497,17 +486,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
-      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
-      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
-      "publishedAt": "2026-11-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
-      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
-    },
-    {
       "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
@@ -519,14 +497,36 @@
       "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
     },
     {
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
+      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
+      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
+      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
+      "imageCheckedAt": "2026-12-27T23:44:49.790056+00:00"
+    },
+    {
       "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
       "language": "en",
       "source": "NHL.com",
       "headline": "Fantasy hockey keeper / dynasty rankings",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
-      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
       "imageCheckedAt": "2026-12-27T20:42:16.862929+00:00"
     }
   ]

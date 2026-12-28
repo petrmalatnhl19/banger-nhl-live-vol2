@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T06:06:56.871905+00:00",
+  "updatedAt": "2026-12-28T06:54:51.188319+00:00",
   "articles": [
     {
-      "title": "MS20: Češi zvládli i druhý test s outsiderem Juniorská reprezentace jasně přehrála Lotyšsko a zdolala ho 4:1 27. pro 2026",
-      "url": "https://www.nhl.com/cs/news/druhy-den-na-ms20-cesko-lotyssko",
+      "title": "Na lavičce Maple Leafs nahradil Hillera Gallant 28. pro 2026",
+      "url": "https://www.nhl.com/cs/news/hiller-skoncil-na-lavicce-maple-leafs-nahradil-jej-gallant",
       "language": "cs",
       "source": "NHL.com",
-      "headline": "MS20: Češi zvládli i druhý test s outsiderem",
-      "description": "Juniorská reprezentace jasně přehrála Lotyšsko a zdolala ho 4:1",
-      "publishedAt": "2026-12-27T22:34:10.906000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xd4yjaxgssdunmkdvqux",
-      "imageCheckedAt": "2026-12-27T23:44:49.344179+00:00"
+      "headline": "Na lavičce Maple Leafs nahradil Hillera Gallant",
+      "description": "Toronto má bilanci 12-21-7 a je poslední ve Východní konferenci",
+      "publishedAt": "2026-12-28T06:02:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798432601/prd/mpdorpohsiuxvabpo3vm",
+      "imageCheckedAt": "2026-12-28T06:06:55.789462+00:00"
     },
     {
-      "title": "Mrázek míří do Švýcarska, bude chytat za Biel Český gólman nedostal nabídku z NHL, v níž odchytal 14 sezon a 438 zápasů 27. pro 2026",
+      "title": "Mrázek míří do Švýcarska, bude chytat za Biel 27. pro 2026",
       "url": "https://www.nhl.com/cs/news/petr-mrazek-miri-do-svycarska",
       "language": "cs",
       "source": "NHL.com",
@@ -24,18 +24,7 @@
       "imageCheckedAt": "2026-12-27T23:44:49.336781+00:00"
     },
     {
-      "title": "Bartečko: Kluci ze Slovenska jsou v NCDC průměr Mistr světa z Göteborgu a bývalý hráč NHL pracuje jako kouč v nižší americké juniorské soutěži 27. pro 2026",
-      "url": "https://www.nhl.com/cs/news/rozhovor-s-lubosem-barteckem",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Bartečko: Kluci ze Slovenska jsou v NCDC průměr",
-      "description": "Mistr světa z Göteborgu a bývalý hráč NHL pracuje jako kouč v nižší americké juniorské soutěži",
-      "publishedAt": "2026-12-27T18:25:37.632000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xw9dogacwedffvtv9fic",
-      "imageCheckedAt": "2026-12-27T19:40:04.496162+00:00"
-    },
-    {
-      "title": "Milníky na dohled: Mety loví Nečas, Hertl i Vejmelka Ovečkin sahá po 1700. Zajímavá čísla nabízí silvestrovský Winter Classic 27. pro 2026",
+      "title": "Milníky na dohled: Mety loví Nečas, Hertl i Vejmelka 27. pro 2026",
       "url": "https://www.nhl.com/cs/news/hertl-i-vejmelka-lovi-milniky",
       "language": "cs",
       "source": "NHL.com",
@@ -44,17 +33,6 @@
       "publishedAt": "2026-12-27T15:30:45.791000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/pkuwfs4s4v6lvnwz7wgx",
       "imageCheckedAt": "2026-12-27T16:16:55.709798+00:00"
-    },
-    {
-      "title": "Na lavičce Maple Leafs nahradil Hillera Gallant 28. pro 2026",
-      "url": "https://www.nhl.com/cs/news/hiller-skoncil-na-lavicce-maple-leafs-nahradil-jej-gallant",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Na lavičce Maple Leafs nahradil Hillera Gallant",
-      "publishedAt": "2026-12-28T06:02:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798432601/prd/mpdorpohsiuxvabpo3vm",
-      "description": "Toronto má bilanci 12-21-7 a je poslední ve Východní konferenci",
-      "imageCheckedAt": "2026-12-28T06:06:55.789462+00:00"
     },
     {
       "title": "Boston přerušil sérii porážek, táhli ho Češi 27. pro 2026",
@@ -117,10 +95,32 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Boston: Další výhra i Pastrňákův gól",
+      "description": "Český kapitán se trefil po devíti utkáních a pomohl týmu uspět na ledě trápících se Devils",
       "publishedAt": "2026-12-28T06:01:24.291000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zx7p0qblauvmi0qqyhqy",
-      "description": "Český kapitán se trefil po devíti utkáních a pomohl týmu uspět na ledě trápících se Devils",
       "imageCheckedAt": "2026-12-28T06:06:55.761700+00:00"
+    },
+    {
+      "title": "MS20: Češi zvládli i druhý test s outsiderem 27. pro 2026",
+      "url": "https://www.nhl.com/cs/news/druhy-den-na-ms20-cesko-lotyssko",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "MS20: Češi zvládli i druhý test s outsiderem",
+      "description": "Juniorská reprezentace jasně přehrála Lotyšsko a zdolala ho 4:1",
+      "publishedAt": "2026-12-27T22:34:10.906000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xd4yjaxgssdunmkdvqux",
+      "imageCheckedAt": "2026-12-27T23:44:49.344179+00:00"
+    },
+    {
+      "title": "Bartečko: Kluci ze Slovenska jsou v NCDC průměr 27. pro 2026",
+      "url": "https://www.nhl.com/cs/news/rozhovor-s-lubosem-barteckem",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Bartečko: Kluci ze Slovenska jsou v NCDC průměr",
+      "description": "Mistr světa z Göteborgu a bývalý hráč NHL pracuje jako kouč v nižší americké juniorské soutěži",
+      "publishedAt": "2026-12-27T18:25:37.632000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xw9dogacwedffvtv9fic",
+      "imageCheckedAt": "2026-12-27T19:40:04.496162+00:00"
     },
     {
       "title": "Zastávka číslo sedm. Rozjetí Sabres svalili i Devils 27. pro 2026",
@@ -266,14 +266,14 @@
       "imageCheckedAt": "2026-12-22T17:36:50.799736+00:00"
     },
     {
-      "title": "Hiller fired as Maple Leafs coach, replaced by Gallant Toronto is 12-21-7, last in Eastern Conference Dec 28, 2026",
+      "title": "Hiller fired as Maple Leafs coach, replaced by Gallant Toronto is 12-21-7, last in Eastern Conference after losing past seven games Dec 28, 2026",
       "url": "https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant",
       "language": "en",
       "source": "NHL.com",
       "headline": "Hiller fired as Maple Leafs coach, replaced by Gallant",
+      "description": "Toronto is 12-21-7, last in Eastern Conference",
       "publishedAt": "2026-12-28T04:38:26.298000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798432601/prd/mpdorpohsiuxvabpo3vm",
-      "description": "Toronto is 12-21-7, last in Eastern Conference",
       "imageCheckedAt": "2026-12-28T06:06:56.068814+00:00"
     },
     {
@@ -293,20 +293,20 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Carlsson has three points, lifts Ducks past Avalanche",
+      "description": "Husso leaves  late in second period with injury for Anaheim; MacKinnon scores twice for Colorado",
       "publishedAt": "2026-12-28T05:15:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798429545/prd/ei6gnyjhnfke1qhe1xfk",
-      "description": "Husso leaves  late in second period with injury for Anaheim; MacKinnon scores twice for Colorado",
       "imageCheckedAt": "2026-12-28T06:06:56.176833+00:00"
     },
     {
-      "title": "DiPietro, Bruins hand slumping Devils 4th straight loss Dec 28, 2026",
+      "title": "DiPietro, Bruins hand Devils 4th straight loss Dec 28, 2026",
       "url": "https://www.nhl.com/news/boston-bruins-new-jersey-devils-game-recap-december-27-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "DiPietro, Bruins hand Devils 4th straight loss",
+      "description": "Goalie makes 33 saves for Boston; Hamilton scores for New Jersey",
       "publishedAt": "2026-12-28T03:50:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798425951/prd/toz0satkrkpsugesjgpi",
-      "description": "Goalie makes 33 saves for Boston; Hamilton scores for New Jersey",
       "imageCheckedAt": "2026-12-28T06:06:56.146748+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Lafreniere, Miller each has goal, assist, Rangers cool off Blues",
+      "description": "Korpisalo makes 27 saves for New York; St. Louis’ winning streak ends at four",
       "publishedAt": "2026-12-28T02:13:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798418899/prd/vfaoypefhmcnhyy1dd58",
-      "description": "Korpisalo makes 27 saves for New York; St. Louis’ winning streak ends at four",
       "imageCheckedAt": "2026-12-28T06:06:56.171050+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Varlamov makes 30 saves, Islanders edge Senators",
+      "description": "New York goaltender starts on consecutive days for first time this season with Sorokin day to day",
       "publishedAt": "2026-12-28T03:57:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798429832/prd/nfz3yvj7ack5uvr8vahu",
-      "description": "New York goaltender starts on consecutive days for first time this season with Sorokin day to day",
       "imageCheckedAt": "2026-12-28T06:06:56.181925+00:00"
     },
     {
@@ -359,9 +359,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Bolduc scores in OT again, Canadiens’ point streak hits eight in win against Stars",
+      "description": "Wins it late in Montreal’s first game without Larkin, Slafkovsky; Johnston scores twice for Dallas",
       "publishedAt": "2026-12-28T04:37:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798427540/prd/tddvnililtdkv7omzetw",
-      "description": "Wins it late in Montreal’s first game without Larkin, Slafkovsky; Johnston scores twice for Dallas",
       "imageCheckedAt": "2026-12-28T06:06:56.165267+00:00"
     },
     {
@@ -370,9 +370,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "McDavid scores in OT to lift Oilers past Blue Jackets, pushes point streak to 16",
+      "description": "Ends it on power play at 1:21, gets two assists for Edmonton, which has won four in row",
       "publishedAt": "2026-12-28T03:34:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798422017/prd/pa5tynhosl41mxtzhz6e",
-      "description": "Ends it on power play at 1:21, gets two assists for Edmonton, which has won four in row",
       "imageCheckedAt": "2026-12-28T06:06:56.199661+00:00"
     },
     {
@@ -420,17 +420,6 @@
       "imageCheckedAt": "2026-12-26T01:14:58.587681+00:00"
     },
     {
-      "title": "Fantasy hockey top 50 defenseman rankings Dec 23, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
-    },
-    {
       "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 23, 2026",
       "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
       "language": "en",
@@ -440,6 +429,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
       "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 50 defenseman rankings Dec 23, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
     },
     {
       "title": "Fantasy hockey top 10 waiver wire pickups Dec 21, 2026",
@@ -475,17 +475,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
-      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
-      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
-      "publishedAt": "2026-11-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
-      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
-    },
-    {
       "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
@@ -497,15 +486,15 @@
       "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
     },
     {
-      "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey keeper / dynasty rankings",
-      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
-      "imageCheckedAt": "2026-12-27T20:42:16.862929+00:00"
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "description": "Fowler front-runner for Calder Trophy; Wild have candidates for multiple trophies",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
+      "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     },
     {
       "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
@@ -519,14 +508,25 @@
       "imageCheckedAt": "2026-12-27T23:44:49.790056+00:00"
     },
     {
+      "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey keeper / dynasty rankings",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
+      "imageCheckedAt": "2026-12-27T20:42:16.862929+00:00"
+    },
+    {
       "title": "NHL EDGE stats for 2026 NHL Global Series Germany Dec 18, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-global-series-germany-ottawa-senators-chicago-blackhawks-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
+      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
       "publishedAt": "2026-12-18T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
-      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
       "imageCheckedAt": "2026-12-28T06:06:56.870650+00:00"
     }
   ]

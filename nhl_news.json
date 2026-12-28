@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:44:49.792629+00:00",
+  "updatedAt": "2026-12-28T00:19:24.947556+00:00",
   "articles": [
     {
       "title": "MS20: Češi zvládli i druhý test s outsiderem Juniorská reprezentace jasně přehrála Lotyšsko a zdolala ho 4:1 27. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "MS20: Češi zvládli i druhý test s outsiderem",
+      "description": "Juniorská reprezentace jasně přehrála Lotyšsko a zdolala ho 4:1",
       "publishedAt": "2026-12-27T22:34:10.906000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xd4yjaxgssdunmkdvqux",
-      "description": "Juniorská reprezentace jasně přehrála Lotyšsko a zdolala ho 4:1",
       "imageCheckedAt": "2026-12-27T23:44:49.344179+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Mrázek míří do Švýcarska, bude chytat za Biel",
+      "description": "Český gólman nedostal nabídku z NHL, v níž odchytal 14 sezon a 438 zápasů",
       "publishedAt": "2026-12-27T21:29:37.934000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ntjr0vz3x8sx2zemnlvq",
-      "description": "Český gólman nedostal nabídku z NHL, v níž odchytal 14 sezon a 438 zápasů",
       "imageCheckedAt": "2026-12-27T23:44:49.336781+00:00"
     },
     {
@@ -266,7 +266,18 @@
       "imageCheckedAt": "2026-12-22T10:22:13.001791+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Latest line combinations, defense pairs, injury news from NHL.com writers Dec 27, 2026",
+      "title": "Larkin, Slafkovsky each out 4-6 weeks for Canadiens Forwards sustained lower-body injuries in win against Maple Leafs on Saturday Dec 28, 2026",
+      "url": "https://www.nhl.com/news/dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Larkin, Slafkovsky each out 4-6 weeks for Canadiens",
+      "publishedAt": "2026-12-28T00:09:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798383623/prd/njgmtpnpojd5w0a7wztf",
+      "description": "Forwards sustained lower-body injuries in win against Maple Leafs on Saturday",
+      "imageCheckedAt": "2026-12-28T00:19:24.945026+00:00"
+    },
+    {
+      "title": "Projected lineups, starting goalies for tonight Dec 27, 2026",
       "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
@@ -277,18 +288,18 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "Nazar scores twice late, Blackhawks defeat Flyers Dec 27, 2026",
+      "title": "Nazar scores twice late, Blackhawks defeat Flyers Dec 28, 2026",
       "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-recap-december-27-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "Nazar scores twice late, Blackhawks defeat Flyers",
+      "description": "Knight makes 20 saves in return for Chicago; Philadelphia’s point streak ends at six",
       "publishedAt": "2026-12-27T22:57:25.148000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/jvdxzm3yvvqy6l0detem",
-      "description": "Knight makes 20 saves in return for Chicago; Philadelphia’s point streak ends at six",
       "imageCheckedAt": "2026-12-27T23:44:49.709575+00:00"
     },
     {
-      "title": "Status Report: Larkin, Slafkovsky out for Habs tonight Dec 27, 2026",
+      "title": "Status Report: Swayman out for Bruins with illness Dec 28, 2026",
       "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-27-2026",
       "language": "en",
       "source": "NHL.com",
@@ -304,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "World Junior Championship roundup: Czechia defeats Latvia for second win",
+      "description": "Gets three goals from 2027 Draft eligible players; Maple Leafs prospect makes 45 saves in loss",
       "publishedAt": "2026-12-27T23:20:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xd4yjaxgssdunmkdvqux",
-      "description": "Gets three goals from 2027 Draft eligible players; Maple Leafs prospect makes 45 saves in loss",
       "imageCheckedAt": "2026-12-27T23:44:49.662706+00:00"
     },
     {
@@ -319,17 +330,6 @@
       "publishedAt": "2026-12-27T16:25:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798308501/prd/nbwlrihksxyt5gofsxey",
       "imageCheckedAt": "2026-12-27T19:40:04.743880+00:00"
-    },
-    {
-      "title": "Trocheck can’t wait for Winter Classic with Mammoth Dec 27, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/utah-mammoth-vincent-trocheck-cannot-wait-for-nhl-winter-classic-against-colorado-avalanche",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Trocheck can’t wait for Winter Classic with Mammoth against Avalanche",
-      "description": "Forward who has played in two previous outdoor games finds home in Utah",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798036880/prd/fhwphgpm3q52jay7qhaw",
-      "imageCheckedAt": "2026-12-27T19:40:04.809101+00:00"
     },
     {
       "title": "2027 World Junior Championship schedule, results Dec 27, 2026",
@@ -431,17 +431,6 @@
       "imageCheckedAt": "2026-12-26T01:14:58.587681+00:00"
     },
     {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 23, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
-    },
-    {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 23, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
       "language": "en",
@@ -451,6 +440,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
       "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 23, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy hockey top 10 waiver wire pickups Dec 21, 2026",
@@ -508,17 +508,6 @@
       "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
     },
     {
-      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
-      "publishedAt": "2026-12-11T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
-      "imageCheckedAt": "2026-12-27T23:44:49.790056+00:00"
-    },
-    {
       "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
       "language": "en",
@@ -528,6 +517,17 @@
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
       "imageCheckedAt": "2026-12-27T20:42:16.862929+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
+      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
+      "publishedAt": "2026-12-11T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
+      "imageCheckedAt": "2026-12-27T23:44:49.790056+00:00"
     }
   ]
 }

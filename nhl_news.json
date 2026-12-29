@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:10:25.977202+00:00",
+  "updatedAt": "2026-12-29T17:34:49.297279+00:00",
   "articles": [
     {
       "title": "Hokej hned po přípitku. Utah chystá silvestrovskou parádu Při Discover NHL Winter Classic se pod horskými štíty utkají Mammoth s Avalanche, budou u toho i Vejmelka s Nečasem 29. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Hokej hned po přípitku. Utah chystá silvestrovskou parádu",
+      "description": "Při Discover NHL Winter Classic se pod horskými štíty utkají Mammoth s Avalanche, budou u toho i Vejmelka s Nečasem",
       "publishedAt": "2026-12-29T16:31:31.595000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/onpqol3lnnamx0wdgnjh",
-      "description": "Při Discover NHL Winter Classic se pod horskými štíty utkají Mammoth s Avalanche, budou u toho i Vejmelka s Nečasem",
       "imageCheckedAt": "2026-12-29T17:10:25.443478+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Děmidov postoupil operaci kotníku",
+      "description": "Ruský útočník Montrealu bude mimo hru nejméně čtyři týdny",
       "publishedAt": "2026-12-29T16:51:42.036000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798561028/prd/jvvx5thbxc6tk2dh8z1z",
-      "description": "Ruský útočník Montrealu bude mimo hru nejméně čtyři týdny",
       "imageCheckedAt": "2026-12-29T17:10:25.462649+00:00"
     },
     {
@@ -29,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Gallant chce s Torontem vyhrávat co nejvíc",
+      "description": "Zkušený kouč převzal Maple Leafs a věří, že trápící se tým dokáže vrátit na úspěšnou vlnu",
       "publishedAt": "2026-12-29T15:56:42.144000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dgooctvdtlulanxvgv1j",
-      "description": "Zkušený kouč převzal Maple Leafs a věří, že trápící se tým dokáže vrátit na úspěšnou vlnu",
       "imageCheckedAt": "2026-12-29T17:10:25.401913+00:00"
     },
     {
@@ -40,9 +40,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Hejduk: Při Winter Classic se zapotí kustodi",
+      "description": "Někdejší hvězdný útočník píše v blogu pro NHL.com/cs o zápase pod širým nebem i o českých juniorech",
       "publishedAt": "2026-12-29T15:50:26.615000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xofkwalesiwc2l88vb2t",
-      "description": "Někdejší hvězdný útočník píše v blogu pro NHL.com/cs o zápase pod širým nebem i o českých juniorech",
       "imageCheckedAt": "2026-12-29T17:10:25.657722+00:00"
     },
     {
@@ -51,9 +51,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Na hraně zítřka. Češi a Slováci chtějí mezi stálé hráče NHL",
+      "description": "Výlet na farmu: Dvorský, Jiříček, nebo Ivan už okusili velkou zámořskou scénu, teď usilují o pevné místo",
       "publishedAt": "2026-12-29T14:36:48.225000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/u5lesh6qthcp9dnqf315",
-      "description": "Výlet na farmu: Dvorský, Jiříček, nebo Ivan už okusili velkou zámořskou scénu, teď usilují o pevné místo",
       "imageCheckedAt": "2026-12-29T17:10:25.481587+00:00"
     },
     {
@@ -271,9 +271,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Demidov has ankle surgery, out at least four weeks for Canadiens",
+      "description": "Forward has been limited to five games this season; Montreal also without Larkin, Slafkovsky",
       "publishedAt": "2026-12-29T15:37:40.890000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798561028/prd/jvvx5thbxc6tk2dh8z1z",
-      "description": "Forward has been limited to five games this season; Montreal also without Larkin, Slafkovsky",
       "imageCheckedAt": "2026-12-29T17:10:25.960627+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Hiller firing on players, Maple Leafs captain Matthews says",
+      "description": "Gallant will take as coach over 40 games into season, debut vs. Ducks",
       "publishedAt": "2026-12-28T22:35:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798496786/prd/lmtrmxsow1zgikb10dbf",
-      "description": "Gallant will take as coach over 40 games into season, debut vs. Ducks",
       "imageCheckedAt": "2026-12-29T17:10:25.952921+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL Status Report: Fantilli could return for Blue Jackets",
+      "description": "Guentzel questionable for Lightning; Bourque placed on injured reserve by Predators",
       "publishedAt": "2026-12-29T16:54:26.801000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798563258/prd/tkayh1wgrz0ruonykjta",
-      "description": "Guentzel questionable for Lightning; Bourque placed on injured reserve by Predators",
       "imageCheckedAt": "2026-12-29T17:10:25.900395+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Ovechkin shown 'respect' by Oilers after getting 1,700th point",
+      "description": "Edmonton shakes hands postgame with Capitals legend, who became 10th in NHL history to reach milestone",
       "publishedAt": "2026-12-29T05:26:52.763000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798521780/prd/aicmyffkvlgfjnqsot9z",
-      "description": "Edmonton shakes hands postgame with Capitals legend, who became 10th in NHL history to reach milestone",
       "imageCheckedAt": "2026-12-29T17:10:25.974801+00:00"
     },
     {
@@ -348,9 +348,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "2027 World Junior Championship schedule, results",
+      "description": "Tournament runs until Jan. 5 in Edmonton and Red Deer, Alberta",
       "publishedAt": "2026-12-29T02:05:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797770886/prd/ixmw1zz8p87agj3jc4rp",
-      "description": "Tournament runs until Jan. 5 in Edmonton and Red Deer, Alberta",
       "imageCheckedAt": "2026-12-29T17:10:25.893671+00:00"
     },
     {

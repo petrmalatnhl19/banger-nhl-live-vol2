@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:49:13.124584+00:00",
+  "updatedAt": "2026-12-29T23:29:06.344913+00:00",
   "articles": [
     {
       "title": "Nedoceněný hrdina. Kouč DeBoer chválí Paláta Trenér Islanders popisuje přínos zkušeného českého veterána, který nikdy nehraje sobecky 29. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Nedoceněný hrdina. Kouč DeBoer chválí Paláta",
+      "description": "Trenér Islanders popisuje přínos zkušeného českého veterána, který nikdy nehraje sobecky",
       "publishedAt": "2026-12-29T21:55:48.949000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/alang9b6tyckxvnk9som",
-      "description": "Trenér Islanders popisuje přínos zkušeného českého veterána, který nikdy nehraje sobecky",
       "imageCheckedAt": "2026-12-29T22:49:12.522164+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "MS20: Češi jsou stoprocentní, zdolali i Švýcarsko",
+      "description": "Nestrašil táhl juniory k výhře 4:1 dvěma góly, Mrtka oslavil návrat asistencí",
       "publishedAt": "2026-12-29T22:22:20.203000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798578445/prd/rnrz3kjkarjtngbf5j27",
-      "description": "Nestrašil táhl juniory k výhře 4:1 dvěma góly, Mrtka oslavil návrat asistencí",
       "imageCheckedAt": "2026-12-29T22:49:12.491270+00:00"
     },
     {
@@ -29,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Swayman se po potížích se srdcem vrátil k Bruins",
+      "description": "Bostonský gólman vynechal dva zápasy, po vyšetřeních se cítí stoprocentně. Bylo to ale děsivé, přiznal",
       "publishedAt": "2026-12-29T20:32:20.503000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tio4enosthpgfra9ii6a",
-      "description": "Bostonský gólman vynechal dva zápasy, po vyšetřeních se cítí stoprocentně. Bylo to ale děsivé, přiznal",
       "imageCheckedAt": "2026-12-29T22:49:12.720037+00:00"
     },
     {
@@ -271,9 +271,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Swayman back at Bruins practice following heart scare",
+      "description": "Goalie ‘100 percent’ after situation during morning skate Saturday, missed two games",
       "publishedAt": "2026-12-29T19:06:58.728000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798571102/prd/upppjreooxsltcdbu1gw",
-      "description": "Goalie ‘100 percent’ after situation during morning skate Saturday, missed two games",
       "imageCheckedAt": "2026-12-29T22:49:12.931988+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "On Tap: Mammoth seek franchise point streak at home",
+      "description": "MacKinnon looks to stay hot for Avalanche; Gallant to debut as Maple Leafs coach",
       "publishedAt": "2026-12-29T16:20:11.386000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798561129/prd/ayxmpohqrcdiiitlyzc5",
-      "description": "MacKinnon looks to stay hot for Avalanche; Gallant to debut as Maple Leafs coach",
       "imageCheckedAt": "2026-12-29T22:49:13.120502+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "World Junior Championship roundup: Nestrasil helps Czechia remain undefeated",
+      "description": "United States, Canada, defending champion Sweden also in action",
       "publishedAt": "2026-12-29T21:42:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798578445/prd/rnrz3kjkarjtngbf5j27",
-      "description": "United States, Canada, defending champion Sweden also in action",
       "imageCheckedAt": "2026-12-29T22:49:12.922810+00:00"
     },
     {
@@ -420,17 +420,6 @@
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
     },
     {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 29, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
-    },
-    {
       "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 29, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
       "language": "en",
@@ -451,6 +440,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
       "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 29, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy breakout players of 2026 calendar year Dec 29, 2026",
@@ -508,17 +508,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
-      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
-      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
-    },
-    {
       "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
       "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
       "language": "en",
@@ -528,6 +517,17 @@
       "publishedAt": "2026-11-30T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795204988/prd/doss10fn1ggflllfpjlg",
       "imageCheckedAt": "2026-12-07T22:45:29.257118+00:00"
+    },
+    {
+      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
+      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
+      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
     }
   ]
 }

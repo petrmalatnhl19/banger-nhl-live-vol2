@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:50:51.314583+00:00",
+  "updatedAt": "2026-12-30T14:10:51.756308+00:00",
   "articles": [
     {
       "title": "NEDOBYTNÝ KARLŠTEJN",
@@ -7,10 +7,21 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Vejmelka vychytal Mammoth další výhru",
+      "description": "Utah porazil Devils 5:2 a vytvořil nový klubový rekord, když doma bodoval poosmé za sebou",
       "publishedAt": "2026-12-30T07:48:05.066000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/gptxj0ai5rfb5snrpmkc",
-      "description": "Utah porazil Devils 5:2 a vytvořil nový klubový rekord, když doma bodoval poosmé za sebou",
       "imageCheckedAt": "2026-12-30T10:50:51.071991+00:00"
+    },
+    {
+      "title": "Nadějný start. Gallant začal štaci v Torontu výhrou Zkušený kouč se po čtyřech letech vrátil do NHL přemožením Ducks, utnul tím neblahou sérii Maple Leafs 30. pro 2026",
+      "url": "https://www.nhl.com/cs/news/gallant-zacal-v-torontu-vyhrou",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Nadějný start. Gallant začal štaci v Torontu výhrou",
+      "publishedAt": "2026-12-30T11:36:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/r7mwfwm2kzd2kb9ile8f",
+      "description": "Zkušený kouč se po čtyřech letech vrátil do NHL přemožením Ducks, utnul tím neblahou sérii Maple Leafs",
+      "imageCheckedAt": "2026-12-30T14:10:51.113025+00:00"
     },
     {
       "title": "Otočky mu nejdou, Montreal přerušil sérii Canadiens podlehli Columbusu 3:4 a pokud prohrávají po dvou třetinách, uvíznou v problémech 30. pro 2026",
@@ -18,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Otočky mu nejdou, Montreal přerušil sérii",
+      "description": "Canadiens podlehli Columbusu 3:4 a pokud prohrávají po dvou třetinách, uvíznou v problémech",
       "publishedAt": "2026-12-30T07:13:19.060000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/husotapnkzhgznlmeiej",
-      "description": "Canadiens podlehli Columbusu 3:4 a pokud prohrávají po dvou třetinách, uvíznou v problémech",
       "imageCheckedAt": "2026-12-30T10:50:51.088985+00:00"
     },
     {
@@ -255,25 +266,14 @@
       "imageCheckedAt": "2026-12-27T23:44:49.344179+00:00"
     },
     {
-      "title": "Mrázek míří do Švýcarska, bude chytat za Biel 27. pro 2026",
-      "url": "https://www.nhl.com/cs/news/petr-mrazek-miri-do-svycarska",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Mrázek míří do Švýcarska, bude chytat za Biel",
-      "description": "Český gólman nedostal nabídku z NHL, v níž odchytal 14 sezon a 438 zápasů",
-      "publishedAt": "2026-12-27T21:29:37.934000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ntjr0vz3x8sx2zemnlvq",
-      "imageCheckedAt": "2026-12-27T23:44:49.336781+00:00"
-    },
-    {
       "title": "Mammoth rally past Devils with 4 goals in 3rd period Cooley, Lee each has goal, assist for Utah; New Jersey loses fifth straight Dec 30, 2026",
       "url": "https://www.nhl.com/news/new-jersey-devils-utah-mammoth-game-recap-december-29-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "Mammoth rally with four goals in third, defeat Devils in final game before Winter Classic",
+      "description": "Cooley, Lee each has goal, assist for Utah; New Jersey loses fifth straight",
       "publishedAt": "2026-12-30T06:47:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798616611/prd/fgrebnqxfu7rwwaw3cmp",
-      "description": "Cooley, Lee each has goal, assist for Utah; New Jersey loses fifth straight",
       "imageCheckedAt": "2026-12-30T10:50:51.218775+00:00"
     },
     {
@@ -337,9 +337,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Winter Classic blog: MacKenzie Weegar",
+      "description": "Mammoth defenseman discusses comeback win vs. Devils, big Utah sports week",
       "publishedAt": "2026-12-30T06:21:46.183000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798611333/prd/yv5xmq37djhgvoyqcxwl",
-      "description": "Mammoth defenseman discusses comeback win vs. Devils, big Utah sports week",
       "imageCheckedAt": "2026-12-30T10:50:51.286998+00:00"
     },
     {
@@ -387,7 +387,7 @@
       "imageCheckedAt": "2026-12-30T06:05:11.961550+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 29, 2026",
+      "title": "Projected lineups, starting goalies for today Dec 30, 2026",
       "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
@@ -407,17 +407,6 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 29, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 29, 2026",
@@ -440,6 +429,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
       "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 29, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy breakout players of 2026 calendar year Dec 29, 2026",
@@ -497,17 +497,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
-      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
-      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
-    },
-    {
       "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
       "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
       "language": "en",
@@ -519,15 +508,26 @@
       "imageCheckedAt": "2026-12-30T06:05:12.143454+00:00"
     },
     {
-      "title": "Fantasy hockey top 10 rookie rankings for 2026-27 Dec 11, 2026",
-      "url": "https://www.nhl.com/news/nhl-top-10-rookies-in-fantasy-hockey-for-2026-27-season",
+      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 10 rookie rankings for 2026-27",
+      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
+      "description": "Capitals star third rookie defenseman to start season with 28 points in 28 games",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
+      "imageCheckedAt": "2026-12-09T02:08:15.691678+00:00"
+    },
+    {
+      "title": "Fantasy hockey keeper / dynasty rankings Dec 11, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-keeper-dynasty-league-rankings-players-prospects-291137298",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey keeper / dynasty rankings",
       "publishedAt": "2026-12-11T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1791817632/prd/qek5mhbtdtuntlhlxtb8",
-      "description": "Hutson, Fowler, Stenberg lead class; Hughes, Solberg, Nabokov trending up; podcast analysis",
-      "imageCheckedAt": "2026-12-30T10:50:51.312207+00:00"
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1761197306/prd/lugpqsxjo5ljdmz69byr",
+      "description": "Most valuable 25-and-younger players for long-term leagues; season preview podcasts",
+      "imageCheckedAt": "2026-12-30T14:10:51.754802+00:00"
     }
   ]
 }

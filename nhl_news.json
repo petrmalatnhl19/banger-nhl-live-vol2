@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:38:41.889126+00:00",
+  "updatedAt": "2026-12-31T12:24:24.455839+00:00",
   "articles": [
     {
       "title": "Áčko, áčko. McDavid dál boduje, Edmonton sbírá výhry Kapitán Oilers pomohl k výhře nad Bostonem dvěma asistencemi a protáhl bodovou sérii už na 18 zápasů 31. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Áčko, áčko. McDavid dál boduje, Edmonton sbírá výhry",
+      "description": "Kapitán Oilers pomohl k výhře nad Bostonem dvěma asistencemi a protáhl bodovou sérii už na 18 zápasů",
       "publishedAt": "2026-12-31T06:11:06.268000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/f53ns9k4dw2i8yieqvcf",
-      "description": "Kapitán Oilers pomohl k výhře nad Bostonem dvěma asistencemi a protáhl bodovou sérii už na 18 zápasů",
       "imageCheckedAt": "2026-12-31T10:38:40.855666+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Cooley doplní sestavu pro NHL All-Star Skills",
+      "description": "Dvaadvacetiletý útočník Mammoth se v soutěži dovedností připojí k dalším mladíkům Schaeferovi a Stützlemu",
       "publishedAt": "2026-12-31T06:32:26.036000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798678482/prd/gb1kaz10xhkm2zurndau",
-      "description": "Dvaadvacetiletý útočník Mammoth se v soutěži dovedností připojí k dalším mladíkům Schaeferovi a Stützlemu",
       "imageCheckedAt": "2026-12-31T10:38:40.926717+00:00"
     },
     {
@@ -29,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Mammoth jsou připraveni zviditelnit Utah",
+      "description": "Winter Classic je mimořádná příležitost a čest, ale ve hře jsou důležité body, shodují se hráči",
       "publishedAt": "2026-12-31T07:34:13.274000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qnrxizzmesk2k0gjmfts",
-      "description": "Winter Classic je mimořádná příležitost a čest, ale ve hře jsou důležité body, shodují se hráči",
       "imageCheckedAt": "2026-12-31T10:38:40.850649+00:00"
     },
     {
@@ -40,9 +40,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Rodí se rivalita! Avalanche čekají bitvu",
+      "description": "Hokejisté Colorada se těší na venkovní zápas s Utahem, mluví o emocích i nevšedním zážitku",
       "publishedAt": "2026-12-31T06:15:34.781000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dis8dzaojgsouyjqyzkn",
-      "description": "Hokejisté Colorada se těší na venkovní zápas s Utahem, mluví o emocích i nevšedním zážitku",
       "imageCheckedAt": "2026-12-31T10:38:41.083480+00:00"
     },
     {
@@ -106,9 +106,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Kulich pálil, Panthers ale povstali. Rozhodl Matthew Tkachuk",
+      "description": "Florida prohrávala s Buffalem už o dva góly, nakonec rozhodla v nájezdech. Kulich udeřil posedmé v sezoně",
       "publishedAt": "2026-12-31T06:52:38.540000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/c3qkqgkthbwrf2vttlnr",
-      "description": "Florida prohrávala s Buffalem už o dva góly, nakonec rozhodla v nájezdech. Kulich udeřil posedmé v sezoně",
       "imageCheckedAt": "2026-12-31T10:38:40.931487+00:00"
     },
     {
@@ -117,9 +117,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "MS20: Slováci po dramatu postoupili do čtvrtfinále",
+      "description": "Výběr kouče Petera Frühaufa zdolal Německo 3:2 po prodloužení díky brance kapitána Radivojeviče",
       "publishedAt": "2026-12-31T06:40:38.349000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/fzxi1oluqlc6hyhddvtm",
-      "description": "Výběr kouče Petera Frühaufa zdolal Německo 3:2 po prodloužení díky brance kapitána Radivojeviče",
       "imageCheckedAt": "2026-12-31T10:38:40.880091+00:00"
     },
     {
@@ -282,9 +282,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Vejmelka’s drive carries him to Winter Classic spotlight",
+      "description": "Utah goalie arrived in NHL as unheralded development camp prospect",
       "publishedAt": "2026-12-31T03:31:22.509000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798686118/prd/fnr27ajzl4todumkm4fn",
-      "description": "Utah goalie arrived in NHL as unheralded development camp prospect",
       "imageCheckedAt": "2026-12-31T10:38:41.225037+00:00"
     },
     {
@@ -293,9 +293,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Nelson brings Olympic pride into Winter Classic",
+      "description": "Colorado forward added to family legacy with 2026 gold, looks forward to Utah hosting 2034 Games",
       "publishedAt": "2026-12-31T05:53:33.942000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798695988/prd/sedf9ginj3nw4xdqnru2",
-      "description": "Colorado forward added to family legacy with 2026 gold, looks forward to Utah hosting 2034 Games",
       "imageCheckedAt": "2026-12-31T10:38:41.246462+00:00"
     },
     {
@@ -304,9 +304,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Cooley gets call for All-Stars Skills on eve of Winter Classic",
+      "description": "Mammoth forward will join Schaefer, Stutzle and more at event showcasing NHL’s top young talent",
       "publishedAt": "2026-12-31T03:58:51.836000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798690921/prd/qbrgcwnvpjouhwot1qik",
-      "description": "Mammoth forward will join Schaefer, Stutzle and more at event showcasing NHL’s top young talent",
       "imageCheckedAt": "2026-12-31T10:38:41.231357+00:00"
     },
     {
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Panarin gets 1,000th point, Kings hand Gallant first loss with Maple Leafs",
+      "description": "Los Angeles rallies from down two goals to get fourth straight win",
       "publishedAt": "2026-12-31T07:22:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798696182/prd/mrfvvncd1btf9f5qwx8o",
-      "description": "Los Angeles rallies from down two goals to get fourth straight win",
       "imageCheckedAt": "2026-12-31T10:38:41.236862+00:00"
     },
     {
@@ -326,9 +326,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Merilainen makes 28 saves, Canucks shut down Kraken",
+      "description": "O’Connor scores eight seconds into game for Vancouver; Eberle stays hot for Seattle",
       "publishedAt": "2026-12-31T06:44:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798694095/prd/tijaniwoyt6f69rmjpwe",
-      "description": "O’Connor scores eight seconds into game for Vancouver; Eberle stays hot for Seattle",
       "imageCheckedAt": "2026-12-31T10:38:41.264003+00:00"
     },
     {
@@ -524,9 +524,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
+      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
       "publishedAt": "2026-12-18T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
-      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
       "imageCheckedAt": "2026-12-31T10:38:41.887364+00:00"
     }
   ]

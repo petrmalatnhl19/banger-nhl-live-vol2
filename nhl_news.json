@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:40:22.305480+00:00",
+  "updatedAt": "2026-12-31T02:32:50.219601+00:00",
   "articles": [
     {
       "title": "Minten přebírá odpovědnost. Učí se od nejlepšího, říká Sturm Dvaadvacetiletý útočník se chce přimknout ke skupině bostonských lídrů, inspiraci hledá u legendy Cháry 30. pro 2026",
@@ -29,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Lightning suspendovali Kučerova, bude vyměněn",
+      "description": "Chování ruského útočníka nesplňuje podle generálního manažera BriseBoise klubové standardy",
       "publishedAt": "2026-12-30T21:25:03.777000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798663912/prd/iqi4jinm5e10jpttyn1q",
-      "description": "Chování ruského útočníka nesplňuje podle generálního manažera BriseBoise klubové standardy",
       "imageCheckedAt": "2026-12-30T23:40:22.087795+00:00"
     },
     {
@@ -266,7 +266,7 @@
       "imageCheckedAt": "2026-12-28T16:32:38.400014+00:00"
     },
     {
-      "title": "Kucherov suspended by Lightning, will be traded Forward awaits deal after ‘recent behavior has fallen short’ of Tampa Bay’s standards Dec 30, 2026",
+      "title": "Kucherov suspended by Lightning, will be traded Forward awaits deal after ‘recent behavior has fallen short’ of Tampa Bay’s standards Dec 31, 2026",
       "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
       "language": "en",
       "source": "NHL.com",
@@ -277,7 +277,7 @@
       "imageCheckedAt": "2026-12-30T21:16:10.504538+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for tonight Latest line combinations, defense pairs, injury news from NHL.com writers Dec 30, 2026",
+      "title": "Projected lineups, starting goalies for tonight Dec 30, 2026",
       "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
@@ -288,62 +288,62 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "Utah ready for 'once-in-a-lifetime experience' at WC Dec 30, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Mammoth ready for 'once-in-a-lifetime experience' at Winter Classic",
-      "publishedAt": "2026-12-30T07:05:04.844000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798606083/prd/wn5btheq6f7dwteacnib",
-      "description": "Utah heads into game against Avalanche at Rice-Eccles Stadium full of positivity after ending skid",
-      "imageCheckedAt": "2026-12-30T23:40:22.275444+00:00"
-    },
-    {
       "title": "WJC roundup: Latvia scores late, edges Norway Dec 30, 2026",
       "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-5-december-30-2026",
       "language": "en",
       "source": "NHL.com",
       "headline": "World Junior Championship roundup: Latvia edges Norway with late goal",
+      "description": "Oilers prospect Berzkalns gets game-winner; Germany, Slovakis seek first win",
       "publishedAt": "2026-12-30T22:54:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/jr7bmiwbpab2ipogvvxc",
-      "description": "Oilers prospect Berzkalns gets game-winner; Germany, Slovakis seek first win",
       "imageCheckedAt": "2026-12-30T23:40:22.266976+00:00"
     },
     {
-      "title": "EDGE stats: Oilers-Bruins ‘Wednesday Night Hockey’ Dec 30, 2026",
-      "url": "https://www.nhl.com/news/nhl-edge-stats-wednesday-night-hockey-amazon-prime-2026-27",
+      "title": "Status Report: Pulock injured again in Islanders return Dec 31, 2026",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-30-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "NHL EDGE stats for 'Wednesday Night Hockey'",
-      "description": "Maple Leafs’ Matthews high-danger standout; Stars' Oettinger among best at saves from distance",
-      "publishedAt": "2026-12-09T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796835963/prd/f6dfoijyuh08hj7k6lz0",
-      "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
+      "headline": "NHL Status Report: Pulock injured again in Islanders return",
+      "publishedAt": "2026-12-31T00:40:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sq9iu03tktgwca6qluoq",
+      "description": "Kyrou back for Capitals; Luukkonen in goal for Sabres",
+      "imageCheckedAt": "2026-12-31T02:32:50.161117+00:00"
     },
     {
-      "title": "At home with Colorado, Necas set for Winter Classic Dec 30, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/martin-necas-shows-off-new-home-in-road-to-the-winter-classic-episode",
+      "title": "EDGE stats: Avs-Mammoth in Winter Classic tomorrow Dec 30, 2026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/nhl-edge-stats-winter-classic-utah-mammoth-colorado-avalanche-2027",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Necas shows up new home in ‘Road to the Winter Classic’ episode",
-      "description": "Forward, traded to Avlanche two seasons ago, ready to take it outside vs. Mammoth",
+      "headline": "NHL EDGE stats: Avalanche vs. Mammoth in 2027 Winter Classic",
+      "description": "Skating speed of MacKinnon, Cooley, Lehkonen’s high-danger goals among key advanced metrics",
+      "publishedAt": "2026-12-30T16:38:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798648543/prd/dqp9yju1yywc66nvesjw",
+      "imageCheckedAt": "2026-12-30T18:08:11.151504+00:00"
+    },
+    {
+      "title": "National Hockey List: Top players in 2026 Dec 30, 2026",
+      "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-top-players-in-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Jack, Quinn Hughes among top players in 2026, according to Dan Rosen",
       "publishedAt": "2026-12-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798477915/prd/tcopcl82adhbcnupezus",
-      "imageCheckedAt": "2026-12-30T18:08:10.939462+00:00"
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798576117/prd/l3iykrgzl9xpvqczxqwg",
+      "description": "National Hockey List showcases those who signed over calendar year",
+      "imageCheckedAt": "2026-12-31T02:32:50.199624+00:00"
     },
     {
-      "title": "Winter Classic blog: Jaden Schwartz Dec 30, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-jaden-schwartz-december-29-2026",
+      "title": "Winter Classic blog: MacKenzie Weegar Dec 31, 2026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-utah-mammoth-mackenzie-weegar-december-30-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Winter Classic blog: Jaden Schwartz",
-      "description": "Avalanche forward excited to have family, friends in Utah for practice day",
-      "publishedAt": "2026-12-30T05:11:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798604171/prd/kscvdiltixtghcvdhntp",
-      "imageCheckedAt": "2026-12-30T18:08:10.961046+00:00"
+      "headline": "Winter Classic blog: MacKenzie Weegar",
+      "publishedAt": "2026-12-31T02:18:28.487000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dejjdwrgnmx7gwoersdb",
+      "description": "Mammoth defenseman feels nostalgia at outdoor practice, says Avalanche matchup will have playoff feel",
+      "imageCheckedAt": "2026-12-31T02:32:50.114453+00:00"
     },
     {
-      "title": "2027 World Junior Championship schedule, results Dec 30, 2026",
+      "title": "2027 World Junior Championship schedule, results Dec 31, 2026",
       "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv",
       "language": "en",
       "source": "NHL.com",
@@ -352,6 +352,17 @@
       "publishedAt": "2026-12-30T04:02:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qqsxcilvzayg3lkq4lab",
       "imageCheckedAt": "2026-12-30T18:08:11.002442+00:00"
+    },
+    {
+      "title": "Dubois gets three points, Capitals rally past Islanders for fourth straight win Dec 31, 2026",
+      "url": "https://www.nhl.com/news/washington-capitals-new-york-islanders-game-recap-december-30-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Dubois gets three points, Capitals rally past Islanders for fourth straight win",
+      "publishedAt": "2026-12-31T00:57:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/a2rjm1ot8bgf6mqwlx4c",
+      "description": "Forward's second goal breaks tie after Tuch evens game in third period for Washington",
+      "imageCheckedAt": "2026-12-31T02:32:50.216741+00:00"
     },
     {
       "title": "Maple Leafs top Ducks in Gallant’s debut as coach, end seven-game slide Dec 30, 2026",
@@ -409,26 +420,15 @@
       "imageCheckedAt": "2026-12-30T06:05:11.961550+00:00"
     },
     {
-      "title": "Predators defeat Lightning in shootout after tying game in final seconds Dec 30, 2026",
-      "url": "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-recap-december-29-2026",
+      "title": "NHL EDGE stats for 'Wednesday Night Hockey' Dec 30, 2026",
+      "url": "https://www.nhl.com/news/nhl-edge-stats-wednesday-night-hockey-amazon-prime-2026-27",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Predators defeat Lightning in shootout after tying game in final seconds",
-      "description": "Forsberg scores at 19:58 after Stamkos cuts deficit for Nashville at 17:00 of third",
-      "publishedAt": "2026-12-30T05:22:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798601167/prd/p2zkjibxbavybcbloein",
-      "imageCheckedAt": "2026-12-30T06:05:11.883962+00:00"
-    },
-    {
-      "title": "NHL EDGE stats: Avalanche vs. Mammoth in 2027 Winter Classic Dec 30, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/nhl-edge-stats-winter-classic-utah-mammoth-colorado-avalanche-2027",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats: Avalanche vs. Mammoth in 2027 Winter Classic",
-      "description": "Skating speed of MacKinnon, Cooley, Lehkonen’s high-danger goals among key advanced metrics",
-      "publishedAt": "2026-12-30T16:38:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798648543/prd/dqp9yju1yywc66nvesjw",
-      "imageCheckedAt": "2026-12-30T18:08:11.151504+00:00"
+      "headline": "NHL EDGE stats for 'Wednesday Night Hockey'",
+      "description": "Maple Leafs’ Matthews high-danger standout; Stars' Oettinger among best at saves from distance",
+      "publishedAt": "2026-12-09T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796835963/prd/f6dfoijyuh08hj7k6lz0",
+      "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 29, 2026",
@@ -524,9 +524,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
+      "description": "Capitals star second rookie defenseman to start season with 30-plus points in 30 games",
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
-      "description": "Capitals star second rookie defenseman to start season with 30-plus points in 30 games",
       "imageCheckedAt": "2026-12-30T23:40:22.303617+00:00"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:39:07.720605+00:00",
+  "updatedAt": "2026-12-31T20:07:19.230532+00:00",
   "articles": [
     {
       "title": "Vejmelka si pod širákem splní sen Být součástí Winter Classic je neskutečný zážitek, neskrýval nadšení gólman Mammoth 31. pro 2026",
@@ -7,9 +7,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Vejmelka si pod širákem splní sen",
+      "description": "Být součástí Winter Classic je neskutečný zážitek, neskrýval nadšení gólman Mammoth",
       "publishedAt": "2026-12-31T14:06:46.960000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xvoxhvrw20swyaaml7l1",
-      "description": "Být součástí Winter Classic je neskutečný zážitek, neskrýval nadšení gólman Mammoth",
       "imageCheckedAt": "2026-12-31T18:39:07.286582+00:00"
     },
     {
@@ -18,9 +18,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Momentum: Z Německa do hor. Kometou prosince je Postava",
+      "description": "NHL zažila v jednom měsíci Global Series i Winter Classic. V Torontu padl trenér, Sharks plují vzhůru",
       "publishedAt": "2026-12-31T18:11:07.408000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ovg3az8ma2wl2yxjrws0",
-      "description": "NHL zažila v jednom měsíci Global Series i Winter Classic. V Torontu padl trenér, Sharks plují vzhůru",
       "imageCheckedAt": "2026-12-31T18:39:07.339616+00:00"
     },
     {
@@ -29,9 +29,9 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Univerzitní hokej okouzlil a dobyl Davos",
+      "description": "Evropský led: Studentský výběr z NCAA zazářil na Spengler Cupu, zkušenosti mohou mladíkům otevřít i cestu do NHL",
       "publishedAt": "2026-12-31T14:31:58.160000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/i1cmcv1gnrzqkewscvr0",
-      "description": "Evropský led: Studentský výběr z NCAA zazářil na Spengler Cupu, zkušenosti mohou mladíkům otevřít i cestu do NHL",
       "imageCheckedAt": "2026-12-31T18:39:07.302330+00:00"
     },
     {
@@ -44,6 +44,17 @@
       "publishedAt": "2026-12-31T06:52:38.540000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/c3qkqgkthbwrf2vttlnr",
       "imageCheckedAt": "2026-12-31T10:38:40.931487+00:00"
+    },
+    {
+      "title": "Lightning suspendovali Kučerova, bude vyměněn 30. pro 2026",
+      "url": "https://www.nhl.com/cs/news/lightning-suspendovali-kucerova",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Lightning suspendovali Kučerova, bude vyměněn",
+      "description": "Chování ruského útočníka nesplňuje podle generálního manažera BriseBoise klubové standardy",
+      "publishedAt": "2026-12-30T21:25:03.777000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798663912/prd/iqi4jinm5e10jpttyn1q",
+      "imageCheckedAt": "2026-12-30T23:40:22.087795+00:00"
     },
     {
       "title": "Áčko, áčko. McDavid dál boduje, Edmonton sbírá výhry 31. pro 2026",
@@ -90,17 +101,6 @@
       "imageCheckedAt": "2026-12-31T10:38:41.083480+00:00"
     },
     {
-      "title": "Hokej hned po přípitku. Utah chystá silvestrovskou parádu 29. pro 2026",
-      "url": "https://www.nhl.com/cs/news/utah-chysta-pod-horskymi-stity-silvestrovskou-paradu",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Hokej hned po přípitku. Utah chystá silvestrovskou parádu",
-      "description": "Při Discover NHL Winter Classic se pod horskými štíty utkají Mammoth s Avalanche, budou u toho i Vejmelka s Nečasem",
-      "publishedAt": "2026-12-29T16:31:31.595000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/onpqol3lnnamx0wdgnjh",
-      "imageCheckedAt": "2026-12-29T17:10:25.443478+00:00"
-    },
-    {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
       "url": "https://www.nhl.com/cs/news/podcast-forcek-s-lenerem-o-vanocich-v-nhl-i-juniorech",
       "language": "cs",
@@ -143,17 +143,6 @@
       "publishedAt": "2026-12-31T06:40:38.349000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/fzxi1oluqlc6hyhddvtm",
       "imageCheckedAt": "2026-12-31T10:38:40.880091+00:00"
-    },
-    {
-      "title": "Lightning suspendovali Kučerova, bude vyměněn 30. pro 2026",
-      "url": "https://www.nhl.com/cs/news/lightning-suspendovali-kucerova",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Lightning suspendovali Kučerova, bude vyměněn",
-      "description": "Chování ruského útočníka nesplňuje podle generálního manažera BriseBoise klubové standardy",
-      "publishedAt": "2026-12-30T21:25:03.777000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798663912/prd/iqi4jinm5e10jpttyn1q",
-      "imageCheckedAt": "2026-12-30T23:40:22.087795+00:00"
     },
     {
       "title": "Minten přebírá odpovědnost. Učí se od nejlepšího, říká Sturm 30. pro 2026",
@@ -266,6 +255,17 @@
       "imageCheckedAt": "2026-12-29T22:49:12.720037+00:00"
     },
     {
+      "title": "Děmidov postoupil operaci kotníku 29. pro 2026",
+      "url": "https://www.nhl.com/cs/news/demidov-se-podrobil-operaci-kotniku",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Děmidov postoupil operaci kotníku",
+      "publishedAt": "2026-12-29T16:51:42.036000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798561028/prd/jvvx5thbxc6tk2dh8z1z",
+      "description": "Ruský útočník Montrealu bude mimo hru nejméně čtyři týdny",
+      "imageCheckedAt": "2026-12-31T20:07:19.068607+00:00"
+    },
+    {
       "title": "Kucherov suspended by Lightning, will be traded Forward awaits deal after ‘recent behavior has fallen short’ of Tampa Bay’s standards Dec 31, 2026",
       "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
       "language": "en",
@@ -288,15 +288,15 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "Winter Classic will be milestone moment for Utah Dec 30, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/2027-nhl-winter-classic-will-be-milestone-moment-for-utah-mammoth",
+      "title": "'80s Oilers would have been outdoor hit, Gretzky says Dec 31, 2026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/wayne-gretzky-would-have-loved-to-see-1980s-edmonton-oilers-play-outdoors",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Winter Classic will be milestone moment for Mammoth, hockey in Utah",
-      "publishedAt": "2026-12-30T23:25:30.582000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/zflvjpdkxpwc4ychiiki",
-      "description": "New Year’s Eve outdoor game vs. Avalanche ‘going to be awesome’",
-      "imageCheckedAt": "2026-12-31T18:39:07.710025+00:00"
+      "headline": "Gretzky, Bissonnette each would have loved to see 1980s Oilers play outdoors",
+      "publishedAt": "2026-12-31T19:22:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798744880/prd/jbarg2brkgkgkjme1iva",
+      "description": "TNT studio hosts mention '90s Red Wings, '50s Canadiens as Edmonton fantasy foes during panel talk",
+      "imageCheckedAt": "2026-12-31T20:07:19.227750+00:00"
     },
     {
       "title": "Cooley gets All-Star Skills call on Winter Classic eve Dec 31, 2026",
@@ -315,9 +315,9 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Winter Classic blog: MacKenzie Weegar",
+      "description": "Mammoth defenseman feels nostalgia at outdoor practice, says Avalanche matchup will have playoff feel",
       "publishedAt": "2026-12-31T02:18:28.487000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798698157/prd/dejjdwrgnmx7gwoersdb",
-      "description": "Mammoth defenseman feels nostalgia at outdoor practice, says Avalanche matchup will have playoff feel",
       "imageCheckedAt": "2026-12-31T18:39:07.691556+00:00"
     },
     {
@@ -326,32 +326,32 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "NHL On Tap: Lafreniere can finish '26 with 10-game point streak for Rangers",
+      "description": "Mammoth, Avalanche meet in Winter Classic; Capitals seek eighth straight road victory",
       "publishedAt": "2026-12-31T15:34:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798730855/prd/xmhcfaxst97ds1vwndfb",
-      "description": "Mammoth, Avalanche meet in Winter Classic; Capitals seek eighth straight road victory",
       "imageCheckedAt": "2026-12-31T18:39:07.591754+00:00"
     },
     {
-      "title": "Winter Classic blog: Jaden Schwartz Dec 31, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-colorado-avalanche-jaden-schwartz-december-30-2026",
+      "title": "Nelson brings Olympic pride into Winter Classic Dec 31, 2026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/colorado-avalanche-brock-nelson-brings-olympic-pride-into-nhl-winter-classic",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Winter Classic blog: Jaden Schwartz",
-      "publishedAt": "2026-12-31T04:18:57.439000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798690885/prd/pprar1hdvrltrdmaktbj",
-      "description": "Avalanche forward to play 900th NHL game at outdoor event",
-      "imageCheckedAt": "2026-12-31T18:39:07.718920+00:00"
+      "headline": "Nelson brings Olympic pride into Winter Classic for Avalanche",
+      "publishedAt": "2026-12-31T05:53:33.942000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798695988/prd/sedf9ginj3nw4xdqnru2",
+      "description": "Center added to family legacy with 2026 gold, looks forward to Utah hosting 2034 Games",
+      "imageCheckedAt": "2026-12-31T20:07:19.194054+00:00"
     },
     {
-      "title": "Power Rankings: Resolutions to contend in 2027 Dec 31, 2026",
-      "url": "https://www.nhl.com/news/topic/super-16/super-16-nhl-power-rankings-december-31-2026",
+      "title": "2027 World Junior Championship schedule, results Dec 31, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Super 16 Power Rankings spotlight New Year’s resolutions for 2027",
-      "publishedAt": "2026-12-31T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798668183/prd/x39ughqwfeedpmdnth5z",
-      "description": "Canadiens leap five spots, Capitals back in mix; Devils, Lightning fall",
-      "imageCheckedAt": "2026-12-31T18:39:07.663757+00:00"
+      "headline": "2027 World Junior Championship schedule, results",
+      "publishedAt": "2026-12-31T01:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qqsxcilvzayg3lkq4lab",
+      "description": "Tournament runs until Jan. 5 in Edmonton and Red Deer, Alberta",
+      "imageCheckedAt": "2026-12-31T20:07:19.208414+00:00"
     },
     {
       "title": "Panarin gets 1,000th point, Kings hand Gallant first loss with Maple Leafs Dec 31, 2026",
@@ -464,17 +464,6 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 29, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
-    },
-    {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 29, 2026",
       "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
       "language": "en",
@@ -484,6 +473,17 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
       "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 29, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy breakout players of 2026 calendar year Dec 29, 2026",

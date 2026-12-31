@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:32:50.219601+00:00",
+  "updatedAt": "2026-12-31T03:54:30.227438+00:00",
   "articles": [
     {
       "title": "Minten přebírá odpovědnost. Učí se od nejlepšího, říká Sturm Dvaadvacetiletý útočník se chce přimknout ke skupině bostonských lídrů, inspiraci hledá u legendy Cháry 30. pro 2026",
@@ -277,15 +277,26 @@
       "imageCheckedAt": "2026-12-30T21:16:10.504538+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for tonight Dec 30, 2026",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+      "title": "Panthers rally past Sabres for shootout win Dec 31, 2026",
+      "url": "https://www.nhl.com/news/buffalo-sabres-florida-panthers-game-recap-december-30-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
+      "headline": "Panthers rally, top Sabres in shootout for third straight win",
+      "publishedAt": "2026-12-31T03:21:47.832000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ik4ruiocpfqmgn5rhvow",
+      "description": "Matthew Tkachuk scores tying goal in second, adds deciding goal in tiebreaker",
+      "imageCheckedAt": "2026-12-31T03:54:30.151290+00:00"
+    },
+    {
+      "title": "Dubois gets 3 points, Capitals rally past Islanders Dec 31, 2026",
+      "url": "https://www.nhl.com/news/washington-capitals-new-york-islanders-game-recap-december-30-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Dubois gets three points, Capitals rally past Islanders for fourth straight win",
+      "description": "Forward's second goal breaks tie after Tuch evens game in third period for Washington",
+      "publishedAt": "2026-12-31T00:57:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/a2rjm1ot8bgf6mqwlx4c",
+      "imageCheckedAt": "2026-12-31T02:32:50.216741+00:00"
     },
     {
       "title": "WJC roundup: Latvia scores late, edges Norway Dec 30, 2026",
@@ -299,17 +310,6 @@
       "imageCheckedAt": "2026-12-30T23:40:22.266976+00:00"
     },
     {
-      "title": "Status Report: Pulock injured again in Islanders return Dec 31, 2026",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-30-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL Status Report: Pulock injured again in Islanders return",
-      "publishedAt": "2026-12-31T00:40:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sq9iu03tktgwca6qluoq",
-      "description": "Kyrou back for Capitals; Luukkonen in goal for Sabres",
-      "imageCheckedAt": "2026-12-31T02:32:50.161117+00:00"
-    },
-    {
       "title": "EDGE stats: Avs-Mammoth in Winter Classic tomorrow Dec 30, 2026",
       "url": "https://www.nhl.com/news/topic/winter-classic/nhl-edge-stats-winter-classic-utah-mammoth-colorado-avalanche-2027",
       "language": "en",
@@ -321,15 +321,15 @@
       "imageCheckedAt": "2026-12-30T18:08:11.151504+00:00"
     },
     {
-      "title": "National Hockey List: Top players in 2026 Dec 30, 2026",
-      "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-top-players-in-2026",
+      "title": "At home with Colorado, Necas set for Winter Classic Dec 30, 2026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/martin-necas-shows-off-new-home-in-road-to-the-winter-classic-episode",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Jack, Quinn Hughes among top players in 2026, according to Dan Rosen",
+      "headline": "Necas shows off new home in ‘Road to the Winter Classic’ episode",
       "publishedAt": "2026-12-30T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798576117/prd/l3iykrgzl9xpvqczxqwg",
-      "description": "National Hockey List showcases those who signed over calendar year",
-      "imageCheckedAt": "2026-12-31T02:32:50.199624+00:00"
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798477915/prd/tcopcl82adhbcnupezus",
+      "description": "Forward, traded to Avlanche two seasons ago, ready to take it outside vs. Mammoth",
+      "imageCheckedAt": "2026-12-31T03:54:30.187211+00:00"
     },
     {
       "title": "Winter Classic blog: MacKenzie Weegar Dec 31, 2026",
@@ -337,32 +337,32 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "Winter Classic blog: MacKenzie Weegar",
+      "description": "Mammoth defenseman feels nostalgia at outdoor practice, says Avalanche matchup will have playoff feel",
       "publishedAt": "2026-12-31T02:18:28.487000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dejjdwrgnmx7gwoersdb",
-      "description": "Mammoth defenseman feels nostalgia at outdoor practice, says Avalanche matchup will have playoff feel",
       "imageCheckedAt": "2026-12-31T02:32:50.114453+00:00"
     },
     {
-      "title": "2027 World Junior Championship schedule, results Dec 31, 2026",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv",
+      "title": "Figure skater Chen tries out Winter Classic rink Dec 30, 2026",
+      "url": "https://www.nhl.com/news/topic/winter-classic/olympic-figure-skater-nathan-chen-checks-out-winter-classic-rink",
       "language": "en",
       "source": "NHL.com",
-      "headline": "2027 World Junior Championship schedule, results",
-      "description": "Tournament runs until Jan. 5 in Edmonton and Red Deer, Alberta",
-      "publishedAt": "2026-12-30T04:02:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qqsxcilvzayg3lkq4lab",
-      "imageCheckedAt": "2026-12-30T18:08:11.002442+00:00"
+      "headline": "Olympic figure skater Chen checks out Winter Classic rink in Utah",
+      "publishedAt": "2026-12-30T20:40:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798656892/prd/rhhwhhy0ekoukiwryv1f",
+      "description": "Two-time gold medalist from Salt Lake City fired up for Mammoth-Avalanche outdoor game",
+      "imageCheckedAt": "2026-12-31T03:54:30.142029+00:00"
     },
     {
-      "title": "Dubois gets three points, Capitals rally past Islanders for fourth straight win Dec 31, 2026",
-      "url": "https://www.nhl.com/news/washington-capitals-new-york-islanders-game-recap-december-30-2026",
+      "title": "McDavid pushes point streak to 18, Oilers defeat Bruins Dec 31, 2026",
+      "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-recap-december-30-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Dubois gets three points, Capitals rally past Islanders for fourth straight win",
-      "publishedAt": "2026-12-31T00:57:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/a2rjm1ot8bgf6mqwlx4c",
-      "description": "Forward's second goal breaks tie after Tuch evens game in third period for Washington",
-      "imageCheckedAt": "2026-12-31T02:32:50.216741+00:00"
+      "headline": "McDavid pushes point streak to 18, Oilers defeat Bruins",
+      "publishedAt": "2026-12-31T03:44:41.191000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/bleu20kslvuzi39pdjcy",
+      "description": "Forward has two points, Bouchard has goal, assist for Edmonton",
+      "imageCheckedAt": "2026-12-31T03:54:30.173888+00:00"
     },
     {
       "title": "Maple Leafs top Ducks in Gallant’s debut as coach, end seven-game slide Dec 30, 2026",
@@ -398,26 +398,15 @@
       "imageCheckedAt": "2026-12-30T10:50:51.218775+00:00"
     },
     {
-      "title": "Avalanche edge Blues in final game before Winter Classic Dec 30, 2026",
-      "url": "https://www.nhl.com/news/st-louis-blues-colorado-avalanche-game-recap-december-29-2026",
+      "title": "Projected lineups, starting goalies for today Dec 30, 2026",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Avalanche edge Blues in final game before Winter Classic",
-      "description": "Makar breaks tie in third for Colorado, which will enter outdoor game 3-1-2 in past six",
-      "publishedAt": "2026-12-30T05:02:45.853000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798606941/prd/f4ya9bi3w9rnsz6bcw54",
-      "imageCheckedAt": "2026-12-30T06:05:11.935046+00:00"
-    },
-    {
-      "title": "Coronato scores twice, Flames end Sharks' winning streak at seven games Dec 30, 2026",
-      "url": "https://www.nhl.com/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Coronato scores twice, Flames end Sharks' winning streak at seven games",
-      "description": "Gridin has three points for Calgary; Celebrini extends career-high point streak to 16 games for San Jose",
-      "publishedAt": "2026-12-30T05:35:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798603704/prd/slibbkuc7ibkddau5cx9",
-      "imageCheckedAt": "2026-12-30T06:05:11.961550+00:00"
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
       "title": "NHL EDGE stats for 'Wednesday Night Hockey' Dec 30, 2026",
@@ -431,6 +420,17 @@
       "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
+      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 29, 2026",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
+      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
+    },
+    {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 29, 2026",
       "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
@@ -440,17 +440,6 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 29, 2026",
-      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
-      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
-      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 29, 2026",
@@ -464,15 +453,15 @@
       "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
     },
     {
-      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Dec 29, 2026",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Dec 29, 2026",
+      "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "headline": "Fantasy hockey top 25 goalie rankings for 2026-27",
+      "description": "Most valuable options for standard leagues, tandems for 'NHL Fantasy Stars' game",
       "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
-      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
+      "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
       "title": "Fantasy breakout players of 2026 calendar year Dec 29, 2026",
@@ -528,6 +517,17 @@
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
       "imageCheckedAt": "2026-12-30T23:40:22.303617+00:00"
+    },
+    {
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796146077/prd/j8ydnibakthkjfyfr21m",
+      "description": "Ullmark, Green contenders for Vezina, Adams; Hutson emerges as Calder front-runner",
+      "imageCheckedAt": "2026-12-31T03:54:30.224873+00:00"
     }
   ]
 }

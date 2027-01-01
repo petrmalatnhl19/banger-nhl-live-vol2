@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T20:07:19.230532+00:00",
+  "updatedAt": "2027-01-01T00:21:59.136194+00:00",
   "articles": [
+    {
+      "title": "Hráči přijeli na Winter Classic v lyžařském stylu Hokejisté Colorada i Utahu nakráčeli do kabin na stadionu pod širákem v oblečení s horskými motivy 31. pro 2026",
+      "url": "https://www.nhl.com/cs/news/hraci-prijeli-na-winter-classic-v-lyzarskem-stylu",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Hráči přijeli na Winter Classic v lyžařském stylu",
+      "publishedAt": "2026-12-31T21:49:13.282000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798749386/prd/wnebpfwaw6mb1eb8uyjf",
+      "description": "Hokejisté Colorada i Utahu nakráčeli do kabin na stadionu pod širákem v oblečení s horskými motivy",
+      "imageCheckedAt": "2027-01-01T00:21:58.102178+00:00"
+    },
     {
       "title": "Vejmelka si pod širákem splní sen Být součástí Winter Classic je neskutečný zážitek, neskrýval nadšení gólman Mammoth 31. pro 2026",
       "url": "https://www.nhl.com/cs/news/q-a-s-karlem-vejmelkou",
@@ -13,7 +24,29 @@
       "imageCheckedAt": "2026-12-31T18:39:07.286582+00:00"
     },
     {
-      "title": "Momentum: Z Německa do hor. Kometou prosince je Postava NHL zažila v jednom měsíci Global Series i Winter Classic. V Torontu padl trenér, Sharks plují vzhůru 31. pro 2026",
+      "title": "V Coloradu je už jako doma, teď Nečase čeká Winter Classic Útočník Avalanche se nemůže dočkat zápasu pod širým nebem proti Utahu 30. pro 2026",
+      "url": "https://www.nhl.com/cs/news/v-coloradskem-domove-se-necas-chysta-na-winter-classic",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "V Coloradu je už jako doma, teď Nečase čeká Winter Classic",
+      "description": "Útočník Avalanche se nemůže dočkat zápasu pod širým nebem proti Utahu",
+      "publishedAt": "2026-12-30T14:42:35.929000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798477915/prd/tcopcl82adhbcnupezus",
+      "imageCheckedAt": "2026-12-30T18:08:10.692123+00:00"
+    },
+    {
+      "title": "Hokej hned po přípitku. Utah chystá silvestrovskou parádu 29. pro 2026",
+      "url": "https://www.nhl.com/cs/news/utah-chysta-pod-horskymi-stity-silvestrovskou-paradu",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Hokej hned po přípitku. Utah chystá silvestrovskou parádu",
+      "publishedAt": "2026-12-29T16:31:31.595000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/onpqol3lnnamx0wdgnjh",
+      "description": "Při Discover NHL Winter Classic se pod horskými štíty utkají Mammoth s Avalanche, budou u toho i Vejmelka s Nečasem",
+      "imageCheckedAt": "2027-01-01T00:21:55.718043+00:00"
+    },
+    {
+      "title": "Momentum: Z Německa do hor. Kometou prosince je Postava 31. pro 2026",
       "url": "https://www.nhl.com/cs/news/momentum-o-winter-classic-i-global-series",
       "language": "cs",
       "source": "NHL.com",
@@ -24,7 +57,7 @@
       "imageCheckedAt": "2026-12-31T18:39:07.339616+00:00"
     },
     {
-      "title": "Univerzitní hokej okouzlil a dobyl Davos Evropský led: Studentský výběr z NCAA zazářil na Spengler Cupu, zkušenosti mohou mladíkům otevřít i cestu do NHL 31. pro 2026",
+      "title": "Univerzitní hokej okouzlil a dobyl Davos 31. pro 2026",
       "url": "https://www.nhl.com/cs/news/americti-studenti-zazarili-v-davosu",
       "language": "cs",
       "source": "NHL.com",
@@ -35,7 +68,7 @@
       "imageCheckedAt": "2026-12-31T18:39:07.302330+00:00"
     },
     {
-      "title": "Kulich pálil, Panthers ale povstali. Rozhodl Matthew Tkachuk Florida prohrávala s Buffalem už o dva góly, nakonec rozhodla v nájezdech. Kulich udeřil posedmé v sezoně 31. pro 2026",
+      "title": "Kulich pálil, Panthers ale povstali. Rozhodl Matthew Tkachuk 31. pro 2026",
       "url": "https://www.nhl.com/cs/news/kulichuv-gol-buffalu-stacil-pouze-na-bod",
       "language": "cs",
       "source": "NHL.com",
@@ -55,50 +88,6 @@
       "publishedAt": "2026-12-30T21:25:03.777000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798663912/prd/iqi4jinm5e10jpttyn1q",
       "imageCheckedAt": "2026-12-30T23:40:22.087795+00:00"
-    },
-    {
-      "title": "Áčko, áčko. McDavid dál boduje, Edmonton sbírá výhry 31. pro 2026",
-      "url": "https://www.nhl.com/cs/news/mcdavid-dvema-asistencemi-ridil-triumf-oilers",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Áčko, áčko. McDavid dál boduje, Edmonton sbírá výhry",
-      "description": "Kapitán Oilers pomohl k výhře nad Bostonem dvěma asistencemi a protáhl bodovou sérii už na 18 zápasů",
-      "publishedAt": "2026-12-31T06:11:06.268000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/f53ns9k4dw2i8yieqvcf",
-      "imageCheckedAt": "2026-12-31T10:38:40.855666+00:00"
-    },
-    {
-      "title": "Cooley doplní sestavu pro NHL All-Star Skills 31. pro 2026",
-      "url": "https://www.nhl.com/cs/news/cooley-se-zucastni-all-star-skills",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Cooley doplní sestavu pro NHL All-Star Skills",
-      "description": "Dvaadvacetiletý útočník Mammoth se v soutěži dovedností připojí k dalším mladíkům Schaeferovi a Stützlemu",
-      "publishedAt": "2026-12-31T06:32:26.036000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798678482/prd/gb1kaz10xhkm2zurndau",
-      "imageCheckedAt": "2026-12-31T10:38:40.926717+00:00"
-    },
-    {
-      "title": "Mammoth jsou připraveni zviditelnit Utah 31. pro 2026",
-      "url": "https://www.nhl.com/cs/news/utah-je-nateseny-na-winter-classic",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Mammoth jsou připraveni zviditelnit Utah",
-      "description": "Winter Classic je mimořádná příležitost a čest, ale ve hře jsou důležité body, shodují se hráči",
-      "publishedAt": "2026-12-31T07:34:13.274000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qnrxizzmesk2k0gjmfts",
-      "imageCheckedAt": "2026-12-31T10:38:40.850649+00:00"
-    },
-    {
-      "title": "Rodí se rivalita! Avalanche čekají bitvu 31. pro 2026",
-      "url": "https://www.nhl.com/cs/news/avalanche-o-rivalite",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Rodí se rivalita! Avalanche čekají bitvu",
-      "description": "Hokejisté Colorada se těší na venkovní zápas s Utahem, mluví o emocích i nevšedním zážitku",
-      "publishedAt": "2026-12-31T06:15:34.781000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dis8dzaojgsouyjqyzkn",
-      "imageCheckedAt": "2026-12-31T10:38:41.083480+00:00"
     },
     {
       "title": "FORČEK: Nečas má nejlepší formu v životě, míní Lener Bývalý kouč hodnotí české i slovenské hráče i juniory před MS dvacítek a vypráví o vánoční pauze v NHL 17. pro 2026",
@@ -134,6 +123,17 @@
       "imageCheckedAt": "2026-12-07T22:45:26.305443+00:00"
     },
     {
+      "title": "Mammoth jsou připraveni zviditelnit Utah 31. pro 2026",
+      "url": "https://www.nhl.com/cs/news/utah-je-nateseny-na-winter-classic",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Mammoth jsou připraveni zviditelnit Utah",
+      "description": "Winter Classic je mimořádná příležitost a čest, ale ve hře jsou důležité body, shodují se hráči",
+      "publishedAt": "2026-12-31T07:34:13.274000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qnrxizzmesk2k0gjmfts",
+      "imageCheckedAt": "2026-12-31T10:38:40.850649+00:00"
+    },
+    {
       "title": "MS20: Slováci po dramatu postoupili do čtvrtfinále 31. pro 2026",
       "url": "https://www.nhl.com/cs/news/paty-den-na-ms20",
       "language": "cs",
@@ -143,6 +143,39 @@
       "publishedAt": "2026-12-31T06:40:38.349000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/fzxi1oluqlc6hyhddvtm",
       "imageCheckedAt": "2026-12-31T10:38:40.880091+00:00"
+    },
+    {
+      "title": "Cooley doplní sestavu pro NHL All-Star Skills 31. pro 2026",
+      "url": "https://www.nhl.com/cs/news/cooley-se-zucastni-all-star-skills",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Cooley doplní sestavu pro NHL All-Star Skills",
+      "description": "Dvaadvacetiletý útočník Mammoth se v soutěži dovedností připojí k dalším mladíkům Schaeferovi a Stützlemu",
+      "publishedAt": "2026-12-31T06:32:26.036000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798678482/prd/gb1kaz10xhkm2zurndau",
+      "imageCheckedAt": "2026-12-31T10:38:40.926717+00:00"
+    },
+    {
+      "title": "Rodí se rivalita! Avalanche čekají bitvu 31. pro 2026",
+      "url": "https://www.nhl.com/cs/news/avalanche-o-rivalite",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Rodí se rivalita! Avalanche čekají bitvu",
+      "description": "Hokejisté Colorada se těší na venkovní zápas s Utahem, mluví o emocích i nevšedním zážitku",
+      "publishedAt": "2026-12-31T06:15:34.781000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dis8dzaojgsouyjqyzkn",
+      "imageCheckedAt": "2026-12-31T10:38:41.083480+00:00"
+    },
+    {
+      "title": "Áčko, áčko. McDavid dál boduje, Edmonton sbírá výhry 31. pro 2026",
+      "url": "https://www.nhl.com/cs/news/mcdavid-dvema-asistencemi-ridil-triumf-oilers",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Áčko, áčko. McDavid dál boduje, Edmonton sbírá výhry",
+      "description": "Kapitán Oilers pomohl k výhře nad Bostonem dvěma asistencemi a protáhl bodovou sérii už na 18 zápasů",
+      "publishedAt": "2026-12-31T06:11:06.268000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/f53ns9k4dw2i8yieqvcf",
+      "imageCheckedAt": "2026-12-31T10:38:40.855666+00:00"
     },
     {
       "title": "Minten přebírá odpovědnost. Učí se od nejlepšího, říká Sturm 30. pro 2026",
@@ -176,17 +209,6 @@
       "publishedAt": "2026-12-30T15:54:30.441000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ttlwelchr747yuf01yoj",
       "imageCheckedAt": "2026-12-30T18:08:10.619294+00:00"
-    },
-    {
-      "title": "V Coloradu je už jako doma, teď Nečase čeká Winter Classic 30. pro 2026",
-      "url": "https://www.nhl.com/cs/news/v-coloradskem-domove-se-necas-chysta-na-winter-classic",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "V Coloradu je už jako doma, teď Nečase čeká Winter Classic",
-      "description": "Útočník Avalanche se nemůže dočkat zápasu pod širým nebem proti Utahu",
-      "publishedAt": "2026-12-30T14:42:35.929000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798477915/prd/tcopcl82adhbcnupezus",
-      "imageCheckedAt": "2026-12-30T18:08:10.692123+00:00"
     },
     {
       "title": "Nadějný start. Gallant začal štaci v Torontu výhrou 30. pro 2026",
@@ -244,28 +266,6 @@
       "imageCheckedAt": "2026-12-29T22:49:12.522164+00:00"
     },
     {
-      "title": "Swayman se po potížích se srdcem vrátil k Bruins 29. pro 2026",
-      "url": "https://www.nhl.com/cs/news/swayman-je-zpet-na-lede",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Swayman se po potížích se srdcem vrátil k Bruins",
-      "description": "Bostonský gólman vynechal dva zápasy, po vyšetřeních se cítí stoprocentně. Bylo to ale děsivé, přiznal",
-      "publishedAt": "2026-12-29T20:32:20.503000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/tio4enosthpgfra9ii6a",
-      "imageCheckedAt": "2026-12-29T22:49:12.720037+00:00"
-    },
-    {
-      "title": "Děmidov postoupil operaci kotníku 29. pro 2026",
-      "url": "https://www.nhl.com/cs/news/demidov-se-podrobil-operaci-kotniku",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Děmidov postoupil operaci kotníku",
-      "publishedAt": "2026-12-29T16:51:42.036000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798561028/prd/jvvx5thbxc6tk2dh8z1z",
-      "description": "Ruský útočník Montrealu bude mimo hru nejméně čtyři týdny",
-      "imageCheckedAt": "2026-12-31T20:07:19.068607+00:00"
-    },
-    {
       "title": "Kucherov suspended by Lightning, will be traded Forward awaits deal after ‘recent behavior has fallen short’ of Tampa Bay’s standards Dec 31, 2026",
       "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
       "language": "en",
@@ -277,7 +277,7 @@
       "imageCheckedAt": "2026-12-30T21:16:10.504538+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Dec 31, 2026",
+      "title": "Projected lineups, starting goalies for tonight Dec 31, 2026",
       "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
@@ -288,59 +288,59 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "'80s Oilers would have been outdoor hit, Gretzky says Dec 31, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/wayne-gretzky-would-have-loved-to-see-1980s-edmonton-oilers-play-outdoors",
+      "title": "Hurricanes recover in 3rd period, defeat Red Wings Dec 31, 2026",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-detroit-red-wings-game-recap-december-31-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Gretzky, Bissonnette each would have loved to see 1980s Oilers play outdoors",
-      "publishedAt": "2026-12-31T19:22:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798744880/prd/jbarg2brkgkgkjme1iva",
-      "description": "TNT studio hosts mention '90s Red Wings, '50s Canadiens as Edmonton fantasy foes during panel talk",
-      "imageCheckedAt": "2026-12-31T20:07:19.227750+00:00"
+      "headline": "Hurricanes recover in third period, defeat Red Wings for fourth straight win",
+      "publishedAt": "2026-12-31T23:29:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/a2tlchtdhul9yehkbwkl",
+      "description": "Carrier breaks tie after Detroit rallies with three consecutive goals",
+      "imageCheckedAt": "2027-01-01T00:21:58.376872+00:00"
     },
     {
-      "title": "Cooley gets All-Star Skills call on Winter Classic eve Dec 31, 2026",
-      "url": "https://www.nhl.com/news/utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic",
+      "title": "Hutson, Caufield help Habs top Kucherov-less Bolts Dec 31, 2026",
+      "url": "https://www.nhl.com/news/montreal-canadiens-tampa-bay-lightning-game-recap-december-31-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Cooley gets call for All-Stars Skills on eve of Winter Classic",
-      "description": "Mammoth forward will join Schaefer, Stutzle and more at event showcasing NHL’s top young talent",
-      "publishedAt": "2026-12-31T03:58:51.836000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798690921/prd/qbrgcwnvpjouhwot1qik",
-      "imageCheckedAt": "2026-12-31T10:38:41.231357+00:00"
+      "headline": "Canadiens hand Kucherov-less Lightning sixth straight loss",
+      "publishedAt": "2026-12-31T23:13:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798754751/prd/gso48uejfvpbme73nxti",
+      "description": "Hutson, Caufield each has goal, assist for Montreal; Tampa Bay's Guentzel scores 20th of season",
+      "imageCheckedAt": "2027-01-01T00:21:58.404716+00:00"
     },
     {
-      "title": "Winter Classic blog: MacKenzie Weegar Dec 31, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-utah-mammoth-mackenzie-weegar-december-30-2026",
+      "title": "Caps score 8, surge to 8th straight road win Dec 31, 2026",
+      "url": "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-recap-december-31-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Winter Classic blog: MacKenzie Weegar",
-      "description": "Mammoth defenseman feels nostalgia at outdoor practice, says Avalanche matchup will have playoff feel",
-      "publishedAt": "2026-12-31T02:18:28.487000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798698157/prd/dejjdwrgnmx7gwoersdb",
-      "imageCheckedAt": "2026-12-31T18:39:07.691556+00:00"
+      "headline": "Capitals score eight, surge past Blue Jackets for eighth straight road win",
+      "publishedAt": "2026-12-31T22:57:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798754121/prd/butdegcyqbhxqniu1xwc",
+      "description": "Strome, Aliaksei Protas each has two goals, assist, Ovechkin scores for Washington",
+      "imageCheckedAt": "2027-01-01T00:21:58.305771+00:00"
     },
     {
-      "title": "NHL On Tap: Lafreniere, Rangers look to keep rolling Dec 31, 2026",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-31-2026",
+      "title": "Holloway has 2 points, Blues defeat Golden Knights Dec 31, 2026",
+      "url": "https://www.nhl.com/news/st-louis-blues-vegas-golden-knights-game-recap-december-31-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "NHL On Tap: Lafreniere can finish '26 with 10-game point streak for Rangers",
-      "description": "Mammoth, Avalanche meet in Winter Classic; Capitals seek eighth straight road victory",
-      "publishedAt": "2026-12-31T15:34:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798730855/prd/xmhcfaxst97ds1vwndfb",
-      "imageCheckedAt": "2026-12-31T18:39:07.591754+00:00"
+      "headline": "Holloway has two points, Blues defeat Golden Knights",
+      "publishedAt": "2026-12-31T23:00:35.130000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sbmnmdh6rshwksapux4d",
+      "description": "Carlo has two assists for St. Louis; Marner extends point streak to eight games for Vegas",
+      "imageCheckedAt": "2027-01-01T00:21:58.384946+00:00"
     },
     {
-      "title": "Nelson brings Olympic pride into Winter Classic Dec 31, 2026",
-      "url": "https://www.nhl.com/news/topic/winter-classic/colorado-avalanche-brock-nelson-brings-olympic-pride-into-nhl-winter-classic",
+      "title": "WJC roundup: Finland cruises past Slovakia Dec 31, 2026",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-6-december-31-2026",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Nelson brings Olympic pride into Winter Classic for Avalanche",
-      "publishedAt": "2026-12-31T05:53:33.942000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798695988/prd/sedf9ginj3nw4xdqnru2",
-      "description": "Center added to family legacy with 2026 gold, looks forward to Utah hosting 2034 Games",
-      "imageCheckedAt": "2026-12-31T20:07:19.194054+00:00"
+      "headline": "World Junior Championship roundup: Finland cruises past Slovakia",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/dqbnfcxbx9w0njyswjtt",
+      "description": "Switzerland clinches third in Group B; Czechia, Canada battle for top spot",
+      "imageCheckedAt": "2027-01-01T00:21:58.413382+00:00"
     },
     {
       "title": "2027 World Junior Championship schedule, results Dec 31, 2026",
@@ -348,10 +348,21 @@
       "language": "en",
       "source": "NHL.com",
       "headline": "2027 World Junior Championship schedule, results",
+      "description": "Tournament runs until Jan. 5 in Edmonton and Red Deer, Alberta",
       "publishedAt": "2026-12-31T01:30:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/qqsxcilvzayg3lkq4lab",
-      "description": "Tournament runs until Jan. 5 in Edmonton and Red Deer, Alberta",
       "imageCheckedAt": "2026-12-31T20:07:19.208414+00:00"
+    },
+    {
+      "title": "Giroux scores twice, Senators hand Penguins fourth loss in row Dec 31, 2026",
+      "url": "https://www.nhl.com/news/pittsburgh-penguins-ottawa-senators-game-recap-december-31-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Giroux scores twice, Senators hand Penguins fourth loss in row",
+      "publishedAt": "2026-12-31T23:16:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798753008/prd/t43fehriwwmhh1hzxzy7",
+      "description": "Batherson, Pinto each has three points for Ottawa; Crosby gets goal for Pittsburgh",
+      "imageCheckedAt": "2027-01-01T00:21:58.450224+00:00"
     },
     {
       "title": "Panarin gets 1,000th point, Kings hand Gallant first loss with Maple Leafs Dec 31, 2026",
@@ -363,61 +374,6 @@
       "publishedAt": "2026-12-31T07:22:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798696182/prd/mrfvvncd1btf9f5qwx8o",
       "imageCheckedAt": "2026-12-31T10:38:41.236862+00:00"
-    },
-    {
-      "title": "Merilainen makes 28 saves, Canucks shut down Kraken Dec 31, 2026",
-      "url": "https://www.nhl.com/news/seattle-kraken-vancouver-canucks-game-recap-december-30-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Merilainen makes 28 saves, Canucks shut down Kraken",
-      "description": "O’Connor scores eight seconds into game for Vancouver; Eberle stays hot for Seattle",
-      "publishedAt": "2026-12-31T06:44:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798694095/prd/tijaniwoyt6f69rmjpwe",
-      "imageCheckedAt": "2026-12-31T10:38:41.264003+00:00"
-    },
-    {
-      "title": "McDavid pushes point streak to 18, Oilers defeat Bruins Dec 31, 2026",
-      "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-recap-december-30-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "McDavid pushes point streak to 18, Oilers defeat Bruins",
-      "description": "Forward has two points, Bouchard has goal, assist for Edmonton",
-      "publishedAt": "2026-12-31T03:44:41.191000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/bleu20kslvuzi39pdjcy",
-      "imageCheckedAt": "2026-12-31T03:54:30.173888+00:00"
-    },
-    {
-      "title": "Panthers rally, top Sabres in shootout for third straight win Dec 31, 2026",
-      "url": "https://www.nhl.com/news/buffalo-sabres-florida-panthers-game-recap-december-30-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Panthers rally, top Sabres in shootout for third straight win",
-      "description": "Matthew Tkachuk scores tying goal in second, adds deciding goal in tiebreaker",
-      "publishedAt": "2026-12-31T03:21:47.832000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ik4ruiocpfqmgn5rhvow",
-      "imageCheckedAt": "2026-12-31T03:54:30.151290+00:00"
-    },
-    {
-      "title": "Dubois gets three points, Capitals rally past Islanders for fourth straight win Dec 31, 2026",
-      "url": "https://www.nhl.com/news/washington-capitals-new-york-islanders-game-recap-december-30-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Dubois gets three points, Capitals rally past Islanders for fourth straight win",
-      "description": "Forward's second goal breaks tie after Tuch evens game in third period for Washington",
-      "publishedAt": "2026-12-31T00:57:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/a2rjm1ot8bgf6mqwlx4c",
-      "imageCheckedAt": "2026-12-31T02:32:50.216741+00:00"
-    },
-    {
-      "title": "Maple Leafs top Ducks in Gallant’s debut as coach, end seven-game slide Dec 30, 2026",
-      "url": "https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-recap-december-29-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Maple Leafs top Ducks in Gallant’s debut as coach, end seven-game slide",
-      "description": "Cowan scores twice for first multigoal game, Nylander has three assists",
-      "publishedAt": "2026-12-30T05:57:53.879000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798609816/prd/w7quk84lp8z4naoozu9s",
-      "imageCheckedAt": "2026-12-30T06:05:11.982906+00:00"
     },
     {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Dec 31, 2026",
@@ -451,17 +407,6 @@
       "publishedAt": "2026-12-30T16:38:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798648543/prd/dqp9yju1yywc66nvesjw",
       "imageCheckedAt": "2026-12-30T18:08:11.151504+00:00"
-    },
-    {
-      "title": "NHL EDGE stats for 'Wednesday Night Hockey' Dec 30, 2026",
-      "url": "https://www.nhl.com/news/nhl-edge-stats-wednesday-night-hockey-amazon-prime-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats for 'Wednesday Night Hockey'",
-      "description": "Maple Leafs’ Matthews high-danger standout; Stars' Oettinger among best at saves from distance",
-      "publishedAt": "2026-12-09T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796835963/prd/f6dfoijyuh08hj7k6lz0",
-      "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
     },
     {
       "title": "Fantasy hockey top 50 defenseman rankings Dec 29, 2026",
@@ -519,6 +464,17 @@
       "imageCheckedAt": "2026-12-26T01:14:58.587681+00:00"
     },
     {
+      "title": "NHL EDGE stats for 'Wednesday Night Hockey' Dec 26, 2026",
+      "url": "https://www.nhl.com/news/nhl-edge-stats-wednesday-night-hockey-amazon-prime-2026-27",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats for 'Wednesday Night Hockey'",
+      "description": "Maple Leafs’ Matthews high-danger standout; Stars' Oettinger among best at saves from distance",
+      "publishedAt": "2026-12-09T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796835963/prd/f6dfoijyuh08hj7k6lz0",
+      "imageCheckedAt": "2026-12-16T04:16:54.529964+00:00"
+    },
+    {
       "title": "NHL EDGE stats behind Stenberg’s early impact with Sharks Dec 20, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-ivar-stenberg-san-jose-sharks-2026-27",
       "language": "en",
@@ -528,6 +484,50 @@
       "publishedAt": "2026-12-16T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797442306/prd/csth0q2pccvlcwfiiyuu",
       "imageCheckedAt": "2026-12-16T21:20:38.922556+00:00"
+    },
+    {
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796146077/prd/j8ydnibakthkjfyfr21m",
+      "description": "Ullmark, Green contenders for Vezina, Adams; Hutson emerges as Calder front-runner",
+      "imageCheckedAt": "2027-01-01T00:21:58.467807+00:00"
+    },
+    {
+      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
+      "description": "Capitals star second rookie defenseman to start season with 30-plus points in 30 games",
+      "imageCheckedAt": "2027-01-01T00:21:59.134294+00:00"
+    },
+    {
+      "title": "NHL EDGE stats for 2026 NHL Global Series Germany Dec 18, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-global-series-germany-ottawa-senators-chicago-blackhawks-2026",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats for 2026 NHL Global Series Germany",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1797365209/prd/zffloytdvrfeqcwt2s5h",
+      "description": "Senators dominant 5-on-5 team; Blackhawks’ young core has strong advanced metrics",
+      "imageCheckedAt": "2027-01-01T00:21:58.544758+00:00"
+    },
+    {
+      "title": "NHL EDGE: Stamkos reaches fastest skating speed of season Dec 09, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-leaders-for-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE: Stamkos reaches fastest skating speed of season",
+      "publishedAt": "2026-12-09T18:15:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796840379/prd/zwh7n2qxi1a107l66v3d",
+      "description": "Predators forward had 24.51-mph burst, averaging more than point per game at age 36",
+      "imageCheckedAt": "2027-01-01T00:21:58.910370+00:00"
     }
   ]
 }

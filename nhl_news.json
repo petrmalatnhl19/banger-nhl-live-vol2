@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:21:43.649046+00:00",
+  "updatedAt": "2027-01-02T17:01:40.009605+00:00",
   "articles": [
     {
       "title": "Bruins se dál trápí, prohráli i v Chicagu Porážku jsme si zasloužili, přiznal po dalším nevýrazném představení kapitán Pastrňák 02. led 2027",
@@ -7,10 +7,21 @@
       "language": "cs",
       "source": "NHL.com",
       "headline": "Bruins se dál trápí, prohráli i v Chicagu",
+      "description": "Porážku jsme si zasloužili, přiznal po dalším nevýrazném představení kapitán Pastrňák",
       "publishedAt": "2027-01-02T10:55:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vwhmifono5akhig11tpf",
-      "description": "Porážku jsme si zasloužili, přiznal po dalším nevýrazném představení kapitán Pastrňák",
       "imageCheckedAt": "2027-01-02T11:21:43.544117+00:00"
+    },
+    {
+      "title": "Reprediář: Česká ofenziva je v NHL až šestá V produkci vládne Kanada, McDavid má sám víc bodů než pět nejproduktivnějších Slováků dohromady 02. led 2027",
+      "url": "https://www.nhl.com/cs/news/reprediar-o-nejproduktivnejsich-peticich",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Reprediář: Česká ofenziva je v NHL až šestá",
+      "publishedAt": "2027-01-02T15:13:58.257000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/ydstjbmadzjy4uayenia",
+      "description": "V produkci vládne Kanada, McDavid má sám víc bodů než pět nejproduktivnějších Slováků dohromady",
+      "imageCheckedAt": "2027-01-02T17:01:39.890163+00:00"
     },
     {
       "title": "Od porážky k porážce. Penguins tápou a hledají odpovědi Tradiční klub z Pensylvánie dostal během pěti nezdarů v řadě už 30 branek a play off mu uniká 02. led 2027",
@@ -255,17 +266,6 @@
       "imageCheckedAt": "2026-12-31T10:38:40.931487+00:00"
     },
     {
-      "title": "MS20: Slováci po dramatu postoupili do čtvrtfinále 31. pro 2026",
-      "url": "https://www.nhl.com/cs/news/paty-den-na-ms20",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "MS20: Slováci po dramatu postoupili do čtvrtfinále",
-      "description": "Výběr kouče Petera Frühaufa zdolal Německo 3:2 po prodloužení díky brance kapitána Radivojeviče",
-      "publishedAt": "2026-12-31T06:40:38.349000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/fzxi1oluqlc6hyhddvtm",
-      "imageCheckedAt": "2026-12-31T10:38:40.880091+00:00"
-    },
-    {
       "title": "Moore scores twice, Blackhawks hold off Bruins Kane also gets goal for Chicago; Boston loses sixth in past eight Jan 02, 2027",
       "url": "https://www.nhl.com/news/boston-bruins-chicago-blackhawks-game-recap-january-1-2027",
       "language": "en",
@@ -387,7 +387,7 @@
       "imageCheckedAt": "2027-01-01T08:06:57.450489+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Jan 01, 2027",
+      "title": "Projected lineups, starting goalies for today Jan 02, 2027",
       "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",

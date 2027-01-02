@@ -1,15 +1,26 @@
 {
-  "updatedAt": "2027-01-02T10:29:10.118811+00:00",
+  "updatedAt": "2027-01-02T11:21:43.649046+00:00",
   "articles": [
+    {
+      "title": "Bruins se dál trápí, prohráli i v Chicagu Porážku jsme si zasloužili, přiznal po dalším nevýrazném představení kapitán Pastrňák 02. led 2027",
+      "url": "https://www.nhl.com/cs/news/boston-predvedl-dalsi-nevyrazny-vykon",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Bruins se dál trápí, prohráli i v Chicagu",
+      "publishedAt": "2027-01-02T10:55:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/vwhmifono5akhig11tpf",
+      "description": "Porážku jsme si zasloužili, přiznal po dalším nevýrazném představení kapitán Pastrňák",
+      "imageCheckedAt": "2027-01-02T11:21:43.544117+00:00"
+    },
     {
       "title": "Od porážky k porážce. Penguins tápou a hledají odpovědi Tradiční klub z Pensylvánie dostal během pěti nezdarů v řadě už 30 branek a play off mu uniká 02. led 2027",
       "url": "https://www.nhl.com/cs/news/pittsburgh-neuspel-popate-v-rade",
       "language": "cs",
       "source": "NHL.com",
       "headline": "Od porážky k porážce. Penguins tápou a hledají odpovědi",
+      "description": "Tradiční klub z Pensylvánie dostal během pěti nezdarů v řadě už 30 branek a play off mu uniká",
       "publishedAt": "2027-01-02T07:19:53.318000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/n2uvb7zjqhhpkzeihb1f",
-      "description": "Tradiční klub z Pensylvánie dostal během pěti nezdarů v řadě už 30 branek a play off mu uniká",
       "imageCheckedAt": "2027-01-02T10:29:10.041820+00:00"
     },
     {
@@ -255,17 +266,6 @@
       "imageCheckedAt": "2026-12-31T10:38:40.880091+00:00"
     },
     {
-      "title": "Cooley doplní sestavu pro NHL All-Star Skills 31. pro 2026",
-      "url": "https://www.nhl.com/cs/news/cooley-se-zucastni-all-star-skills",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Cooley doplní sestavu pro NHL All-Star Skills",
-      "description": "Dvaadvacetiletý útočník Mammoth se v soutěži dovedností připojí k dalším mladíkům Schaeferovi a Stützlemu",
-      "publishedAt": "2026-12-31T06:32:26.036000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798678482/prd/gb1kaz10xhkm2zurndau",
-      "imageCheckedAt": "2026-12-31T10:38:40.926717+00:00"
-    },
-    {
       "title": "Moore scores twice, Blackhawks hold off Bruins Kane also gets goal for Chicago; Boston loses sixth in past eight Jan 02, 2027",
       "url": "https://www.nhl.com/news/boston-bruins-chicago-blackhawks-game-recap-january-1-2027",
       "language": "en",
@@ -398,15 +398,15 @@
       "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
-      "title": "Fantasy hockey top 50 defenseman rankings Jan 01, 2027",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "title": "Fantasy hockey top 200 player rankings for 2026-27 Jan 01, 2027",
+      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
+      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
       "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
+      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
     },
     {
       "title": "Fantasy hockey top 100 forward rankings for 2026-27 Jan 01, 2027",
@@ -420,6 +420,17 @@
       "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
     },
     {
+      "title": "Fantasy hockey top 50 defenseman rankings Jan 01, 2027",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
       "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Jan 01, 2027",
       "url": "https://www.nhl.com/news/nhl-fantasy-hockey-top-25-goaltender-rankings-pools-282860450",
       "language": "en",
@@ -429,17 +440,6 @@
       "publishedAt": "2026-12-07T14:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795192189/prd/uuv1kqmkaetb0r6exr86",
       "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 200 player rankings for 2026-27 Jan 01, 2027",
-      "url": "https://www.nhl.com/news/topic/fantasy/nhl-fantasy-hockey-top-250-200-rankings-drafts-players-big-board-281505474",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 200 player rankings for 2026-27",
-      "description": "Most valuable overall options in standard leagues; Larkin rejoins list after trade to Canadiens",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1782926156/prd/igpgg9rmnlyfe6r66ytd",
-      "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
     },
     {
       "title": "Fantasy breakout players of 2026 calendar year Jan 01, 2027",
@@ -508,17 +508,6 @@
       "imageCheckedAt": "2026-12-16T21:20:38.922556+00:00"
     },
     {
-      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
-      "description": "Capitals star second rookie defenseman to start season with 30-plus points in 30 games",
-      "publishedAt": "2026-12-14T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
-      "imageCheckedAt": "2027-01-01T00:21:59.134294+00:00"
-    },
-    {
       "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
       "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
       "language": "en",
@@ -528,6 +517,17 @@
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796146077/prd/j8ydnibakthkjfyfr21m",
       "imageCheckedAt": "2027-01-01T00:21:58.467807+00:00"
+    },
+    {
+      "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
+      "description": "Capitals star second rookie defenseman to start season with 30-plus points in 30 games",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
+      "imageCheckedAt": "2027-01-01T00:21:59.134294+00:00"
     }
   ]
 }

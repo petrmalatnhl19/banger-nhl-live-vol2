@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:46:15.064489+00:00",
+  "updatedAt": "2027-01-02T02:56:43.951170+00:00",
   "articles": [
     {
       "title": "Sbohem, 2026. Do čísel roku přispěli McDavid i Pastrňák V kronikách právě skončeného letopočtu zůstávají jedinečné výkony kanonýrů, brankářů i veteránů 01. led 2027",
@@ -24,18 +24,7 @@
       "imageCheckedAt": "2027-01-01T22:40:42.870377+00:00"
     },
     {
-      "title": "Téma týdne: Winter Classic i kauza Kučerov Utah ovládl duel pod širým nebem, San Jose táhla rekordní série Celebriniho a Ovečkin dosáhl na 1700 bodů 01. led 2027",
-      "url": "https://www.nhl.com/cs/news/oveckinuv-milnik-a-kucerovuv-konec-v-tampe",
-      "language": "cs",
-      "source": "NHL.com",
-      "headline": "Téma týdne: Winter Classic i kauza Kučerov",
-      "description": "Utah ovládl duel pod širým nebem, San Jose táhla rekordní série Celebriniho a Ovečkin dosáhl na 1700 bodů",
-      "publishedAt": "2027-01-01T16:38:59.964000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/eamxpjkkj8yd2y1ezjpe",
-      "imageCheckedAt": "2027-01-01T16:57:29.350116+00:00"
-    },
-    {
-      "title": "A teď už o všechno. Dvacítky čeká čtvrtfinále 01. led 2027",
+      "title": "A teď už o všechno. Dvacítky čeká čtvrtfinále Češi se v boji o semifinále poperou se Švédy, Slováky čeká kanadský obr 01. led 2027",
       "url": "https://www.nhl.com/cs/news/preview-ctvrtfinale-ms-junioru",
       "language": "cs",
       "source": "NHL.com",
@@ -44,6 +33,17 @@
       "publishedAt": "2027-01-01T15:59:03.795000+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/pzgjcb8uz1vnab8pucr1",
       "imageCheckedAt": "2027-01-01T16:39:55.782069+00:00"
+    },
+    {
+      "title": "Téma týdne: Winter Classic i kauza Kučerov 01. led 2027",
+      "url": "https://www.nhl.com/cs/news/oveckinuv-milnik-a-kucerovuv-konec-v-tampe",
+      "language": "cs",
+      "source": "NHL.com",
+      "headline": "Téma týdne: Winter Classic i kauza Kučerov",
+      "description": "Utah ovládl duel pod širým nebem, San Jose táhla rekordní série Celebriniho a Ovečkin dosáhl na 1700 bodů",
+      "publishedAt": "2027-01-01T16:38:59.964000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/eamxpjkkj8yd2y1ezjpe",
+      "imageCheckedAt": "2027-01-01T16:57:29.350116+00:00"
     },
     {
       "title": "Král Karel i gólová předpověď. Winter Classic bavila 01. led 2027",
@@ -266,7 +266,18 @@
       "imageCheckedAt": "2026-12-31T10:38:41.083480+00:00"
     },
     {
-      "title": "Annunen, Preds top Panthers, extend point streak to 7 Goalie makes 35 saves for Nashville, which is 5-0-2 in past 7; Matthew Tkachuk has goal, assist for Florida Jan 01, 2027",
+      "title": "Moore scores twice, Blackhawks hold off Bruins Kane also gets goal for Chicago; Boston loses sixth in past eight Jan 02, 2027",
+      "url": "https://www.nhl.com/news/boston-bruins-chicago-blackhawks-game-recap-january-1-2027",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Moore scores twice, Blackhawks hold off Bruins",
+      "publishedAt": "2027-01-02T00:25:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/n7sjr8rq8a3sj0ecra7g",
+      "description": "Kane also gets goal for Chicago; Boston loses sixth in past eight",
+      "imageCheckedAt": "2027-01-02T02:56:43.933445+00:00"
+    },
+    {
+      "title": "Annunen, Preds top Panthers, extend point streak to 7 Goalie makes 35 saves for Nashville, which is 5-0-2 in past seven; Matthew Tkachuk has goal, assist for Florida Jan 02, 2027",
       "url": "https://www.nhl.com/news/florida-panthers-nashville-predators-game-recap-january-1-2027",
       "language": "en",
       "source": "NHL.com",
@@ -277,7 +288,18 @@
       "imageCheckedAt": "2027-01-01T22:40:43.118820+00:00"
     },
     {
-      "title": "Gibson placed on waivers by Red Wings Goalie has 3.49 GAA, .856 save percentage this season; Postava, Taravov, Montembeault remain on roster Jan 01, 2027",
+      "title": "Ducks score 3 in 3rd, hand Devils 6th loss in row Jan 02, 2027",
+      "url": "https://www.nhl.com/news/new-jersey-devils-anaheim-ducks-game-recap-january-1-2027",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Ducks score three in third, hand Devils sixth loss in row",
+      "publishedAt": "2027-01-02T01:38:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/xh2okwxkymn02ojavypz",
+      "description": "Brossoit makes 31 saves for Anaheim, which has won three of four",
+      "imageCheckedAt": "2027-01-02T02:56:43.916885+00:00"
+    },
+    {
+      "title": "Gibson placed on waivers by Red Wings Jan 01, 2027",
       "url": "https://www.nhl.com/news/john-gibson-placed-on-waivers-by-detroit-red-wings",
       "language": "en",
       "source": "NHL.com",
@@ -299,29 +321,18 @@
       "imageCheckedAt": "2027-01-01T22:40:43.124037+00:00"
     },
     {
-      "title": "NHL EDGE: Advanced stats standouts of 2026 Jan 01, 2027",
-      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-year-in-review-2026-advanced-stats-lineup",
+      "title": "On Tap: 2027 World Junior Championship quarterfinals Jan 01, 2027",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-january-2-2027",
       "language": "en",
       "source": "NHL.com",
-      "headline": "NHL EDGE: Advanced stats standouts of 2026 calendar year",
-      "description": "McDavid’s speed, Thompson’s shot, Sorokin’s high-danger prowess among highlights",
-      "publishedAt": "2026-12-26T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798070530/prd/ukiwhw4ablx7z3rvve8j",
-      "imageCheckedAt": "2026-12-26T01:14:58.587681+00:00"
+      "headline": "On Tap: 2027 World Junior Championship quarterfinals",
+      "publishedAt": "2027-01-01T15:22:41.383000+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798816947/prd/qtyszvompmg0rli05nlb",
+      "description": "United States-Latvia, Canada-Slovakia highlight four-game schedule Saturday",
+      "imageCheckedAt": "2027-01-02T02:56:43.925409+00:00"
     },
     {
-      "title": "Projected lineups, starting goalies for today Jan 01, 2027",
-      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Projected lineups, starting goalies for today",
-      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
-      "publishedAt": "2026-12-07T21:30:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
-      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
-    },
-    {
-      "title": "Kucherov suspended by Lightning, will be traded Dec 31, 2026",
+      "title": "Kucherov suspended by Lightning, will be traded Jan 02, 2027",
       "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
       "language": "en",
       "source": "NHL.com",
@@ -330,17 +341,6 @@
       "publishedAt": "2026-12-30T21:07:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798663912/prd/iqi4jinm5e10jpttyn1q",
       "imageCheckedAt": "2026-12-30T21:16:10.504538+00:00"
-    },
-    {
-      "title": "Capitals defenseman Hutson named Rookie of Month Jan 01, 2027",
-      "url": "https://www.nhl.com/news/cole-hutson-named-nhl-rookie-of-the-month-for-december-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Hutson named NHL Rookie of the Month for December",
-      "description": "Capitals defenseman had 17 points in 14 games",
-      "publishedAt": "2027-01-01T18:02:34.067000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/otjh0bg3empsqqihktcv",
-      "imageCheckedAt": "2027-01-01T22:40:43.249473+00:00"
     },
     {
       "title": "2027 World Junior Championship schedule, results Jan 01, 2027",
@@ -354,6 +354,28 @@
       "imageCheckedAt": "2027-01-01T22:40:43.132909+00:00"
     },
     {
+      "title": "Hughes gets two goals, assist, Wild surge past Penguins Jan 02, 2027",
+      "url": "https://www.nhl.com/news/minnesota-wild-pittsburgh-penguins-game-recap-january-1-2027",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Hughes gets two goals, assist, Wild surge past Penguins",
+      "publishedAt": "2027-01-02T01:53:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798851616/prd/p49pympz3dev9g2pbht1",
+      "description": "Defenseman extends point streak to eight for Minnesota; Pittsburgh drops fifth in row",
+      "imageCheckedAt": "2027-01-02T02:56:43.947465+00:00"
+    },
+    {
+      "title": "Celebrini point streak ends at 16, Sharks fall to Flyers Jan 02, 2027",
+      "url": "https://www.nhl.com/news/philadelphia-flyers-san-jose-sharks-game-recap-january-1-2027",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Celebrini point streak ends at 16, Sharks fall to Flyers",
+      "publishedAt": "2027-01-02T00:42:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798847408/prd/yweefuguhwlv7ngprbuf",
+      "description": "Woll stops 22 of 23 shots, Philadelphia halts three-game slide",
+      "imageCheckedAt": "2027-01-02T02:56:43.909201+00:00"
+    },
+    {
       "title": "Lafreniere, Kartye each scores twice in Rangers win against Stars Jan 01, 2027",
       "url": "https://www.nhl.com/news/new-york-rangers-dallas-stars-game-recap-december-31-2026",
       "language": "en",
@@ -365,48 +387,15 @@
       "imageCheckedAt": "2027-01-01T08:06:57.450489+00:00"
     },
     {
-      "title": "Backlund has three points, Flames defeat Jets for third win in row Jan 01, 2027",
-      "url": "https://www.nhl.com/news/winnipeg-jets-calgary-flames-game-recap-december-31-2026",
+      "title": "Projected lineups, starting goalies for today Jan 01, 2027",
+      "url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Backlund has three points, Flames defeat Jets for third win in row",
-      "description": "Sharangovich scores twice, Pospisil gets goal, assist for Calgary",
-      "publishedAt": "2027-01-01T05:12:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798773781/prd/jrf4ghirhgnzl9d1tzfr",
-      "imageCheckedAt": "2027-01-01T08:06:57.400886+00:00"
-    },
-    {
-      "title": "Trocheck, Mammoth stun Avalanche late in thrilling Winter Classic Jan 01, 2027",
-      "url": "https://www.nhl.com/news/topic/winter-classic/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Trocheck, Mammoth stun Avalanche late in thrilling Winter Classic",
-      "description": "Forward scores go-ahead goal with 44 seconds left after Weegar ties it at 14:55 of third for Utah",
-      "publishedAt": "2027-01-01T04:53:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798769709/prd/yydhccgwssqyqm4rohy5",
-      "imageCheckedAt": "2027-01-01T08:06:57.535129+00:00"
-    },
-    {
-      "title": "Holloway has two points, Blues defeat Golden Knights Jan 01, 2027",
-      "url": "https://www.nhl.com/news/st-louis-blues-vegas-golden-knights-game-recap-december-31-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Holloway has two points, Blues defeat Golden Knights",
-      "description": "Carlo has two assists for St. Louis; Marner extends point streak to eight games for Vegas",
-      "publishedAt": "2026-12-31T23:00:35.130000+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/sbmnmdh6rshwksapux4d",
-      "imageCheckedAt": "2027-01-01T00:21:58.384946+00:00"
-    },
-    {
-      "title": "Hurricanes recover in third period, defeat Red Wings for fourth straight win Dec 31, 2026",
-      "url": "https://www.nhl.com/news/carolina-hurricanes-detroit-red-wings-game-recap-december-31-2026",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Hurricanes recover in third period, defeat Red Wings for fourth straight win",
-      "description": "Carrier breaks tie after Detroit rallies with three consecutive goals",
-      "publishedAt": "2026-12-31T23:29:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/a2tlchtdhul9yehkbwkl",
-      "imageCheckedAt": "2027-01-01T00:21:58.376872+00:00"
+      "headline": "Projected lineups, starting goalies for today",
+      "description": "Latest line combinations, defense pairs, injury news from NHL.com writers",
+      "publishedAt": "2026-12-07T21:30:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1730403928/prd/aurnqouhfqizkuxylfkw",
+      "imageCheckedAt": "2026-12-07T22:45:28.090499+00:00"
     },
     {
       "title": "Fantasy hockey top 200 player rankings for 2026-27 Jan 01, 2027",
@@ -420,26 +409,15 @@
       "imageCheckedAt": "2026-12-07T22:45:28.481956+00:00"
     },
     {
-      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Jan 01, 2027",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "title": "Fantasy breakout players of 2026 calendar year Jan 01, 2027",
+      "url": "https://www.nhl.com/news/topic/fantasy/fantasy-hockey-breakout-players-of-the-2026-calendar-year",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
-      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
-    },
-    {
-      "title": "Fantasy hockey top 50 defenseman rankings Jan 01, 2027",
-      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Fantasy hockey top 50 defenseman rankings",
-      "description": "Most valuable options at position in standard leagues; new podcast episodes",
-      "publishedAt": "2026-12-07T14:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
-      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+      "headline": "Fantasy breakout players of 2026 calendar year",
+      "description": "Gauthier’s goal-scoring, Laferriere’s category coverage, Hofer’s shutouts among surprises",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/o7tgoaabivnl8vxhqy0v",
+      "imageCheckedAt": "2026-12-29T08:13:48.659882+00:00"
     },
     {
       "title": "Fantasy hockey top 25 goalie rankings for 2026-27 Jan 01, 2027",
@@ -453,15 +431,37 @@
       "imageCheckedAt": "2026-12-07T22:45:28.494589+00:00"
     },
     {
-      "title": "Fantasy breakout players of 2026 calendar year Jan 01, 2027",
-      "url": "https://www.nhl.com/news/topic/fantasy/fantasy-hockey-breakout-players-of-the-2026-calendar-year",
+      "title": "Fantasy hockey top 50 defenseman rankings Jan 01, 2027",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-50-defenseman-rankings-pools-282830728",
       "language": "en",
       "source": "NHL.com",
-      "headline": "Fantasy breakout players of 2026 calendar year",
-      "description": "Gauthier’s goal-scoring, Laferriere’s category coverage, Hofer’s shutouts among surprises",
-      "publishedAt": "2026-12-29T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/prd/o7tgoaabivnl8vxhqy0v",
-      "imageCheckedAt": "2026-12-29T08:13:48.659882+00:00"
+      "headline": "Fantasy hockey top 50 defenseman rankings",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796495071/prd/ycnua9s95ssusdugshui",
+      "imageCheckedAt": "2026-12-07T22:45:29.119064+00:00"
+    },
+    {
+      "title": "Fantasy hockey top 100 forward rankings for 2026-27 Jan 01, 2027",
+      "url": "https://www.nhl.com/news/topic/Fantasy/nhl-fantasy-hockey-top-100-forward-rankings-pools-282775028",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Fantasy hockey top 100 forward rankings for 2026-27",
+      "description": "Most valuable options at position in standard leagues; new podcast episodes",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1795017309/prd/imznnix1vcbmbkkxje8l",
+      "imageCheckedAt": "2026-12-07T22:45:28.509690+00:00"
+    },
+    {
+      "title": "NHL EDGE: Advanced stats standouts of 2026 calendar year Jan 01, 2027",
+      "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-year-in-review-2026-advanced-stats-lineup",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "NHL EDGE: Advanced stats standouts of 2026 calendar year",
+      "description": "McDavid’s speed, Thompson’s shot, Sorokin’s high-danger prowess among highlights",
+      "publishedAt": "2026-12-26T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1798070530/prd/ukiwhw4ablx7z3rvve8j",
+      "imageCheckedAt": "2026-12-26T01:14:58.587681+00:00"
     },
     {
       "title": "NHL EDGE stats: Avalanche vs. Mammoth in 2027 Winter Classic Dec 30, 2026",
@@ -508,17 +508,6 @@
       "imageCheckedAt": "2026-12-16T21:20:38.922556+00:00"
     },
     {
-      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
-      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
-      "language": "en",
-      "source": "NHL.com",
-      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
-      "description": "Ullmark, Green contenders for Vezina, Adams; Hutson emerges as Calder front-runner",
-      "publishedAt": "2026-12-14T05:00:00+00:00",
-      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796146077/prd/j8ydnibakthkjfyfr21m",
-      "imageCheckedAt": "2027-01-01T00:21:58.467807+00:00"
-    },
-    {
       "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy Dec 14, 2026",
       "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
       "language": "en",
@@ -528,6 +517,17 @@
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796748357/prd/ferieljsyhapgc2ycedm",
       "imageCheckedAt": "2027-01-01T00:21:59.134294+00:00"
+    },
+    {
+      "title": "Futures watch: 2027 NHL Awards, Stanley Cup contenders Dec 14, 2026",
+      "url": "https://www.nhl.com/news/futures-watch-nhl-awards-stanley-cup-contenders-2026-27-season",
+      "language": "en",
+      "source": "NHL.com",
+      "headline": "Futures watch: 2027 NHL Awards, Stanley Cup contenders",
+      "description": "Ullmark, Green contenders for Vezina, Adams; Hutson emerges as Calder front-runner",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/v1796146077/prd/j8ydnibakthkjfyfr21m",
+      "imageCheckedAt": "2027-01-01T00:21:58.467807+00:00"
     }
   ]
 }
